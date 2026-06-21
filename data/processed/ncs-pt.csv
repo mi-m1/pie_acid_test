@@ -1,0 +1,181 @@
+expression,head,modifier,raw_paraphrase,compositionality_score,lang,source
+abalo sísmico,abalo,sísmico,tremor de terra,4.4242,pt,nctti
+acampamento militar,acampamento,militar,acampamento do exército,4.8182,pt,nctti
+agente secreto,agente,secreto,espião,4.5806,pt,nctti
+água doce,água,doce,água potável,1.4516,pt,nctti
+água mineral,água,mineral,água,4.2059,pt,nctti
+alarme falso,alarme,falso,engano,3.24,pt,nctti
+algodão-doce,algodão,doce,doce,1.28,pt,nctti
+alta temporada,temporada,alta,época de férias,1.5172,pt,nctti
+alta-costura,costura,alta,alta qualidade,0.8846,pt,nctti
+alto mar,mar,alto,mar aberto,1.3529,pt,nctti
+alto-falante,falante,alto,caixa de som,2.0357,pt,nctti
+amigo oculto,amigo,oculto,amigo secreto,2.8889,pt,nctti
+amigo secreto,amigo,secreto,amigo oculto,3.1071,pt,nctti
+amor-próprio,amor,próprio,auto estima,3.9143,pt,nctti
+ano-novo,ano,novo,reveillon,4.2857,pt,nctti
+ar condicionado,ar,condicionado,climatizador,2.4444,pt,nctti
+ar livre,ar,livre,céu aberto,1.9459,pt,nctti
+arma branca,arma,branca,faca,0.6522,pt,nctti
+ato falho,ato,falho,erro,3.5,pt,nctti
+banho turco,banho,turco,sauna,2.1875,pt,nctti
+batata-doce,batata,doce,batata,4.2414,pt,nctti
+bebida alcoólica,bebida,alcoólica,álcool,5.0,pt,nctti
+bode expiatório,bode,expiatório,culpada,0.4688,pt,nctti
+braço direito,braço,direito,ajudante,0.5714,pt,nctti
+buraco negro,buraco,negro,vortex,2.8824,pt,nctti
+café colonial,café,colonial,café da manhã,2.697,pt,nctti
+caixa-forte,caixa,forte,cofre,3.1905,pt,nctti
+caixa-preta,caixa,preta,segredo,0.9375,pt,nctti
+caixeiro viajante,caixeiro,viajante,vendedor ambulante,3.4286,pt,nctti
+câmara fria,câmara,fria,refrigerador,4.65,pt,nctti
+carne branca,carne,branca,carne de peixe,2.8462,pt,nctti
+carne vermelha,carne,vermelha,carne bovina,3.6571,pt,nctti
+carro-forte,carro,forte,carro blindado,2.6154,pt,nctti
+carta aberta,carta,aberta,carta pública,3.6364,pt,nctti
+centro comercial,centro,comercial,shopping,3.6774,pt,nctti
+centro espírita,centro,espírita,centro religioso,3.4286,pt,nctti
+cerca viva,cerca,viva,cerca de plantas,3.5758,pt,nctti
+céu aberto,céu,aberto,ar livre,1.6765,pt,nctti
+cheiro-verde,cheiro,verde,tempero,0.6667,pt,nctti
+circuito integrado,circuito,integrado,chip,4.52,pt,nctti
+círculo vicioso,círculo,vicioso,ciclo vicioso,2.1667,pt,nctti
+círculo virtuoso,círculo,virtuoso,ciclo virtuoso,2.3889,pt,nctti
+classe executiva,classe,executiva,primeira classe,2.6667,pt,nctti
+colégio militar,colégio,militar,escola militar,4.8846,pt,nctti
+coluna social,coluna,social,coluna de fofoca,2.4545,pt,nctti
+comida caseira,comida,caseira,comida feita em casa,4.1053,pt,nctti
+companhia aérea,companhia,aérea,empresa aérea,3.1071,pt,nctti
+conta-corrente,conta,corrente,conta bancária,2.7143,pt,nctti
+coração partido,coração,partido,decepção amorosa,1.0588,pt,nctti
+corda bamba,corda,bamba,situação delicada,1.3103,pt,nctti
+cordas vocais,cordas,vocais,pregas vocais,2.3226,pt,nctti
+curto-circuito,circuito,curto,problema elétrico,1.96,pt,nctti
+deputado federal,deputado,federal,política,4.9231,pt,nctti
+desfile militar,desfile,militar,parada militar,4.9286,pt,nctti
+direitos humanos,direitos,humanos,direitos,3.8571,pt,nctti
+disco rígido,disco,rígido,hd,2.7568,pt,nctti
+disco voador,disco,voador,ovni,2.9412,pt,nctti
+efeito especial,efeito,especial,efeito,3.3704,pt,nctti
+elefante branco,elefante,branco,inútil,0.16,pt,nctti
+escada rolante,escada,rolante,escada automática,3.85,pt,nctti
+estrela cadente,estrela,cadente,meteoro,2.52,pt,nctti
+exame clínico,exame,clínico,exame médico,4.75,pt,nctti
+exame laboratorial,exame,laboratorial,exame de laboratório,4.9,pt,nctti
+farinha integral,farinha,integral,farinha,4.72,pt,nctti
+febre amarela,febre,amarela,doença,1.4348,pt,nctti
+ficha limpa,ficha,limpa,honestidade,2.9655,pt,nctti
+fila indiana,fila,indiana,fila,1.1724,pt,nctti
+fio condutor,fio,condutor,tema principal,1.5769,pt,nctti
+força bruta,força,bruta,violência,3.3333,pt,nctti
+gato-pingado,gato,pingado,pessoa,0.0,pt,nctti
+gelo-seco,gelo,seco,fumaça,2.3333,pt,nctti
+golpe baixo,golpe,baixo,golpe sujo,2.0286,pt,nctti
+governo federal,governo,federal,governo,4.9655,pt,nctti
+gripe aviária,gripe,aviária,gripe,3.1111,pt,nctti
+gripe suína,gripe,suína,h1n1,2.4815,pt,nctti
+guarda-florestal,guarda,florestal,guarda da floresta,4.16,pt,nctti
+jogo duro,jogo,duro,difícil,1.125,pt,nctti
+juízo final,juízo,final,apocalipse,3.6,pt,nctti
+leite integral,leite,integral,leite,4.6667,pt,nctti
+lista negra,lista,negra,lista de coisas ruins,1.6,pt,nctti
+livre-docente,docente,livre,professor,2.625,pt,nctti
+livro aberto,livro,aberto,transparente,0.7879,pt,nctti
+longa data,data,longa,muito tempo,1.6286,pt,nctti
+longa-metragem,metragem,longa,filme,0.9615,pt,nctti
+lua cheia,lua,cheia,lua completa,3.5185,pt,nctti
+lua nova,lua,nova,lua,1.4,pt,nctti
+lugar-comum,lugar,comum,clichê,1.5238,pt,nctti
+má-fé,fé,má,maldade,1.7188,pt,nctti
+magia negra,magia,negra,bruxaria,1.0571,pt,nctti
+mão-fechada,mão,fechada,pão duro,3.7619,pt,nctti
+máquina virtual,máquina,virtual,computador virtual,2.8667,pt,nctti
+mar aberto,mar,aberto,alto mar,4.0333,pt,nctti
+maré alta,maré,alta,mar alto,4.1818,pt,nctti
+maré baixa,maré,baixa,baixa mar,1.6857,pt,nctti
+massa cinzenta,massa,cinzenta,cérebro,2.8438,pt,nctti
+mau contato,contato,mau,problema,1.6207,pt,nctti
+mau-humor,humor,mau,irritação,4.2903,pt,nctti
+mau-olhado,olhado,mau,inveja,1.9688,pt,nctti
+mercado negro,mercado,negro,mercado ilegal,1.0625,pt,nctti
+mesa-redonda,mesa,redonda,debate,1.1034,pt,nctti
+montanha-russa,montanha,russa,brinquedo,0.3077,pt,nctti
+navio negreiro,navio,negreiro,navio de escravos,3.5172,pt,nctti
+nó cego,nó,cego,nó apertado,0.7407,pt,nctti
+novo mundo,mundo,novo,novidade,2.2941,pt,nctti
+novo-rico,rico,novo,milionário recente,3.619,pt,nctti
+núcleo atômico,núcleo,atômico,núcleo,4.9259,pt,nctti
+olho gordo,olho,gordo,inveja,0.2759,pt,nctti
+olho mágico,olho,mágico,visor,0.2727,pt,nctti
+olho nu,olho,nu,visão humana,2.1538,pt,nctti
+ônibus executivo,ônibus,executivo,ônibus,2.625,pt,nctti
+ovelha negra,ovelha,negra,diferente,0.4545,pt,nctti
+pão-duro,pão,duro,mão de vaca,0.1176,pt,nctti
+papel higiênico,papel,higiênico,papel,4.2667,pt,nctti
+paraíso fiscal,paraíso,fiscal,refúgio fiscal,1.4667,pt,nctti
+pastor alemão,pastor,alemão,cachorro,0.9048,pt,nctti
+pau-mandado,pau,mandado,submisso,0.2963,pt,nctti
+pavio curto,pavio,curto,falta de paciência,0.8,pt,nctti
+pé quente,pé,quente,sortudo,0.0952,pt,nctti
+pé-direito,pé,direito,altura,0.2258,pt,nctti
+pé-frio,pé,frio,azarado,0.0857,pt,nctti
+pente fino,pente,fino,análise minuciosa,0.5312,pt,nctti
+peso morto,peso,morto,inútil,0.8966,pt,nctti
+planta baixa,planta,baixa,planta,0.7419,pt,nctti
+poção mágica,poção,mágica,elixir,3.2857,pt,nctti
+pólo-aquático,pólo,aquático,pólo na água,2.8696,pt,nctti
+ponto cego,ponto,cego,ponto oculto,1.92,pt,nctti
+ponto forte,ponto,forte,qualidade,1.5143,pt,nctti
+ponto fraco,ponto,fraco,fraqueza,2.2692,pt,nctti
+prato feito,prato,feito,prato pronto,3.1429,pt,nctti
+primeira infância,infância,primeira,primeiro ano de vida,1.5172,pt,nctti
+primeira mão,mão,primeira,novidade,3.6957,pt,nctti
+primeira necessidade,necessidade,primeira,prioridade,0.7143,pt,nctti
+primeira-dama,dama,primeira,esposa do presidente,2.8696,pt,nctti
+primeiro ministro,ministro,primeiro,chefe de estado,3.9688,pt,nctti
+primeiro plano,plano,primeiro,destaque,2.0,pt,nctti
+príncipe encantado,príncipe,encantado,homem perfeito,1.7241,pt,nctti
+processo seletivo,processo,seletivo,seleção,4.7826,pt,nctti
+pronto-socorro,socorro,pronto,hospital,2.7586,pt,nctti
+puro-sangue,sangue,puro,de raça,1.5484,pt,nctti
+quadro-negro,quadro,negro,lousa,2.9429,pt,nctti
+queda livre,queda,livre,queda,3.4828,pt,nctti
+quinta categoria,categoria,quinta,ruim,1.0,pt,nctti
+rede social,rede,social,rede de contatos,3.2727,pt,nctti
+regime político,regime,político,sistema político,4.0,pt,nctti
+relógio analógico,relógio,analógico,relógio,4.9231,pt,nctti
+relógio biológico,relógio,biológico,relógio interno,2.1154,pt,nctti
+reta final,reta,final,fim,1.1212,pt,nctti
+roda gigante,roda,gigante,brinquedo,4.2,pt,nctti
+roleta russa,roleta,russa,jogo de azar,0.2917,pt,nctti
+saia justa,saia,justa,situação difícil,0.3667,pt,nctti
+sala cirúrgica,sala,cirúrgica,sala de cirurgia,4.4667,pt,nctti
+salão paroquial,salão,paroquial,salão da igreja,4.5238,pt,nctti
+sangue azul,sangue,azul,nobreza,0.1538,pt,nctti
+sangue frio,sangue,frio,sem piedade,0.52,pt,nctti
+sangue quente,sangue,quente,raiva,0.8667,pt,nctti
+secretária eletrônica,secretária,eletrônica,resposta automática,2.5238,pt,nctti
+segundas intenções,intenções,segundas,malícias,2.1111,pt,nctti
+segundo plano,plano,segundo,não prioritário,1.5476,pt,nctti
+sentença judicial,sentença,judicial,decisão judicial,4.6667,pt,nctti
+sétima arte,arte,sétima,cinema,2.1923,pt,nctti
+sexto sentido,sentido,sexto,intuição,1.4,pt,nctti
+sinal verde,sinal,verde,aprovação,1.3939,pt,nctti
+sistema político,sistema,político,política,4.3636,pt,nctti
+tapete vermelho,tapete,vermelho,Oscar,3.7586,pt,nctti
+tartaruga-marinha,tartaruga,marinha,tartaruga do mar,5.0,pt,nctti
+tela plana,tela,plana,tela reta,4.9583,pt,nctti
+tempo real,tempo,real,ao vivo,2.8125,pt,nctti
+terceira idade,idade,terceira,velhice,1.7,pt,nctti
+terceira pessoa,pessoa,terceira,narrador externo,2.0,pt,nctti
+tiro livre,tiro,livre,falta,1.5769,pt,nctti
+trabalho braçal,trabalho,braçal,trabalho manual,3.5455,pt,nctti
+trabalho escravo,trabalho,escravo,trabalho forçado,4.2424,pt,nctti
+vaca louca,vaca,louca,encefalopatia espongiforme,1.2308,pt,nctti
+vinho branco,vinho,branco,vinho,3.4,pt,nctti
+vinho tinto,vinho,tinto,vinho vermelho,4.0833,pt,nctti
+vista grossa,vista,grossa,Este ignorou,0.5,pt,nctti
+viva voz,voz,viva,voz alta,1.6957,pt,nctti
+vôo doméstico,vôo,doméstico,vôo nacional,3.4074,pt,nctti
+vôo internacional,vôo,internacional,viagem internacional,4.9643,pt,nctti
+voto secreto,voto,secreto,voto oculto,4.8214,pt,nctti

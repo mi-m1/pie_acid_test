@@ -1,0 +1,282 @@
+expression,head,modifier,raw_paraphrase,compositionality_score,lang,source
+bankruptcy proceeding,proceeding,bankruptcy,court case,1.62,eng,nctti
+black operation,operation,black,secret operation,2.89,eng,nctti
+field work,work,field,research,0.58,eng,nctti
+marketing consultant,consultant,marketing,Sales Advisor,4.55,eng,nctti
+box office,office,box,movie industry,1.7,eng,nctti
+noise complaint,complaint,noise,protest,2.72,eng,nctti
+pipe dream,dream,pipe,unrealistic,1.05,eng,nctti
+honey trap,trap,honey,lure,0.59,eng,nctti
+acid test,test,acid,crucial appraisal,1.39,eng,nctti
+case study,study,case,study,4.4,eng,nctti
+chain reaction,reaction,chain,series of reactions,4.69,eng,nctti
+ancient history,history,ancient,history,4.0,eng,nctti
+china clay,clay,china,fine clay,3.94,eng,nctti
+divine service,service,divine,religious service,4.25,eng,nctti
+economic aid,aid,economic,financial assistance,4.13,eng,nctti
+lip service,service,lip,insincere agreement,1.69,eng,nctti
+mail service,service,mail,postal service,3.79,eng,nctti
+computer expert,expert,computer,computer specialist,0.89,eng,nctti
+cable car,car,cable,trolley,2.84,eng,nctti
+panda car,car,panda,police car,3.52,eng,nctti
+credit card,card,credit,monetary card,4.39,eng,nctti
+basket case,case,basket,crazy person,4.69,eng,nctti
+life belt,belt,life,flotation devise,0.33,eng,nctti
+rock bottom,bottom,rock,lowest point,4.9,eng,nctti
+swimming pool,pool,swimming,pool,1.37,eng,nctti
+public service,service,public,governmental service,0.81,eng,nctti
+sitting duck,duck,sitting,victim,2.66,eng,nctti
+balance sheet,sheet,balance,financial record,3.85,eng,nctti
+cheat sheet,sheet,cheat,quick reference,3.5,eng,nctti
+black cherry,cherry,black,cherry,3.86,eng,nctti
+guinea pig,pig,guinea,test subject,1.25,eng,nctti
+human being,being,human,person,4.67,eng,nctti
+milk tooth,tooth,milk,baby tooth,3.2,eng,nctti
+cutting edge,edge,cutting,innovation,1.32,eng,nctti
+fine line,line,fine,subtle difference,0.95,eng,nctti
+firing line,line,firing,shooting line,1.0,eng,nctti
+speed limit,limit,speed,maximum speed,3.78,eng,nctti
+sacred cow,cow,sacred,immune person,3.88,eng,nctti
+fall guy,guy,fall,scapegoat,0.35,eng,nctti
+street girl,girl,street,prostitute,2.42,eng,nctti
+Dutch courage,courage,Dutch,alcoholic courage,4.89,eng,nctti
+eternal rest,rest,eternal,death,4.11,eng,nctti
+half sister,sister,half,step sister,3.92,eng,nctti
+labour union,union,labour,workers union,3.32,eng,nctti
+cash cow,cow,cash,easy income,4.66,eng,nctti
+busy bee,bee,busy,busy person,3.25,eng,nctti
+spelling bee,bee,spelling,spelling contest,0.79,eng,nctti
+law firm,firm,law,lawyer,3.88,eng,nctti
+call centre,centre,call,answering service,1.56,eng,nctti
+white noise,noise,white,static,1.64,eng,nctti
+benign tumour,tumour,benign,noncancerous tumour,2.68,eng,nctti
+job fair,fair,job,career expo,1.95,eng,nctti
+baby buggy,buggy,baby,pram,1.22,eng,nctti
+pillow slip,slip,pillow,pillow case,4.47,eng,nctti
+dirty money,money,dirty,illegal money,2.83,eng,nctti
+day shift,shift,day,daytime work,4.68,eng,nctti
+graveyard shift,shift,graveyard,night shift,3.39,eng,nctti
+head hunter,hunter,head,recruiter,1.43,eng,nctti
+traffic control,control,traffic,transportation management,4.41,eng,nctti
+backroom boy,boy,backroom,assistant,3.7,eng,nctti
+old timer,timer,old,veterans,0.6,eng,nctti
+brass ring,ring,brass,prize,1.36,eng,nctti
+ghost town,town,ghost,abandoned town,1.31,eng,nctti
+close call,call,close,scary situation,4.54,eng,nctti
+wet blanket,blanket,wet,loser,3.13,eng,nctti
+smoking jacket,jacket,smoking,formal jacket,1.48,eng,nctti
+wedding anniversary,anniversary,wedding,marriage celebration,3.7,eng,nctti
+banana republic,republic,banana,chaotic government,3.11,eng,nctti
+hen party,party,hen,bachelorette party,1.07,eng,nctti
+news agency,agency,news,press agency,3.79,eng,nctti
+rat race,race,rat,exhausting routine,2.17,eng,nctti
+radioactive material,material,radioactive,hazardous substance,1.52,eng,nctti
+love song,song,love,romantic music,0.54,eng,nctti
+dead end,end,dead,road end,3.04,eng,nctti
+world conference,conference,world,global meeting,0.56,eng,nctti
+insurance policy,policy,insurance,contract,1.7,eng,nctti
+cooking stove,stove,cooking,range,0.21,eng,nctti
+cocktail dress,dress,cocktail,formal dress,3.69,eng,nctti
+disability insurance,insurance,disability,disability assistance,1.17,eng,nctti
+social insurance,insurance,social,government assistance,1.68,eng,nctti
+con artist,artist,con,swindler,1.5,eng,nctti
+heavy cross,cross,heavy,burden,4.25,eng,nctti
+brain drain,drain,brain,loss of intellectuals,4.83,eng,nctti
+end user,user,end,user,3.14,eng,nctti
+silver spoon,spoon,silver,rich life,3.0,eng,nctti
+dust storm,storm,dust,sand storm,4.67,eng,nctti
+sugar daddy,daddy,sugar,benefactor,3.88,eng,nctti
+stag night,night,stag,bachelor party,3.33,eng,nctti
+information age,age,information,digital era,0.96,eng,nctti
+wedding day,day,wedding,marriage date,3.44,eng,nctti
+ground floor,floor,ground,ground level,4.0,eng,nctti
+prison guard,guard,prison,prison warden,4.73,eng,nctti
+baby blues,blues,baby,depression,1.22,eng,nctti
+peace talk,talk,peace,negotiation,0.67,eng,nctti
+beauty sleep,sleep,beauty,nap,4.46,eng,nctti
+fresh water,water,fresh,clean water,3.64,eng,nctti
+sparkling water,water,sparkling,carbonated water,1.25,eng,nctti
+hard shoulder,shoulder,hard,emergency lane,0.74,eng,nctti
+brain teaser,teaser,brain,hard problem,1.52,eng,nctti
+role model,model,role,inspiration,2.26,eng,nctti
+sex bomb,bomb,sex,sexy person,2.5,eng,nctti
+fairy tale,tale,fairy,enchanted story,0.62,eng,nctti
+silver lining,lining,silver,good side,3.71,eng,nctti
+bad hat,hat,bad,trouble maker,1.95,eng,nctti
+old hat,hat,old,old fashioned,1.31,eng,nctti
+music festival,festival,music,shows,1.62,eng,nctti
+old flame,flame,old,past lover,4.47,eng,nctti
+damp squib,squib,damp,failure,3.96,eng,nctti
+loan shark,shark,loan,money lender,0.86,eng,nctti
+narrow escape,escape,narrow,close call,0.61,eng,nctti
+noble gas,gas,noble,chemical element,3.8,eng,nctti
+nest egg,egg,nest,monetary fund,4.93,eng,nctti
+spinning jenny,jenny,spinning,machine,4.79,eng,nctti
+fair play,play,fair,integrity,0.35,eng,nctti
+polo shirt,shirt,polo,shirt,1.32,eng,nctti
+contact lens,lens,contact,eye lens,1.59,eng,nctti
+big cheese,cheese,big,important person,4.67,eng,nctti
+dry land,land,dry,land,3.4,eng,nctti
+best man,man,best,groomsman,1.81,eng,nctti
+entrance hall,hall,entrance,front hall,2.65,eng,nctti
+white spirit,spirit,white,cleaning liquid,4.75,eng,nctti
+blue blood,blood,blue,noble,1.43,eng,nctti
+double whammy,whammy,double,dual threat,0.44,eng,nctti
+night owl,owl,night,nocturnal person,4.61,eng,nctti
+half wit,wit,half,stupid person,2.19,eng,nctti
+big picture,picture,big,whole situation,2.84,eng,nctti
+flower child,child,flower,hippie,0.78,eng,nctti
+sound judgement,judgement,sound,correct judgement,4.82,eng,nctti
+nut case,case,nut,crazy person,4.4,eng,nctti
+insurance company,company,insurance,insurance provider,1.14,eng,nctti
+head teacher,teacher,head,director,4.7,eng,nctti
+jet lag,lag,jet,travel fatigue,0.83,eng,nctti
+zebra crossing,crossing,zebra,pedestrian crossing,,eng,nctti
+incubation period,period,incubation,development time,1.3,eng,nctti
+guilt trip,trip,guilt,guilt source,2.67,eng,nctti
+armchair critic,critic,armchair,bystander,0.91,eng,nctti
+small fry,fry,small,insignificant,0.46,eng,nctti
+copy cat,cat,copy,imitator,2.32,eng,nctti
+rocket science,science,rocket,difficult problem,3.84,eng,nctti
+parking lot,lot,parking,car park,4.83,eng,nctti
+blind alley,alley,blind,unknown territory,0.45,eng,nctti
+Freudian slip,slip,Freudian,subconscious confession,0.36,eng,nctti
+elbow grease,grease,elbow,hard work,2.96,eng,nctti
+bow tie,tie,bow,tie,2.69,eng,nctti
+shrinking violet,violet,shrinking,shy person,2.1,eng,nctti
+fashion plate,plate,fashion,photo,4.58,eng,nctti
+high life,life,high,expensive lifestyle,3.9,eng,nctti
+mother tongue,tongue,mother,native language,2.48,eng,nctti
+snake oil,oil,snake,fake solution,3.62,eng,nctti
+mailing list,list,mailing,address list,3.33,eng,nctti
+shelf life,life,shelf,expiration date,1.38,eng,nctti
+poison pill,pill,poison,emergency exit,0.31,eng,nctti
+loose woman,woman,loose,promiscuous woman,0.48,eng,nctti
+travel guide,guide,travel,guidebook,2.17,eng,nctti
+dark horse,horse,dark,unexpected winner,4.15,eng,nctti
+cocoa butter,butter,cocoa,moisturizer,1.48,eng,nctti
+blue print,print,blue,instructions,1.25,eng,nctti
+double cross,cross,double,betrayal,1.52,eng,nctti
+diamond wedding,wedding,diamond,anniversary,4.45,eng,nctti
+grey matter,matter,grey,brain,5.0,eng,nctti
+rice paper,paper,rice,wrapper,4.58,eng,nctti
+peace conference,conference,peace,peace meeting,2.94,eng,nctti
+swan song,song,swan,final performance,0.72,eng,nctti
+foot soldier,soldier,foot,common soldier,2.59,eng,nctti
+inner product,product,inner,algebraic operation,0.65,eng,nctti
+search engine,engine,search,searching program,1.24,eng,nctti
+iron collar,collar,iron,punishment collar,4.0,eng,nctti
+double Dutch,Dutch,double,nonsense,3.85,eng,nctti
+cloud nine,nine,cloud,state of happiness,1.5,eng,nctti
+private eye,eye,private,detective,4.06,eng,nctti
+disc jockey,jockey,disc,music host,2.08,eng,nctti
+pecking order,order,pecking,hiearchical order,2.38,eng,nctti
+grass root,root,grass,people driven,0.5,eng,nctti
+goose egg,egg,goose,bump,1.93,eng,nctti
+black box,box,black,secret information,0.96,eng,nctti
+melting pot,pot,melting,mixture,4.6,eng,nctti
+think tank,tank,think,research company,0.76,eng,nctti
+brick wall,wall,brick,obstacle,3.16,eng,nctti
+dry wall,wall,dry,plaster board,4.94,eng,nctti
+application form,form,application,form,0.88,eng,nctti
+winter solstice,solstice,winter,shortest day,4.54,eng,nctti
+bad apple,apple,bad,troublemaker,2.93,eng,nctti
+birth rate,rate,birth,birth statistic,4.4,eng,nctti
+crime rate,rate,crime,crime levels,0.86,eng,nctti
+interest rate,rate,interest,profit rate,2.39,eng,nctti
+football season,season,football,sport season,3.37,eng,nctti
+injury time,time,injury,recovery time,2.53,eng,nctti
+rainy season,season,rainy,wet season,0.71,eng,nctti
+dirty word,word,dirty,swear word,2.1,eng,nctti
+word painting,painting,word,music writing,1.41,eng,nctti
+car park,park,car,parking lot,0.88,eng,nctti
+elbow room,room,elbow,space,4.2,eng,nctti
+engine room,room,engine,motor room,1.52,eng,nctti
+lotus position,position,lotus,yoga position,1.29,eng,nctti
+web site,site,web,internet site,1.42,eng,nctti
+lime tree,tree,lime,citrus tree,1.25,eng,nctti
+arcade game,game,arcade,video game,4.52,eng,nctti
+blame game,game,blame,exchanged accusations,3.11,eng,nctti
+video game,game,video,game,4.25,eng,nctti
+health insurance,insurance,health,insurance,0.56,eng,nctti
+radio station,station,radio,radio broadcaster,1.23,eng,nctti
+snail mail,mail,snail,postal service,4.97,eng,nctti
+big wig,wig,big,important person,2.14,eng,nctti
+face value,value,face,apparent value,1.68,eng,nctti
+academy award,award,academy,award,4.78,eng,nctti
+medical procedure,procedure,medical,operation,1.13,eng,nctti
+net income,income,net,profit,2.48,eng,nctti
+silver bullet,bullet,silver,guaranteed solution,2.17,eng,nctti
+silver screen,screen,silver,cinema,4.5,eng,nctti
+smoke screen,screen,smoke,distraction,4.63,eng,nctti
+health care,care,health,preventive medicine,1.14,eng,nctti
+top dog,dog,top,dominant person,3.27,eng,nctti
+home run,run,home,scoring run,1.67,eng,nctti
+gravy train,train,gravy,easy income,0.44,eng,nctti
+dream ticket,ticket,dream,ideal opportunity,1.44,eng,nctti
+bank account,account,bank,bank fund,4.33,eng,nctti
+insane asylum,asylum,insane,mental insitution,3.23,eng,nctti
+critical review,review,critical,analysis,4.61,eng,nctti
+gold mine,mine,gold,source of fortune,2.48,eng,nctti
+bull market,market,bull,rising market,1.0,eng,nctti
+flea market,market,flea,secondhand market,1.18,eng,nctti
+food market,market,food,grocery store,2.28,eng,nctti
+smoking gun,gun,smoking,evidence,1.79,eng,nctti
+memory lane,lane,memory,past,4.39,eng,nctti
+eager beaver,beaver,eager,hard worker,2.88,eng,nctti
+glass ceiling,ceiling,glass,barrier,0.58,eng,nctti
+inner circle,circle,inner,close associates,4.38,eng,nctti
+crash course,course,crash,intensive course,1.05,eng,nctti
+radioactive waste,waste,radioactive,toxic trash,3.82,eng,nctti
+graduate student,student,graduate,student,1.16,eng,nctti
+middle school,school,middle,secondary school,4.04,eng,nctti
+number crunching,crunching,number,calculations,4.6,eng,nctti
+calendar month,month,calendar,period,4.76,eng,nctti
+insider trading,trading,insider,unfair exchanges,1.04,eng,nctti
+carpet bombing,bombing,carpet,massive bombing,2.45,eng,nctti
+tennis elbow,elbow,tennis,elbow injury,2.38,eng,nctti
+blood bath,bath,blood,massacre,4.59,eng,nctti
+low profile,profile,low,subtle,2.04,eng,nctti
+pain killer,killer,pain,analgesics,3.04,eng,nctti
+speed trap,trap,speed,speed check,4.17,eng,nctti
+computer program,program,computer,software,3.72,eng,nctti
+market place,place,market,market,4.8,eng,nctti
+front runner,runner,front,favourite,3.12,eng,nctti
+game plan,plan,game,plan,4.17,eng,nctti
+ivory tower,tower,ivory,isolation,4.46,eng,nctti
+subway system,system,subway,metro,2.64,eng,nctti
+cotton candy,candy,cotton,fluffy candy,4.86,eng,nctti
+eye candy,candy,eye,pleasing image,0.53,eng,nctti
+climate change,change,climate,change in climate,2.21,eng,nctti
+traffic jam,jam,traffic,traffic congestion,0.68,eng,nctti
+fish story,story,fish,exaggerated story,1.75,eng,nctti
+research project,project,research,project,2.14,eng,nctti
+crocodile tear,tear,crocodile,fake tears,4.58,eng,nctti
+cellular phone,phone,cellular,phone,1.17,eng,nctti
+health check,check,health,health evaluation,2.35,eng,nctti
+rat run,run,rat,small road,0.36,eng,nctti
+prison term,term,prison,prison sentence,3.95,eng,nctti
+rush hour,hour,rush,busy time,4.23,eng,nctti
+biological clock,clock,biological,life cycle,4.87,eng,nctti
+grandfather clock,clock,grandfather,clock,1.48,eng,nctti
+skin tone,tone,skin,skin color,3.83,eng,nctti
+monkey business,business,monkey,mischievous behaviour,4.23,eng,nctti
+kangaroo court,court,kangaroo,unauthorized court,3.0,eng,nctti
+big fish,fish,big,important person,0.42,eng,nctti
+leap year,year,leap,bissextile year,0.29,eng,nctti
+agony aunt,aunt,agony,newspaper columnist,2.1,eng,nctti
+mental disorder,disorder,mental,psychological disorder,4.57,eng,nctti
+tear gas,gas,tear,chemical weapon,0.85,eng,nctti
+time difference,difference,time,time gap,4.89,eng,nctti
+closed book,book,closed,mystery,1.52,eng,nctti
+hard drive,drive,hard,computer storage,1.33,eng,nctti
+phone book,book,phone,telephone directory,1.11,eng,nctti
+pocket book,book,pocket,wallet,2.86,eng,nctti
+record book,book,record,log book,0.81,eng,nctti
+life vest,vest,life,flotation device,0.82,eng,nctti
+civil marriage,marriage,civil,legal marriage,3.7,eng,nctti
+front man,man,front,representative,3.95,eng,nctti
+research lab,lab,research,research facility,1.56,eng,nctti
+music journalist,journalist,music,music reporter,4.2,eng,nctti
+couch potato,potato,couch,lazy person,0.86,eng,nctti
+hot potato,potato,hot,controversial issue,0.75,eng,nctti
