@@ -1,3 +1,8 @@
+# Downloaded raw datasets (fetched by preprocessing/src/1_grab_datasets.py)
+data/raw/
+# Derived datasets (built by preprocessing/src/2_process_datasets.py)
+# data/processed/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -216,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# running logs
+preprocessing/scripts/logs/*
+
+# combined.csv
+data/preprocessed/combined.csv
+preprocessing/src/2_process_datasets.py
+
+#raw data folder
+data/raw/*
+

@@ -4,19 +4,25 @@
 #SBATCH --cpus-per-task=2
 #SBATCH --mem=8GB
 #SBATCH --time=02:00:00                
-#SBATCH --output=/mnt/parscratch/users/acq22zm/valeria_book_chapter/preprocessing/scripts/logs/run_paraphrases_%j.out
+# Output path is relative to the submission directory (submit from repo root).
+#SBATCH --output=preprocessing/scripts/logs/run_paraphrases_%j.out
 
 # 3_paraphrases.py does OpenAI API calls + local WordNet lookups: no GPU/CUDA needed.
 
 set -euo pipefail
 
-PROJECT=/mnt/parscratch/users/acq22zm/valeria_book_chapter
+# Submit this job from the repo root, e.g.:
+#   sbatch preprocessing/scripts/run_paraphrases.sh
+# SLURM sets SLURM_SUBMIT_DIR to that directory; fall back to $PWD for a plain
+# `bash run_paraphrases.sh` invocation.
+PROJECT="${SLURM_SUBMIT_DIR:-$PWD}"
 SCRIPT="$PROJECT/preprocessing/src/3_paraphrases.py"
 
 # --- environment -----------------------------------------------------------
+# Conda env is machine-specific; override with CONDA_ENV=... before sbatch.
+CONDA_ENV="${CONDA_ENV:-/mnt/parscratch/users/acq22zm/anaconda/.envs/idioms_acquisition}"
 module load Anaconda3/2022.10
-source activate /mnt/parscratch/users/acq22zm/anaconda/.envs/idioms_acquisition
-export OPENAI_API_KEY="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"
+source activate "$CONDA_ENV"
 
 # --- secrets ---------------------------------------------------------------
 # Provide the key WITHOUT hardcoding it here. Either:

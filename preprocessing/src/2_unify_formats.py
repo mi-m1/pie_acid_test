@@ -2,55 +2,71 @@ import pandas as pd
 from tqdm import tqdm
 import os
 import re
+from pathlib import Path
+
+# All paths are derived from the repo root so the script works after a fresh
+# clone, regardless of where the repo lives or the current working directory.
+# Repo root is two levels up from preprocessing/src/.
+REPO_ROOT = Path(__file__).resolve().parents[2]
+RAW_DIR = REPO_ROOT / "data" / "raw"
+PROC_DIR = REPO_ROOT / "data" / "processed"
+
+
+def raw(*parts):
+    """Build an absolute path under data/raw/ from path components."""
+    return str(RAW_DIR.joinpath(*parts))
 
 
 DATASETS = {
     "nc": {
-        "eng-extra": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/compounds_ramisch/comp-datasets-release-v2/annotations/filtered/en-extra.filtered.csv",
-        "eng": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/compounds_ramisch/comp-datasets-release-v2/annotations/filtered/en.filtered.csv",
-        "fr": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/compounds_ramisch/comp-datasets-release-v2/annotations/filtered/fr.filtered.csv",
-        "pt": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/compounds_ramisch/comp-datasets-release-v2/annotations/filtered/pt.filtered.csv",
+        "eng-extra": raw("compounds_ramisch/comp-datasets-release-v2/annotations/filtered/en-extra.filtered.csv"),
+        "eng": raw("compounds_ramisch/comp-datasets-release-v2/annotations/filtered/en.filtered.csv"),
+        "fr": raw("compounds_ramisch/comp-datasets-release-v2/annotations/filtered/fr.filtered.csv"),
+        "pt": raw("compounds_ramisch/comp-datasets-release-v2/annotations/filtered/pt.filtered.csv"),
     },
 
     "ncs-eng": {
-        "head_mod": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/dataset/en/neutral/P2_sents.csv",
-        "mwe_synonym": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/dataset/en/neutral/P1_sents.csv",
-        "compositionality_score": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/input/sentids_en.csv",
+        "head_mod": raw("eacl2021/noun_compound_senses-main/dataset/en/neutral/P2_sents.csv"),
+        "mwe_synonym": raw("eacl2021/noun_compound_senses-main/dataset/en/neutral/P1_sents.csv"),
+        "compositionality_score": raw("eacl2021/noun_compound_senses-main/input/sentids_en.csv"),
     },
 
     "ncs-pt": {
-        "head_mod": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/dataset/pt/neutral/P2_sents.csv",
-        "mwe_synonym": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/dataset/pt/neutral/P1_sents.csv",
-        "compositionality_score": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/input/sentids_pt.csv",
+        "head_mod": raw("eacl2021/noun_compound_senses-main/dataset/pt/neutral/P2_sents.csv"),
+        "mwe_synonym": raw("eacl2021/noun_compound_senses-main/dataset/pt/neutral/P1_sents.csv"),
+        "compositionality_score": raw("eacl2021/noun_compound_senses-main/input/sentids_pt.csv"),
     },
 
     "semeval":{
-        "train_0shot": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/Data/train_zero_shot.csv",
-        "train_1shot": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/Data/train_one_shot.csv",
-        "dev": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/Data/dev.csv",
-        "dev-labels": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/Data/dev_gold.csv",
-        "test": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/TestData/test.csv",
-        "test-labels": "/mnt/parscratch/users/acq22zm/mwe-workshop/semeval_data/semeval-test_gold_a.csv",
+        "train_0shot": raw("semeval2022_task2/SubTaskA/Data/train_zero_shot.csv"),
+        "train_1shot": raw("semeval2022_task2/SubTaskA/Data/train_one_shot.csv"),
+        "dev": raw("semeval2022_task2/SubTaskA/Data/dev.csv"),
+        "dev-labels": raw("semeval2022_task2/SubTaskA/Data/dev_gold.csv"),
+        "test": raw("semeval2022_task2/SubTaskA/TestData/test.csv"),
+        # The SemEval-2022 Task 2 Subtask A *test gold* labels are not part of
+        # the cloned SemEval repo and are not fetched by 1_grab_datasets.py.
+        # Obtain semeval-test_gold_a.csv separately and place it in data/raw/.
+        "test-labels": raw("semeval-test_gold_a.csv"),
     },
 
     "semeval_b": {
-        "train": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskB/TrainData/train_data.csv",
-        "dev": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskB/EvaluationData/dev.csv",
-        "dev-gold": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskB/EvaluationData/dev.gold.csv",
+        "train": raw("semeval2022_task2/SubTaskB/TrainData/train_data.csv"),
+        "dev": raw("semeval2022_task2/SubTaskB/EvaluationData/dev.csv"),
+        "dev-gold": raw("semeval2022_task2/SubTaskB/EvaluationData/dev.gold.csv"),
     },
 
     "dice": {
-        "dice": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/dice/dice_v4_with_IDs.csv"
+        "dice": raw("dice/dice_v4_with_IDs.csv")
     },
 
     "ncimp": {
-        "scores": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/human_compositionality scores.xlsx",
-        "eng_sent1": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/EN/naturalistics_examplesent1.csv",
-        "eng_sent2": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/EN/naturalistics_examplesent2.csv",
-        "eng_sent3": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/EN/naturalistics_examplesent3.csv",
-        "pt_sent1": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/PT/naturalistics_examplesent1.csv",
-        "pt_sent2": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/PT/naturalistics_examplesent2.csv",
-        "pt_sent3": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/PT/naturalistics_examplesent3.csv",
+        "scores": raw("finding_idiomaticity/dataset/human_compositionality scores.xlsx"),
+        "eng_sent1": raw("finding_idiomaticity/dataset/EN/naturalistics_examplesent1.csv"),
+        "eng_sent2": raw("finding_idiomaticity/dataset/EN/naturalistics_examplesent2.csv"),
+        "eng_sent3": raw("finding_idiomaticity/dataset/EN/naturalistics_examplesent3.csv"),
+        "pt_sent1": raw("finding_idiomaticity/dataset/PT/naturalistics_examplesent1.csv"),
+        "pt_sent2": raw("finding_idiomaticity/dataset/PT/naturalistics_examplesent2.csv"),
+        "pt_sent3": raw("finding_idiomaticity/dataset/PT/naturalistics_examplesent3.csv"),
     }
 
 }
@@ -164,7 +180,7 @@ def run_nc(datasets, name, save_data=False):
 
     # save
     if save_data:
-        data.to_csv("data/processed/nc.csv", index=False)
+        data.to_csv(PROC_DIR / "nc.csv", index=False)
 
     return data
 
@@ -244,7 +260,7 @@ def combine_ncs(dataset, name, save_data=False):
     combined = add_metadata(combined, "nctti")
 
     if save_data:
-        combined.to_csv(f"data/processed/{name}.csv", index=False)
+        combined.to_csv(PROC_DIR / f"{name}.csv", index=False)
 
     return combined
 
@@ -301,7 +317,7 @@ def combine_semeval(datasets, name, save_data=False):
     combined = add_metadata(combined, "semeval_a")
 
     if save_data:
-        combined.to_csv("data/processed/semeval_subtaskA.csv", index=False)
+        combined.to_csv(PROC_DIR / "semeval_subtaskA.csv", index=False)
 
     return combined
 
@@ -391,7 +407,7 @@ def combine_semeval_b(datasets, name, save_data=False):
     combined = add_metadata(combined, "semeval_b")
 
     if save_data:
-        combined.to_csv("data/processed/semeval_subtaskB.csv", index=False)
+        combined.to_csv(PROC_DIR / "semeval_subtaskB.csv", index=False)
 
     return combined
 
@@ -414,7 +430,7 @@ def run_dice(datasets, name, save_data=False):
     df = add_metadata(df, "dice")
 
     if save_data:
-        df.to_csv("data/processed/dice.csv", index=False)
+        df.to_csv(PROC_DIR / "dice.csv", index=False)
 
     return df
 
@@ -465,7 +481,7 @@ def combine_ncimp(datasets, name, save_data=False):
     combined = add_metadata(combined, "ncimp")
 
     if save_data:
-        combined.to_csv(f"data/processed/{name}.csv", index=False)
+        combined.to_csv(PROC_DIR / f"{name}.csv", index=False)
 
     return combined
 
@@ -561,12 +577,14 @@ def unify_all(datasets, save_data=False):
     unified = unified[UNIFIED_COLS]
 
     if save_data:
-        unified.to_csv("data/processed/unified.csv", index=False)
+        unified.to_csv(PROC_DIR / "unified.csv", index=False)
 
     return unified
 
 
 if __name__ == "__main__":
+
+    PROC_DIR.mkdir(parents=True, exist_ok=True)
 
     nc_data = run_nc(DATASETS, "nc", save_data=True)
 

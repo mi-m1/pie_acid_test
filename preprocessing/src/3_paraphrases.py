@@ -1,4 +1,5 @@
 import os
+from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import pandas as pd
@@ -10,9 +11,12 @@ from nltk.corpus import wordnet as wn
 # or an API key installed.
 
 
-UNIFIED_PATH = "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/processed/unified.csv"
+# Paths are derived from the repo root so the script works after a fresh clone.
+# Repo root is two levels up from preprocessing/src/.
+REPO_ROOT = Path(__file__).resolve().parents[2]
+UNIFIED_PATH = str(REPO_ROOT / "data" / "processed" / "unified.csv")
 # single output file holding every paraphrase/synonym source as its own column
-OUTPUT_PATH = "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/processed/paraphrases.csv"
+OUTPUT_PATH = str(REPO_ROOT / "data" / "processed" / "paraphrases.csv")
 
 
 # map the dataset's language codes to full names so the model knows which
