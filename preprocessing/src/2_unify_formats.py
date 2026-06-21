@@ -1,0 +1,591 @@
+import pandas as pd
+from tqdm import tqdm
+import os
+import re
+
+
+DATASETS = {
+    "nc": {
+        "eng-extra": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/compounds_ramisch/comp-datasets-release-v2/annotations/filtered/en-extra.filtered.csv",
+        "eng": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/compounds_ramisch/comp-datasets-release-v2/annotations/filtered/en.filtered.csv",
+        "fr": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/compounds_ramisch/comp-datasets-release-v2/annotations/filtered/fr.filtered.csv",
+        "pt": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/compounds_ramisch/comp-datasets-release-v2/annotations/filtered/pt.filtered.csv",
+    },
+
+    "ncs-eng": {
+        "head_mod": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/dataset/en/neutral/P2_sents.csv",
+        "mwe_synonym": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/dataset/en/neutral/P1_sents.csv",
+        "compositionality_score": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/input/sentids_en.csv",
+    },
+
+    "ncs-pt": {
+        "head_mod": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/dataset/pt/neutral/P2_sents.csv",
+        "mwe_synonym": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/dataset/pt/neutral/P1_sents.csv",
+        "compositionality_score": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/eacl2021/noun_compound_senses-main/input/sentids_pt.csv",
+    },
+
+    "semeval":{
+        "train_0shot": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/Data/train_zero_shot.csv",
+        "train_1shot": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/Data/train_one_shot.csv",
+        "dev": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/Data/dev.csv",
+        "dev-labels": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/Data/dev_gold.csv",
+        "test": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskA/TestData/test.csv",
+        "test-labels": "/mnt/parscratch/users/acq22zm/mwe-workshop/semeval_data/semeval-test_gold_a.csv",
+    },
+
+    "semeval_b": {
+        "train": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskB/TrainData/train_data.csv",
+        "dev": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskB/EvaluationData/dev.csv",
+        "dev-gold": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/semeval2022_task2/SubTaskB/EvaluationData/dev.gold.csv",
+    },
+
+    "dice": {
+        "dice": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/dice/dice_v4_with_IDs.csv"
+    },
+
+    "ncimp": {
+        "scores": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/human_compositionality scores.xlsx",
+        "eng_sent1": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/EN/naturalistics_examplesent1.csv",
+        "eng_sent2": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/EN/naturalistics_examplesent2.csv",
+        "eng_sent3": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/EN/naturalistics_examplesent3.csv",
+        "pt_sent1": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/PT/naturalistics_examplesent1.csv",
+        "pt_sent2": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/PT/naturalistics_examplesent2.csv",
+        "pt_sent3": "/mnt/parscratch/users/acq22zm/valeria_book_chapter/data/raw/finding_idiomaticity/dataset/PT/naturalistics_examplesent3.csv",
+    }
+
+}
+
+NC_RENAME_DICT = {
+    "compound_lemma": "expression",
+    "headLemma": "head",
+    "modifierLemma": "modifier",
+    "compositionality": "compositionality_score",
+    "equivalents": "raw_paraphrases"
+}
+
+NCS_RENAME_DICT = {
+    "compound": "expression",
+    "compositionality": "compositionality_score",
+}
+
+SEMEVAL_RENAME_DICT = {
+    "ID": "original_ID",
+    "Setting": "semeval_setting",
+    "Language": "lang",
+    "MWE": "expression",
+}
+
+SEMEVAL_B_RENAME_DICT = {
+    "ID": "original_ID",
+    "Language": "lang",
+    "MWE1": "expression",
+    "sentence1": "sentence_1",
+    "sentence2": "sentence_2",
+}
+
+DICE_RENAME_DICT = {
+    "ID": "original_ID",
+    "Idiom": "expression",
+    "Sentence_Cleaned": "sentence",
+    "Extracted_Phrase": "extracted_phrase",
+}
+
+ncimp_RENAME_DICT = {
+    "compound": "expression",
+    "original sentence": "sentence",
+    "head_1": "head",
+    "modifier_1": "modifier",
+    "CompositionalityType": "compositionality_type",
+    "CompositionalityToken": "compositionality_token",
+}
+
+
+
+def add_metadata(df, name, ):
+
+    df["source"] = name
+
+    return df
+
+
+
+def combine_nc(datasets, name,):
+
+    dataset_paths = datasets[name]
+    print(dataset_paths)
+
+    # combine eng-extra with eng, and form the english set
+
+    eng = pd.read_csv(dataset_paths["eng"], sep="\t")
+
+    eng_extra = pd.read_csv(dataset_paths["eng-extra"], sep="\t")
+
+    all_eng = pd.concat([eng, eng_extra])
+
+    all_eng["lang"] = "eng"
+
+
+    # combine the rest of the langs with eng
+    rest_langs = ["fr", "pt"]
+
+    rest_langs_dfs = []
+
+    for lang in rest_langs:
+
+        df = pd.read_csv(dataset_paths[lang], sep="\t")
+        df["lang"] = lang
+
+        rest_langs_dfs.append(df)
+
+    all_nc = pd.concat([all_eng, *rest_langs_dfs])
+
+    return all_nc
+
+
+def run_nc(datasets, name, save_data=False):
+
+
+    nc = combine_nc(datasets, name)
+
+    # drop columns that are not needed in the df
+    nc_drop_cols = ["compound_surface", "compound_lemmapos", "nAnnot", "avgHead", "stdevHead", "avgModifier", "stdevModifier", "stdevHeadModifier"]
+
+    nc_dropped = nc.drop(columns=nc_drop_cols)
+
+    nc_dropped = nc_dropped.rename(columns=NC_RENAME_DICT)
+
+
+    # add in metadata
+    data = add_metadata(nc_dropped, "nc")
+
+    #replace "_" with space
+    data["expression"] = data["expression"].apply(lambda x: x.replace("_", " "))
+
+
+    # save
+    if save_data:
+        data.to_csv("data/processed/nc.csv", index=False)
+
+    return data
+
+
+
+###### NCS ######
+
+
+
+# leading "This is a/an" (eng) or "Este é um / Esta é uma / ..." (pt) templates
+NCS_TEMPLATE_PREFIX = {
+    "eng": r"^This is an?\s+",
+    "pt": r"^(Este|Esta|Estes|Estas|Isto)\s+(é|são)\s+(?:(umas|uma|uns|um|os|as|o|a)\s+)?",
+}
+
+
+def strip_template(text, lang):
+    """Remove the demonstrative-copula template ("This is a X" / "Este é um X .")
+    so that only the head/modifier/synonym phrase remains."""
+    text = re.sub(NCS_TEMPLATE_PREFIX[lang], "", str(text))
+    text = re.sub(r"\s*\.?\s*$", "", text)  # strip trailing " ." / whitespace (pt)
+    return text.strip()
+
+
+def extract_head_mod(df, lang):
+    df["head"] = df["head only"].apply(lambda x: strip_template(x, lang))
+    df["modifier"] = df["modifier only"].apply(lambda x: strip_template(x, lang))
+
+    return df
+
+
+
+def extract_raw_paraphrase(df, lang):
+
+    df["raw_paraphrase"] = df["mwe synonym"].apply(lambda x: strip_template(x, lang))
+
+    return df
+
+
+def combine_ncs(dataset, name, save_data=False):
+
+    dataset_paths = dataset[name]
+
+    # language drives the template-stripping; ncs-eng -> eng, otherwise pt
+    lang = "eng" if name == "ncs-eng" else "pt"
+
+    snapshots = []
+
+    for feature, filepath in dataset_paths.items():
+
+        df = pd.read_csv(filepath)
+
+        if feature == "head_mod":
+            hm_extracted = extract_head_mod(df, lang)
+            snapshots.append(hm_extracted)
+
+        elif feature == "mwe_synonym":
+            rp_extracted = extract_raw_paraphrase(df, lang)
+            snapshots.append(rp_extracted)
+
+        elif feature == "compositionality_score":
+            comp = df[["compound", "compositionality"]]
+            snapshots.append(comp)
+
+    combined = snapshots[0]
+    for snapshot in snapshots[1:]:
+        combined = combined.merge(snapshot, on="compound")
+
+    # remove unnecessary columns
+
+    columns_to_drop = ['neutral sentence_x', 'neutral sentence_y', 'mwe synonym', 'head only', 'modifier only',]
+
+    combined = combined.drop(columns=columns_to_drop).rename(columns=NCS_RENAME_DICT)
+
+    combined["lang"] = lang
+
+    combined = add_metadata(combined, "nctti")
+
+    if save_data:
+        combined.to_csv(f"data/processed/{name}.csv", index=False)
+
+    return combined
+
+
+
+###### SEMEVAL ####
+
+
+
+def join_split_and_label(semeval_files, split_name):
+
+    #combine the test with test-labels
+    df = pd.read_csv(semeval_files[split_name])
+
+    if split_name == "test":
+        labels = "test-labels"
+    elif split_name == "dev":
+        labels = "dev-labels"
+
+    df_labels = pd.read_csv(semeval_files[labels])
+    df_combined = df.merge(df_labels, on=["ID", "Language"]).drop(columns=["DataID"])
+
+    df_combined["original_split"] = split_name
+
+    return df_combined
+
+
+def combine_semeval(datasets, name, save_data=False):
+
+    semeval_files = datasets[name]
+
+    #combine test with test-labels
+    df_test = join_split_and_label(semeval_files, "test")
+
+    #combined dev with dev-labels
+    df_dev = join_split_and_label(semeval_files, "dev")
+
+    # combine the rest of the files
+
+    splits = list(semeval_files.keys())
+    nonTest_splits = [x for x in splits if "test" not in x and "dev" not in x]
+
+    print(nonTest_splits)
+
+    train_dfs = [pd.read_csv(semeval_files[x]) for x in nonTest_splits]
+
+    for df in train_dfs:
+        df["original_split"] = "train"
+
+    all_dfs = [*train_dfs, df_test, df_dev]
+
+    combined = pd.concat(all_dfs, ignore_index=True).drop(columns=["DataID", "Previous", "Target", "Next"]).rename(columns=SEMEVAL_RENAME_DICT)
+
+    combined = add_metadata(combined, "semeval_a")
+
+    if save_data:
+        combined.to_csv("data/processed/semeval_subtaskA.csv", index=False)
+
+    return combined
+
+
+
+###### SEMEVAL SubTaskB ####
+
+
+def _common_affix_diff(s1, s2):
+    """Fallback: strip the shared char prefix/suffix of two strings and return
+    the differing middle of s2 (used when the MWE can't be located in s1)."""
+    n = min(len(s1), len(s2))
+    p = 0
+    while p < n and s1[p] == s2[p]:
+        p += 1
+    q = 0
+    while q < n - p and s1[-1 - q] == s2[-1 - q]:
+        q += 1
+    para = s2[p: len(s2) - q].strip()
+    return para if para else pd.NA
+
+
+def extract_paraphrase(mwe, s1, s2):
+    """In SubTaskB, sentence_1 contains the expression (MWE1) and sentence_2 is
+    the same sentence with the expression swapped for its paraphrase. Locate the
+    MWE in sentence_1 and return whatever text replaced it in sentence_2.
+
+    Anchoring on the MWE span (rather than a plain char diff) keeps words the
+    expression and paraphrase happen to share, e.g. "birth rate" -> "birth
+    statistic" returns the full "birth statistic", not just "statistic".
+    """
+    if not (isinstance(mwe, str) and isinstance(s1, str) and isinstance(s2, str)):
+        return pd.NA
+
+    idx = s1.lower().find(mwe.lower())
+    if idx == -1:
+        return _common_affix_diff(s1, s2)
+
+    prefix = s1[:idx]
+    suffix = s1[idx + len(mwe):]
+
+    # sentence_2 should be prefix + paraphrase + suffix (context preserved)
+    if s2.startswith(prefix) and s2.endswith(suffix) and len(s2) >= len(prefix) + len(suffix):
+        return s2[len(prefix): len(s2) - len(suffix)].strip()
+
+    return _common_affix_diff(s1, s2)
+
+
+def combine_semeval_b(datasets, name, save_data=False):
+    """Build the SubTaskB (sentence-pair similarity) data, keeping only rows
+    where sim == 1.0. Only train and dev have gold sim labels, so test/eval
+    are excluded."""
+
+    semeval_files = datasets[name]
+
+    # train_data already carries the sim column
+    train = pd.read_csv(semeval_files["train"])
+    train["original_split"] = "train"
+
+    # dev needs its gold labels joined on (ID, Language)
+    dev = pd.read_csv(semeval_files["dev"])
+    dev_gold = pd.read_csv(semeval_files["dev-gold"])
+    dev = dev.merge(dev_gold[["ID", "Language", "sim"]], on=["ID", "Language"], how="inner")
+    dev["original_split"] = "dev"
+
+    # rename before concat: train uses sentence_1/2 natively, dev uses sentence1/2,
+    # so normalise the column names first to avoid duplicate columns
+    train = train.rename(columns=SEMEVAL_B_RENAME_DICT)
+    dev = dev.rename(columns=SEMEVAL_B_RENAME_DICT)
+
+    combined = pd.concat([train, dev], ignore_index=True)
+
+    # sim is a string ("1"/"None") in train and a float in dev.gold -> normalise
+    combined["sim"] = pd.to_numeric(combined["sim"], errors="coerce")
+
+    # keep only the equivalent (sim == 1.0) pairs
+    combined = combined[combined["sim"] == 1.0].reset_index(drop=True)
+
+    # the bare paraphrase is whatever replaced the expression in sentence_2
+    combined["raw_paraphrase"] = combined.apply(
+        lambda r: extract_paraphrase(r["expression"], r["sentence_1"], r["sentence_2"]), axis=1
+    )
+
+    keep_cols = ["original_ID", "lang", "expression", "MWE2", "sentence_1", "sentence_2", "raw_paraphrase", "sim", "original_split"]
+    combined = combined[keep_cols]
+
+    combined = add_metadata(combined, "semeval_b")
+
+    if save_data:
+        combined.to_csv("data/processed/semeval_subtaskB.csv", index=False)
+
+    return combined
+
+
+
+###### DICE #####
+
+def run_dice(datasets, name, save_data=False):
+
+    dice_path = datasets[name][name]
+
+    df = pd.read_csv(dice_path)
+
+    # drop the raw (uncleaned) sentence; Sentence_Cleaned becomes the sentence column
+    df = df.drop(columns=["Sentence_Original"]).rename(columns=DICE_RENAME_DICT)
+
+    # DICE is English only; label is "i" (idiomatic) / "l" (literal)
+    df["lang"] = "eng"
+
+    df = add_metadata(df, "dice")
+
+    if save_data:
+        df.to_csv("data/processed/dice.csv", index=False)
+
+    return df
+
+
+
+###### NCIMP #####
+
+
+def combine_ncimp(datasets, name, save_data=False):
+    """Build the ncimp dataset at token level: one row per naturalistic example
+    sentence, carrying both the type-level (context-independent) and token-level
+    (in-context) human compositionality scores."""
+
+    paths = datasets[name]
+
+    # human_compositionality scores.xlsx holds the type/token scores; the xlsx
+    # 'language' column uses 'en'/'pt' codes
+    scores = pd.read_excel(paths["scores"])
+    scores = scores[scores["experiment_type"] == "Naturalistic"]
+
+    snapshots = []
+
+    for lang_label, lang_code in [("eng", "en"), ("pt", "pt")]:
+        for i in [1, 2, 3]:
+
+            # the actual example-sentence text lives in the per-file CSVs
+            raw = pd.read_csv(paths[f"{lang_label}_sent{i}"])
+
+            # bare head/modifier words live in head_1/modifier_1 (the "original
+            # head/modifier only" columns are full sentences, not words). Only the
+            # EN files carry these; PT has no bare-word column, so it stays NaN.
+            keep = ["compound", "original sentence"]
+            keep += [c for c in ("head_1", "modifier_1") if c in raw.columns]
+            sent_df = raw[keep]
+
+            # the matching scores for this language + example-sentence file
+            fname = f"naturalistics_examplesent{i}.csv"
+            sub = scores[(scores["language"] == lang_code) & (scores["file"].str.endswith(fname))]
+            sub = sub[["compound", "CompositionalityType", "CompositionalityToken"]]
+
+            merged = sub.merge(sent_df, on="compound")
+            merged["lang"] = lang_label
+
+            snapshots.append(merged)
+
+    combined = pd.concat(snapshots, ignore_index=True).rename(columns=ncimp_RENAME_DICT)
+
+    combined = add_metadata(combined, "ncimp")
+
+    if save_data:
+        combined.to_csv(f"data/processed/{name}.csv", index=False)
+
+    return combined
+
+
+###### UNIFY ALL ######
+
+
+# normalise the various language codes to one scheme so the same language gets
+# the same code across every source (nc/nctti/ncimp use eng/pt/fr; semeval uses
+# the uppercase EN/PT/GL)
+LANG_NORMALIZE = {
+    "eng": "eng", "en": "eng", "EN": "eng",
+    "pt": "pt", "PT": "pt", "por": "pt",
+    "fr": "fr", "FR": "fr", "fra": "fr",
+    "gl": "gl", "GL": "gl", "glg": "gl",
+}
+
+
+# the focused, source-agnostic schema the unified dataframe exposes
+UNIFIED_COLS = [
+    "source",                  # which dataset the row came from
+    "lang",                    # normalised language code
+    "expression",              # the MWE / compound
+    "head",                    # head of the compound (nc / nctti)
+    "modifier",                # modifier of the compound (nc / nctti)
+    "label",                   # idiomatic-vs-literal style label (semeval_a / dice)
+    "compositionality_score",  # type-level human score (nc / nctti)
+    "compositionality_type",   # ncimp context-independent score
+    "compositionality_token",  # ncimp in-context (per-sentence) score
+    "raw_paraphrase",          # original paraphrase / synonym for the expression
+    "original_split",          # the source's own train/dev/test split (semeval a & b)
+]
+
+# each unified column is filled from the first source column that exists and is
+# non-null, in priority order (different sources name the same thing differently)
+COALESCE_MAP = {
+    "label": ["label", "Label"],
+    # nctti and semeval_b both expose "raw_paraphrase" directly; nc uses the
+    # plural "raw_paraphrases"
+    "raw_paraphrase": ["raw_paraphrase", "raw_paraphrases"],
+}
+
+
+def coalesce_columns(df, target, sources):
+    """Fill `target` from the first present, non-null `sources` column per row."""
+    present = [c for c in sources if c in df.columns]
+
+    if not present:
+        df[target] = pd.NA
+        return df
+
+    series = df[present[0]].copy()
+    for col in present[1:]:
+        series = series.fillna(df[col])
+
+    df[target] = series
+    return df
+
+
+def unify_all(datasets, save_data=False):
+    """Build every dataset and stack them into one long-format dataframe with a
+    single, source-agnostic schema (see UNIFIED_COLS).
+
+    Each row only fills the columns its source provides (everything else is
+    NaN). Source-specific column names (e.g. nc's "raw_paraphrases", semeval
+    SubTaskB's "sentence_2") are coalesced onto the shared columns first.
+    """
+
+    frames = [
+        run_nc(datasets, "nc"),
+        combine_ncs(datasets, "ncs-eng"),
+        combine_ncs(datasets, "ncs-pt"),
+        combine_semeval(datasets, "semeval"),
+        combine_semeval_b(datasets, "semeval_b"),
+        run_dice(datasets, "dice"),
+        combine_ncimp(datasets, "ncimp"),
+    ]
+
+    unified = pd.concat(frames, ignore_index=True)
+
+    # unify language codes across sources (e.g. EN -> eng)
+    unified["lang"] = unified["lang"].map(LANG_NORMALIZE).fillna(unified["lang"])
+
+    # collapse the differently-named source columns onto the shared schema
+    for target, sources in COALESCE_MAP.items():
+        unified = coalesce_columns(unified, target, sources)
+
+    # any unified column a source never produced is created as all-NaN
+    for col in UNIFIED_COLS:
+        if col not in unified.columns:
+            unified[col] = pd.NA
+
+    unified = unified[UNIFIED_COLS]
+
+    if save_data:
+        unified.to_csv("data/processed/unified.csv", index=False)
+
+    return unified
+
+
+if __name__ == "__main__":
+
+    nc_data = run_nc(DATASETS, "nc", save_data=True)
+
+    ncs_eng_data = combine_ncs(DATASETS, "ncs-eng", save_data=True)
+
+    ncs_pt_data = combine_ncs(DATASETS, "ncs-pt", save_data=True)
+
+    semeval_data = combine_semeval(DATASETS, "semeval", save_data=True)
+
+    semeval_b_data = combine_semeval_b(DATASETS, "semeval_b", save_data=True)
+
+    dice_data = run_dice(DATASETS, "dice", save_data=True)
+
+    ncimp_data = combine_ncimp(DATASETS, "ncimp", save_data=True)
+
+    unified_data = unify_all(DATASETS, save_data=True)
+
+
+
+
+
+
