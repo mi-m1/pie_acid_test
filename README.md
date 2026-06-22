@@ -63,3 +63,25 @@ sbatch preprocessing/scripts/run_paraphrases.sh
 The script loads the conda environment and expects `OPENAI_API_KEY` to be
 exported beforehand or placed in `~/.openai_env` (`chmod 600`). Logs are
 written to `preprocessing/scripts/logs/`.
+
+## Embeddings
+
+Dense embeddings are stored under `embeddings/`. They were generated from the
+current `main` versions of:
+
+- `data/processed/unified.csv`
+  - rows: 16,429
+  - sha256: `82c9e6a5ef30969c8048778b1ff833dbd13caa60e778997764f1e91d24a556c7`
+- `data/processed/paraphrases.csv`
+  - rows: 1,121
+  - sha256: `b11be82e97b466fc6898fa39616f9683e4534fc8b269c833c381eb3230ef71ed`
+
+Available embedding sets:
+
+| Directory | Model | Rows | Unique texts | Dimension | Pooling | Normalized |
+| --- | --- | ---: | ---: | ---: | --- | --- |
+| `embeddings/xlm-roberta-base/` | `xlm-roberta-base` | 16,429 | 19,488 | 768 | `mean` | no |
+| `embeddings/BAAI-bge-m3/` | `BAAI/bge-m3` | 16,429 | 19,488 | 1024 | `cls` | yes |
+
+See `embeddings/README.md` and each model directory for metadata, checksums,
+and shard reconstruction commands.
