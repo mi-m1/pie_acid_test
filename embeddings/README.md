@@ -31,6 +31,11 @@ Rodrigo's `fake_dataset.json`, plus `dataset` and `lang` fields for filtering:
 `label`. The JSON exports include the 1,848 rows with complete head, modifier,
 and paraphrase embeddings.
 
+`json_format_variable_mwe/` contains a separate sharded JSON export for the
+labeled SemEval-A and DICE rows. These expressions can have more than two
+words, so the records use variable fields `w1..wN` and `v1..vN`, where
+`N == n_words`.
+
 Each model directory contains:
 
 - `unique_text_metadata.csv`

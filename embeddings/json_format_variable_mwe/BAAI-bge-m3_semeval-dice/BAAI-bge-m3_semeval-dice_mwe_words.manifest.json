@@ -1,0 +1,75 @@
+{
+  "model_name": "BAAI/bge-m3",
+  "embedding_dim": 1024,
+  "rows": 9778,
+  "sources": [
+    "semeval_a",
+    "dice"
+  ],
+  "source_counts": {
+    "semeval_a": 7712,
+    "dice": 2066
+  },
+  "label_counts": {
+    "LITERAL": 5452,
+    "IDIOMATIC": 4326
+  },
+  "max_words": 7,
+  "unique_words_embedded": 1229,
+  "schema_fixed_fields": [
+    "id",
+    "dataset",
+    "lang",
+    "expression",
+    "n_words",
+    "paraphrase",
+    "vp",
+    "label",
+    "split"
+  ],
+  "schema_dynamic_fields": "w1..wN and v1..vN, where N == n_words",
+  "parts": [
+    {
+      "name": "BAAI-bge-m3_semeval-dice_mwe_words.part-000.json",
+      "rows": 1565,
+      "bytes": 50313052,
+      "sha256": "9b7bbcaed26aba8b6447bcaa1f1bdd1926a18f4db4ddc00a31e8539bb4b2b96f"
+    },
+    {
+      "name": "BAAI-bge-m3_semeval-dice_mwe_words.part-001.json",
+      "rows": 1565,
+      "bytes": 50309980,
+      "sha256": "965ada4a9b60ba4bcdc6b6e732dc92bbc068d744f131aba53dfa745600d0c2db"
+    },
+    {
+      "name": "BAAI-bge-m3_semeval-dice_mwe_words.part-002.json",
+      "rows": 1679,
+      "bytes": 50300090,
+      "sha256": "9e7ee1f5a2c85c861972cad4112e464541698f636a3b7f0b54fdaff1ee1cf5d0"
+    },
+    {
+      "name": "BAAI-bge-m3_semeval-dice_mwe_words.part-003.json",
+      "rows": 1565,
+      "bytes": 50303984,
+      "sha256": "1e3ab209559a1f69e68b1ef2a3dc32e94717c80aec82093ba2235ac3d8019c3a"
+    },
+    {
+      "name": "BAAI-bge-m3_semeval-dice_mwe_words.part-004.json",
+      "rows": 1497,
+      "bytes": 50315473,
+      "sha256": "a2d1ee0f9daf8d6cb16717e00c31368f361f547dde36f7ad7047d93ca7cb5e53"
+    },
+    {
+      "name": "BAAI-bge-m3_semeval-dice_mwe_words.part-005.json",
+      "rows": 1100,
+      "bytes": 50306152,
+      "sha256": "75bba85d09eeed9aec6fb890f6f30dca90099aedfb8905f74e4d31db00e413f9"
+    },
+    {
+      "name": "BAAI-bge-m3_semeval-dice_mwe_words.part-006.json",
+      "rows": 807,
+      "bytes": 36063810,
+      "sha256": "25168182cfa09ec3e6ec76c449d3a9bf21446d9e498f53994c489b4e1c8c622a"
+    }
+  ]
+}
