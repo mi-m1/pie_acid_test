@@ -1,7 +1,7 @@
 # Variable-Length MWE JSON
 
-This directory contains a separate JSON export for the labeled SemEval and DICE
-rows where expressions are not restricted to binary noun compounds.
+This directory contains a separate JSON export for the labeled SemEval-A and
+DICE rows where expressions are not restricted to binary noun compounds.
 
 The export includes:
 
@@ -28,7 +28,10 @@ Each JSON record has fixed metadata fields and variable word/vector fields:
   "paraphrase": "gibberish",
   "vp": [0.0],
   "label": "LITERAL",
+  "label_head_modifier": "UNKNOWN",
+  "label_idiomaticity": "LITERAL",
   "split": "test",
+  "original_split": "train",
   "w1": "double",
   "w2": "dutch",
   "v1": [0.0],
@@ -38,11 +41,20 @@ Each JSON record has fixed metadata fields and variable word/vector fields:
 
 For longer expressions, fields continue as `w3`, `v3`, ..., up to `n_words`.
 
+Fields:
+
+- `dataset`: source dataset, either `semeval_a` or `dice`.
+- `split`: normalized split for train/dev/test filtering.
+- `original_split`: original dataset split when present; otherwise empty.
+- `label`: backward-compatible label field. For this variable-length MWE export it matches `label_idiomaticity`.
+- `label_head_modifier`: head/modifier compositionality target, one of `LOW`, `MID`, `HIGH`, or `UNKNOWN`. It is `UNKNOWN` for SemEval-A and DICE.
+- `label_idiomaticity`: idiomatic/literal target, either `IDIOMATIC` or `LITERAL` for all rows in this export.
+
 ## Files
 
 The files are sharded because the full JSON arrays are larger than GitHub's
 single-file limit. Each `.part-*.json` file is a valid JSON array. The manifest
-records row counts, checksums, and part names.
+records row counts, checksums, schema fields, and part names.
 
 | Directory | Model | Rows | Parts | Vector dim |
 | --- | --- | ---: | ---: | ---: |
@@ -59,5 +71,11 @@ records = []
 for part in sorted(Path("xlm-roberta-base_semeval-dice").glob("*.part-*.json")):
     records.extend(json.loads(part.read_text()))
 
-print(len(records))
+train_records = [record for record in records if record["split"] == "train"]
+idiomatic_records = [
+    record for record in records
+    if record["label_idiomaticity"] == "IDIOMATIC"
+]
+
+print(len(records), len(train_records), len(idiomatic_records))
 ```

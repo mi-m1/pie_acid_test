@@ -25,45 +25,48 @@
     "paraphrase",
     "vp",
     "label",
-    "split"
+    "label_head_modifier",
+    "label_idiomaticity",
+    "split",
+    "original_split"
   ],
   "schema_dynamic_fields": "w1..wN and v1..vN, where N == n_words",
   "parts": [
     {
       "name": "xlm-roberta-base_semeval-dice_mwe_words.part-000.json",
-      "rows": 2097,
-      "bytes": 50308456,
-      "sha256": "3693feb07ac741abd9f81659d7b2192b78f7b2c8ec2b1a5547cab1c6e5baf90f"
+      "rows": 2090,
+      "bytes": 50326591,
+      "sha256": "50b4ff9fecd19b43399e656372f32550abc7ada236d9ab57327ce237478e2382"
     },
     {
       "name": "xlm-roberta-base_semeval-dice_mwe_words.part-001.json",
-      "rows": 2178,
-      "bytes": 50320005,
-      "sha256": "4d0aaccd5dedc669333bd0c9289681be1aefb1ffd82bb369a45fffbbe6470064"
+      "rows": 2170,
+      "bytes": 50321133,
+      "sha256": "a6590b7df0effc8dc3f83e9f795be895a9de29643899ef585c5043f4a3774f5e"
     },
     {
       "name": "xlm-roberta-base_semeval-dice_mwe_words.part-002.json",
-      "rows": 2131,
-      "bytes": 50318849,
-      "sha256": "c092b1af93c49bf7b9080f681046d7e980b555aeec9f96ff727d66dd755fac85"
+      "rows": 2123,
+      "bytes": 50312890,
+      "sha256": "4d346855086b026b76ea62e2cd792111b588837f30bdb329d379f4e347fc73d6"
     },
     {
       "name": "xlm-roberta-base_semeval-dice_mwe_words.part-003.json",
-      "rows": 1854,
-      "bytes": 50303536,
-      "sha256": "a497c1b9d8bf1b6f54f9a79ca627ef6c24ac215a2e9495c4049fd0def6750fa7"
+      "rows": 1857,
+      "bytes": 50322591,
+      "sha256": "d205ab7f1783eb37a03f9b1c4b4d3d9d3d0173262710d2e9e1a9cc1458bce3b3"
     },
     {
       "name": "xlm-roberta-base_semeval-dice_mwe_words.part-004.json",
-      "rows": 1495,
-      "bytes": 50324621,
-      "sha256": "2df82839a4e1c8a85b2d9ba2e302af52b964751d8c294f546da9f23fc0c6c792"
+      "rows": 1481,
+      "bytes": 50326940,
+      "sha256": "2b81df0cd6adb899654ee6ee6682f676bc76976ddbcea677153253666e6ea958"
     },
     {
       "name": "xlm-roberta-base_semeval-dice_mwe_words.part-005.json",
-      "rows": 23,
-      "bytes": 551660,
-      "sha256": "6d520709d9082e28c941677af3ab4d66b3b0974da78b328564218a36d3a59e9c"
+      "rows": 57,
+      "bytes": 1371948,
+      "sha256": "3fd56daff183eaf9833d702c6230064ec70d22b6eb9e832322cd396894d8cbe1"
     }
   ]
 }

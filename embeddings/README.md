@@ -26,15 +26,25 @@ columns in `paraphrases.csv` are not used as embedding input.
 ## JSON Format
 
 `json_format/` contains compound-only JSON exports using the schema from
-Rodrigo's `fake_dataset.json`, plus `dataset` and `lang` fields for filtering:
-`id`, `dataset`, `lang`, `w1`, `w2`, `paraphrase`, `v1`, `v2`, `vp`, and
-`label`. The JSON exports include the 1,848 rows with complete head, modifier,
-and paraphrase embeddings.
+Rodrigo's `fake_dataset.json`, plus fields for dataset, language, split, and
+the two target labels. The JSON exports include the 1,848 rows with complete
+head, modifier, and paraphrase embeddings.
 
 `json_format_variable_mwe/` contains a separate sharded JSON export for the
 labeled SemEval-A and DICE rows. These expressions can have more than two
 words, so the records use variable fields `w1..wN` and `v1..vN`, where
 `N == n_words`.
+
+All JSON exports include `split` for train/dev/test filtering and
+`original_split` when the source dataset provides one. They also separate the
+two target labels:
+
+- `label_head_modifier`: `LOW`, `MID`, `HIGH`, or `UNKNOWN`
+- `label_idiomaticity`: `IDIOMATIC`, `LITERAL`, or `UNKNOWN`
+
+The older `label` field remains for backward compatibility. In the compound
+files it matches `label_head_modifier`; in the SemEval-A/DICE variable-length
+files it matches `label_idiomaticity`.
 
 Each model directory contains:
 
