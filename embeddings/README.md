@@ -23,6 +23,13 @@ columns in `paraphrases.csv` are not used as embedding input.
 | `xlm-roberta-base/` | `xlm-roberta-base` | 16,429 | 19,488 | 768 | `mean` | no |
 | `BAAI-bge-m3/` | `BAAI/bge-m3` | 16,429 | 19,488 | 1024 | `cls` | yes |
 
+## JSON Format
+
+`json_format/` contains compound-only JSON exports using the schema from
+Rodrigo's `fake_dataset.json`: `id`, `w1`, `w2`, `paraphrase`, `v1`, `v2`,
+`vp`, and `label`. The JSON exports include the 1,848 rows with complete
+head, modifier, and paraphrase embeddings.
+
 Each model directory contains:
 
 - `unique_text_metadata.csv`

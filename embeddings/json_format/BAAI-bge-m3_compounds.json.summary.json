@@ -1,0 +1,17 @@
+{
+  "output": "embeddings/rodrigo_json/BAAI-bge-m3_compounds.json",
+  "rows": 1848,
+  "bytes": 59230797,
+  "sha256": "70105784c91bc5d13c0c1a5ce4962d85d0adc5534c9c3258cea777825ab8b791",
+  "schema": [
+    "id",
+    "w1",
+    "w2",
+    "paraphrase",
+    "v1",
+    "v2",
+    "vp",
+    "label"
+  ],
+  "source_embedding_dir": "embeddings/BAAI-bge-m3"
+}

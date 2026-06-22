@@ -1,0 +1,17 @@
+{
+  "output": "embeddings/rodrigo_json/xlm-roberta-base_compounds.json",
+  "rows": 1848,
+  "bytes": 44147426,
+  "sha256": "44173f778edc2f2da9bd4063c5436dc1c5a7a02bb5483f9fc1b2b49c05b9ded4",
+  "schema": [
+    "id",
+    "w1",
+    "w2",
+    "paraphrase",
+    "v1",
+    "v2",
+    "vp",
+    "label"
+  ],
+  "source_embedding_dir": "embeddings/xlm-roberta-base"
+}
