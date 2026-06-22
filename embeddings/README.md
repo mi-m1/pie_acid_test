@@ -26,9 +26,10 @@ columns in `paraphrases.csv` are not used as embedding input.
 ## JSON Format
 
 `json_format/` contains compound-only JSON exports using the schema from
-Rodrigo's `fake_dataset.json`: `id`, `w1`, `w2`, `paraphrase`, `v1`, `v2`,
-`vp`, and `label`. The JSON exports include the 1,848 rows with complete
-head, modifier, and paraphrase embeddings.
+Rodrigo's `fake_dataset.json`, plus `dataset` and `lang` fields for filtering:
+`id`, `dataset`, `lang`, `w1`, `w2`, `paraphrase`, `v1`, `v2`, `vp`, and
+`label`. The JSON exports include the 1,848 rows with complete head, modifier,
+and paraphrase embeddings.
 
 Each model directory contains:
 
