@@ -372,9 +372,9 @@ def extract_paraphrase(mwe, s1, s2):
 
 
 def combine_semeval_b(datasets, name, save_data=False):
-    """Build the SubTaskB (sentence-pair similarity) data, keeping only rows
-    where sim == 1.0. Only train and dev have gold sim labels, so test/eval
-    are excluded."""
+    """Build the SubTaskB (sentence-pair similarity) data, labelling each row
+    by its sim value: sim == 1 -> idiomatic ("i"), sim == None -> literal ("l").
+    Only train and dev have gold sim labels, so test/eval are excluded."""
 
     semeval_files = datasets[name]
 
@@ -396,24 +396,30 @@ def combine_semeval_b(datasets, name, save_data=False):
     combined = pd.concat([train, dev], ignore_index=True)
 
     # sim is a string ("1"/"None") in train and a float in dev.gold -> normalise
+    # ("None" / missing becomes NaN here)
     combined["sim"] = pd.to_numeric(combined["sim"], errors="coerce")
 
-    # keep only the equivalent (sim == 1.0) pairs
-    combined = combined[combined["sim"] == 1.0].reset_index(drop=True)
+    # label the expression by sim: sim == 1 -> idiomatic ("i"), sim == None -> literal ("l")
+    combined["label"] = pd.Series(
+        pd.NA, index=combined.index, dtype="object"
+    )
+    combined.loc[combined["sim"] == 1.0, "label"] = "i"
+    combined.loc[combined["sim"].isna(), "label"] = "l"
+
+    # keep only the clearly-labelled pairs (drops dev rows with intermediate sim)
+    combined = combined[combined["label"].notna()].reset_index(drop=True)
 
     # the bare paraphrase is whatever replaced the expression in sentence_2
     combined["raw_paraphrase"] = combined.apply(
         lambda r: extract_paraphrase(r["expression"], r["sentence_1"], r["sentence_2"]), axis=1
     )
 
-    keep_cols = ["original_ID", "lang", "expression", "MWE2", "sentence_1", "sentence_2", "raw_paraphrase", "sim", "original_split"]
+    keep_cols = ["original_ID", "lang", "expression", "MWE2", "sentence_1", "sentence_2", "raw_paraphrase", "sim", "label", "original_split"]
     combined = combined[keep_cols]
 
-    # SubTaskB has no idiomatic/literal label; the dimension that varies per
-    # expression is the paraphrase. Keep one row per (expression, raw_paraphrase)
-    # so distinct paraphrases survive but repeats of the same paraphrase across
-    # different sentences are dropped (mirrors the DICE / SubTaskA dedup).
-    combined = combined.drop_duplicates(subset=["expression", "raw_paraphrase"]).reset_index(drop=True)
+    # Keep one row per (expression, label) so each expression yields at most one
+    # idiomatic ("i") and one literal ("l") row (mirrors the DICE / SubTaskA dedup).
+    combined = combined.drop_duplicates(subset=["expression", "label"]).reset_index(drop=True)
 
     combined = add_metadata(combined, "semeval_b")
 
