@@ -314,6 +314,11 @@ def combine_semeval(datasets, name, save_data=False):
 
     combined = pd.concat(all_dfs, ignore_index=True).drop(columns=["DataID", "Previous", "Target", "Next"]).rename(columns=SEMEVAL_RENAME_DICT)
 
+    # SemEval repeats each expression across many example sentences; keep just
+    # one row per (expression, Label) so each expression yields a single
+    # idiomatic (1) and a single literal (0) row, mirroring the DICE dedup.
+    combined = combined.drop_duplicates(subset=["expression", "Label"]).reset_index(drop=True)
+
     combined = add_metadata(combined, "semeval_a")
 
     if save_data:
@@ -404,6 +409,12 @@ def combine_semeval_b(datasets, name, save_data=False):
     keep_cols = ["original_ID", "lang", "expression", "MWE2", "sentence_1", "sentence_2", "raw_paraphrase", "sim", "original_split"]
     combined = combined[keep_cols]
 
+    # SubTaskB has no idiomatic/literal label; the dimension that varies per
+    # expression is the paraphrase. Keep one row per (expression, raw_paraphrase)
+    # so distinct paraphrases survive but repeats of the same paraphrase across
+    # different sentences are dropped (mirrors the DICE / SubTaskA dedup).
+    combined = combined.drop_duplicates(subset=["expression", "raw_paraphrase"]).reset_index(drop=True)
+
     combined = add_metadata(combined, "semeval_b")
 
     if save_data:
@@ -426,6 +437,11 @@ def run_dice(datasets, name, save_data=False):
 
     # DICE is English only; label is "i" (idiomatic) / "l" (literal)
     df["lang"] = "eng"
+
+    # DICE repeats each expression across many example sentences; keep just one
+    # row per (expression, label) so e.g. "smell a rat" yields a single
+    # idiomatic row and a single literal row.
+    df = df.drop_duplicates(subset=["expression", "label"]).reset_index(drop=True)
 
     df = add_metadata(df, "dice")
 
