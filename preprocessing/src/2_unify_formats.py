@@ -56,7 +56,9 @@ DATASETS = {
     },
 
     "dice": {
-        "dice": raw("dice/dice_v4_with_IDs.csv")
+        "dice": raw("dice/dice_v4_with_IDs.csv"),
+        # paraphrase file produced in data/processed/, not data/raw/
+        "paraphrases": str(PROC_DIR / "paraphrases.csv"),
     },
 
     "ncimp": {
@@ -432,6 +434,192 @@ def combine_semeval_b(datasets, name, save_data=False):
 
 ###### DICE #####
 
+# which model's paraphrase column to use for idiomatic DICE rows
+DICE_PARAPHRASE_COL = "paraphrase1_gpt55pro20260423"
+
+# spaCy POS of a phrase's head token -> the phrase type it implies
+_POS_TO_PHRASE = {"VERB": "VP", "AUX": "VP", "ADP": "PP", "NOUN": "NP", "PROPN": "NP"}
+
+# spaCy is heavy to import/load, so load it lazily and only once
+_NLP = None
+
+
+def _get_nlp():
+    global _NLP
+    if _NLP is None:
+        import spacy
+        _NLP = spacy.load("en_core_web_sm")
+    return _NLP
+
+
+def load_dice_paraphrases(path, col=DICE_PARAPHRASE_COL):
+    """Read paraphrases.csv and return an {expression -> paraphrase} map from the
+    chosen model column. Expressions are lower-cased/stripped so they match
+    DICE's expression strings."""
+    para = pd.read_csv(path)
+    para["expression"] = para["expression"].astype(str).str.strip().str.lower()
+    return dict(zip(para["expression"], para[col]))
+
+
+def literal_head_word(expression, nlp=None):
+    """For a literal expression, return the single head word to keep as the
+    raw_paraphrase: the verb of a verb phrase, the noun of a noun phrase, or the
+    preposition of a prepositional phrase. The phrase type is read off the
+    dependency-parse root's POS. Expressions whose root isn't a verb / noun /
+    preposition (e.g. adjective or adverb coordinations like "free and easy")
+    don't fit VP/NP/PP and return None so they can be discarded."""
+    nlp = nlp or _get_nlp()
+    doc = nlp(str(expression))
+    if len(doc) == 0:
+        return None
+    roots = [t for t in doc if t.dep_ == "ROOT"]
+    root = roots[0] if roots else doc[0]
+    if root.pos_ in _POS_TO_PHRASE:
+        return root.text
+    return None
+
+
+def dice_raw_paraphrase(df, paraphrases_path):
+    """Add a raw_paraphrase column: idiomatic ("i") rows take the model
+    paraphrase from paraphrases.csv; literal ("l") rows keep the head word of
+    the expression (verb / noun / preposition by phrase type)."""
+    para_map = load_dice_paraphrases(paraphrases_path)
+    nlp = _get_nlp()
+
+    def _paraphrase(row):
+        expr = str(row["expression"]).strip().lower()
+        if row["label"] == "i":
+            return para_map.get(expr)
+        if row["label"] == "l":
+            return literal_head_word(expr, nlp)
+        return None
+
+    df["raw_paraphrase"] = df.apply(_paraphrase, axis=1)
+
+    # drop rows with no paraphrase: literal expressions that aren't VP/NP/PP
+    # (and any idiom missing from paraphrases.csv)
+    df = df[df["raw_paraphrase"].notna()].reset_index(drop=True)
+    return df
+
+
+# --- head / modifier extraction ------------------------------------------------
+#
+# Literal ("l") rows decompose compositionally, so head/modifier come straight
+# from the dependency parse. Idiomatic ("i") rows don't, so we follow Mi et al.
+# (arXiv:2606.03817) and measure each expression word's *contextualised*
+# similarity to the paraphrase (the idiom's meaning) with ModernBERT, taking the
+# most similar word as the head.
+
+# content POS — everything else (DET, ADP, CCONJ, PRON, AUX, PART, …) is a function word
+_CONTENT_POS = {"NOUN", "PROPN", "VERB", "ADJ", "ADV", "NUM"}
+# dependency relations treated as the syntactic modifier of the head
+_MODIFIER_DEPS = {"amod", "compound", "nmod", "advmod", "npadvmod", "poss", "nummod"}
+
+
+def syntactic_head_mod(expression, nlp):
+    """label == 'l': head = dependency-parse ROOT, modifier = the root's
+    modifier-type dependents joined in surface order."""
+    doc = nlp(str(expression))
+    if len(doc) == 0:
+        return None, None
+    roots = [t for t in doc if t.dep_ == "ROOT"]
+    root = roots[0] if roots else doc[0]
+    mods = sorted((c for c in root.children if c.dep_ in _MODIFIER_DEPS), key=lambda t: t.i)
+    return root.text, (" ".join(t.text for t in mods) if mods else None)
+
+
+# ModernBERT contextual embeddings for the idiomatic-row head choice. Loaded
+# lazily and once (heavy), mirroring the spaCy loader above.
+_BERT_NAME = "answerdotai/ModernBERT-base"
+_BERT_TOK = None
+_BERT_MODEL = None
+
+
+def _get_bert():
+    global _BERT_TOK, _BERT_MODEL
+    if _BERT_MODEL is None:
+        import torch
+        from transformers import AutoTokenizer, AutoModel
+        device = "cuda" if torch.cuda.is_available() else "cpu"
+        _BERT_TOK = AutoTokenizer.from_pretrained(_BERT_NAME)
+        _BERT_MODEL = AutoModel.from_pretrained(_BERT_NAME).eval().to(device)
+    return _BERT_TOK, _BERT_MODEL
+
+
+def _final_layer(text):
+    """Final-layer hidden states (n_subtok, d) and per-subtoken char offsets."""
+    import torch
+    tok, model = _get_bert()
+    enc = tok(text, return_tensors="pt", return_offsets_mapping=True)
+    offsets = enc.pop("offset_mapping")[0].tolist()
+    enc = {k: v.to(model.device) for k, v in enc.items()}  # match the model's device (GPU if available)
+    with torch.no_grad():
+        hidden = model(**enc).last_hidden_state[0]
+    return hidden, offsets
+
+
+def _pool_span(hidden, offsets, start, end):
+    """Mean-pool the final-layer vectors of all (non-special) subtokens whose
+    char span overlaps [start, end); None if nothing overlaps."""
+    idx = [i for i, (a, b) in enumerate(offsets)
+           if not (a == 0 and b == 0) and a < end and b > start]
+    if not idx:
+        return None
+    return hidden[idx].mean(0)
+
+
+def _cosine(a, b):
+    import torch
+    return torch.nn.functional.cosine_similarity(a, b, dim=0).item()
+
+
+def similarity_head_mod(expression, paraphrase, sentence, nlp):
+    """label == 'i': embed each expression word in its sentence context with
+    ModernBERT and pick as head the word whose final-layer vector is most
+    cosine-similar to the mean-pooled paraphrase vector; the modifier is the
+    remaining content word(s). Following Mi et al. (arXiv:2606.03817)."""
+    if not isinstance(paraphrase, str) or not paraphrase.strip():
+        return None, None
+
+    # paraphrase vector: mean-pool its final-layer subtokens (the idiom's meaning)
+    p_hidden, p_offsets = _final_layer(paraphrase.strip())
+    para_vec = _pool_span(p_hidden, p_offsets, 0, len(paraphrase.strip()))
+    if para_vec is None:
+        return None, None
+
+    # embed the expression inside its DICE sentence so its tokens are
+    # contextualised; fall back to the bare expression if it isn't found there
+    expr = str(expression)
+    ctx = sentence if isinstance(sentence, str) else expr
+    offset = ctx.lower().find(expr.lower())
+    if offset == -1:
+        ctx, offset = expr, 0
+
+    hidden, sub_offsets = _final_layer(ctx)
+
+    # spaCy supplies the expression's word tokens + char spans (relative to expr),
+    # shifted by `offset` to index into the sentence we actually embedded
+    doc = nlp(expr)
+    scored = []
+    for t in doc:
+        # only content words are eligible to be the head (a function word like
+        # "the"/"all" otherwise sometimes wins the cosine)
+        if t.pos_ not in _CONTENT_POS:
+            continue
+        ws = offset + t.idx
+        wvec = _pool_span(hidden, sub_offsets, ws, ws + len(t.text))
+        if wvec is not None:
+            scored.append((t, _cosine(wvec, para_vec)))
+    if not scored:
+        return None, None
+
+    # NB: spaCy Token objects don't preserve identity across accesses, so exclude
+    # the head by index (`t.i`), not by `is`.
+    head_tok = max(scored, key=lambda x: x[1])[0]
+    mods = [t for t in doc if t.i != head_tok.i and t.pos_ in _CONTENT_POS]
+    return head_tok.text, (" ".join(t.text for t in mods) if mods else None)
+
+
 def run_dice(datasets, name, save_data=False):
 
     dice_path = datasets[name][name]
@@ -448,6 +636,26 @@ def run_dice(datasets, name, save_data=False):
     # row per (expression, label) so e.g. "smell a rat" yields a single
     # idiomatic row and a single literal row.
     df = df.drop_duplicates(subset=["expression", "label"]).reset_index(drop=True)
+
+    # idiomatic rows -> model paraphrase; literal rows -> phrase head word
+    df = dice_raw_paraphrase(df, datasets[name]["paraphrases"])
+
+    # head / modifier:
+    #   literal ("l")    -> syntactic head + modifier from the dependency parse
+    #   idiomatic ("i")  -> ModernBERT contextual cosine vs the paraphrase
+    nlp = _get_nlp()
+
+    def _head_mod(row):
+        if row["label"] == "l":
+            return pd.Series(syntactic_head_mod(row["expression"], nlp))
+        if row["label"] == "i":
+            return pd.Series(
+                similarity_head_mod(row["expression"], row["raw_paraphrase"], row["sentence"], nlp)
+            )
+        return pd.Series([None, None])
+
+    tqdm.pandas(desc="DICE head/modifier")
+    df[["head", "modifier"]] = df.progress_apply(_head_mod, axis=1)
 
     df = add_metadata(df, "dice")
 

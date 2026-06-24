@@ -24,6 +24,8 @@ CONDA_ENV="${CONDA_ENV:-/mnt/parscratch/users/acq22zm/anaconda/.envs/idioms_acqu
 module load Anaconda3/2022.10
 source activate "$CONDA_ENV"
 
+export HF_HOME=/mnt/parscratch/users/acq22zm/.cache
+
 # --- secrets ---------------------------------------------------------------
 # Provide the key WITHOUT hardcoding it here. Either:
 #   export OPENAI_API_KEY=... before `sbatch` (inherited by default), or
