@@ -784,7 +784,7 @@ def unify_all(datasets, save_data=False):
         run_nc(datasets, "nc"),
         combine_ncs(datasets, "ncs-eng"),
         combine_ncs(datasets, "ncs-pt"),
-        combine_semeval(datasets, "semeval"),
+        # semeval subtask A intentionally excluded from the unified set
         combine_semeval_b(datasets, "semeval_b"),
         run_dice(datasets, "dice"),
         combine_ncimp(datasets, "ncimp"),
