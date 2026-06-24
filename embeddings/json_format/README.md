@@ -40,6 +40,24 @@ Fields:
 - `label_head_modifier`: head/modifier compositionality category, one of `LOW`, `MID`, `HIGH`, or `UNKNOWN`.
 - `label_idiomaticity`: idiomatic/literal target, one of `IDIOMATIC`, `LITERAL`, or `UNKNOWN`.
 
+## Label Derivation
+
+`label_head_modifier` is derived from compositionality scores. The pipeline
+uses `compositionality_score` where available. If it is missing, it uses the
+average of `compositionality_type` and `compositionality_token` where available.
+The score is normalized and binned as `LOW`, `MID`, or `HIGH`; rows without a
+usable compositionality score are marked `UNKNOWN`.
+
+`label_idiomaticity` is derived from the original idiomatic/literal label.
+Values such as `i`, `idiom`, `idiomatic`, `figurative`, `1`, or `1.0` are
+mapped to `IDIOMATIC`. Values such as `l`, `literal`, `compositional`, `0`, or
+`0.0` are mapped to `LITERAL`. Missing or unrecognized values are marked
+`UNKNOWN`.
+
+In practice, `label_head_modifier` is mainly meaningful for `nc`, `nctti`, and
+`ncimp`, while `label_idiomaticity` is mainly meaningful for `semeval_b` and
+`dice`.
+
 This refresh includes 2,726 rows with complete head, modifier, and paraphrase
 embeddings:
 

@@ -50,6 +50,23 @@ Fields:
 - `label_head_modifier`: head/modifier compositionality target, one of `LOW`, `MID`, `HIGH`, or `UNKNOWN`. It is `UNKNOWN` for SemEval-B and DICE.
 - `label_idiomaticity`: idiomatic/literal target, either `IDIOMATIC` or `LITERAL` for all rows in this export.
 
+## Label Derivation
+
+`label_head_modifier` is derived from compositionality scores. The pipeline
+uses `compositionality_score` where available. If it is missing, it uses the
+average of `compositionality_type` and `compositionality_token` where available.
+The score is normalized and binned as `LOW`, `MID`, or `HIGH`; rows without a
+usable compositionality score are marked `UNKNOWN`.
+
+`label_idiomaticity` is derived from the original idiomatic/literal label.
+Values such as `i`, `idiom`, `idiomatic`, `figurative`, `1`, or `1.0` are
+mapped to `IDIOMATIC`. Values such as `l`, `literal`, `compositional`, `0`, or
+`0.0` are mapped to `LITERAL`. Missing or unrecognized values are marked
+`UNKNOWN`.
+
+For this variable-length SemEval-B/DICE export, `label_idiomaticity` is the
+target label and `label_head_modifier` is expected to be `UNKNOWN`.
+
 ## Files
 
 The files are sharded when needed because full JSON arrays can exceed GitHub's
