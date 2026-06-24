@@ -18110,1380 +18110,2248 @@ t00018107,vista grossa,pt,expression
 t00018108,conivência,pt,paraphrase
 t00018109,Este ignorou,pt,paraphrase
 t00018110,viva voz,pt,expression
-t00018111,aire libre,gl,expression
-t00018112,intemperie,gl,paraphrase
-t00018113,exterior,gl,paraphrase
-t00018114,ataque cardíaco,gl,expression
-t00018115,infarto,gl,paraphrase
-t00018116,auditoría externa,gl,expression
-t00018117,fiscalización,gl,paraphrase
-t00018118,auditoría,gl,paraphrase
-t00018119,aviso amarelo,gl,expression
-t00018120,alerta,gl,paraphrase
-t00018121,banda ancha,gl,expression
-t00018122,internet,gl,paraphrase
-t00018123,banda sonora,gl,expression
-t00018124,música,gl,paraphrase
-t00018125,bandeiras negras,gl,expression
-t00018126,contaminación,gl,paraphrase
-t00018127,anarquía,gl,paraphrase
-t00018128,brazos abertos,gl,expression
-t00018129,acollida,gl,paraphrase
-t00018130,burato negro,gl,expression
-t00018131,sumidoiro,gl,paraphrase
-t00018132,buraco,gl,paraphrase
-t00018133,camisa branca,gl,expression
-t00018134,camisa,gl,paraphrase
-t00018135,prenda,gl,paraphrase
-t00018136,casco antigo,gl,expression
-t00018137,centro,gl,paraphrase
-t00018138,histórico,gl,paraphrase
-t00018139,centros educativos,gl,expression
-t00018140,escolas,gl,paraphrase
-t00018141,centro neurálxico,gl,expression
-t00018142,núcleo,gl,paraphrase
-t00018143,cidade vella,gl,expression
-t00018144,casco,gl,paraphrase
-t00018145,antiga,gl,paraphrase
-t00018146,clases altas,gl,expression
-t00018147,elite,gl,paraphrase
-t00018148,élite,gl,paraphrase
-t00018149,días hábiles,gl,expression
-t00018150,laborables,gl,paraphrase
-t00018151,enerxía limpa,gl,expression
-t00018152,renovable,gl,paraphrase
-t00018153,renovables,gl,paraphrase
-t00018154,fenda dixital,gl,expression
-t00018155,desigualdade,gl,paraphrase
-t00018156,brecha,gl,paraphrase
-t00018157,festa rachada,gl,expression
-t00018158,esmorga,gl,paraphrase
-t00018159,desastre,gl,paraphrase
-t00018160,glóbulos vermellos,gl,expression
-t00018161,eritrocitos,gl,paraphrase
-t00018162,golpe duro,gl,expression
-t00018163,revés,gl,paraphrase
-t00018164,impacto,gl,paraphrase
-t00018165,horas baixas,gl,expression
-t00018166,crise,gl,paraphrase
-t00018167,desánimo,gl,paraphrase
-t00018168,incendios forestais,gl,expression
-t00018169,lumes,gl,paraphrase
-t00018170,fogos,gl,paraphrase
-t00018171,leña verde,gl,expression
-t00018172,malleira,gl,paraphrase
-t00018173,novato,gl,paraphrase
-t00018174,ligazóns mortas,gl,expression
-t00018175,rotas,gl,paraphrase
-t00018176,lingua galega,gl,expression
-t00018177,galego,gl,paraphrase
-t00018178,lume lento,gl,expression
-t00018179,lentamente,gl,paraphrase
-t00018180,paciência,gl,paraphrase
-t00018181,luz verde,gl,expression
-t00018182,autorización,gl,paraphrase
-t00018183,permiso,gl,paraphrase
-t00018184,luz vermella,gl,expression
-t00018185,alarma,gl,paraphrase
-t00018186,aviso,gl,paraphrase
-t00018187,masa salarial,gl,expression
-t00018188,nómina,gl,paraphrase
-t00018189,materia escura,gl,expression
-t00018190,materia negra,gl,paraphrase
-t00018191,materia,gl,paraphrase
-t00018192,invisibilidade,gl,paraphrase
-t00018193,memoria viva,gl,expression
-t00018194,recordo,gl,paraphrase
-t00018195,monte baixo,gl,expression
-t00018196,mato,gl,paraphrase
-t00018197,colina,gl,paraphrase
-t00018198,órgano central,gl,expression
-t00018199,cerebro,gl,paraphrase
-t00018200,autoridade,gl,paraphrase
-t00018201,paseo marítimo,gl,expression
-t00018202,malecón,gl,paraphrase
-t00018203,paseo,gl,paraphrase
-t00018204,pegada ecolóxica,gl,expression
-t00018205,poboación activa,gl,expression
-t00018206,man de obra,gl,paraphrase
-t00018207,activos,gl,paraphrase
-t00018208,traballadores,gl,paraphrase
-t00018209,porta grande,gl,expression
-t00018210,portón,gl,paraphrase
-t00018211,entrada,gl,paraphrase
-t00018212,puntos fortes,gl,expression
-t00018213,fortalezas,gl,paraphrase
-t00018214,puntos limpos,gl,expression
-t00018215,ecoparques,gl,paraphrase
-t00018216,ecopunto,gl,paraphrase
-t00018217,puntos negros,gl,expression
-t00018218,cravos,gl,paraphrase
-t00018219,renda básica,gl,expression
-t00018220,prestación,gl,paraphrase
-t00018221,ingreso,gl,paraphrase
-t00018222,salto cualitativo,gl,expression
-t00018223,avance,gl,paraphrase
-t00018224,mellora,gl,paraphrase
-t00018225,tempos escuros,gl,expression
-t00018226,adversidade,gl,paraphrase
-t00018227,tempo parcial,gl,expression
-t00018228,parcial,gl,paraphrase
-t00018229,venres negro,gl,expression
-t00018230,rebaixas,gl,paraphrase
-t00018231,descontos,gl,paraphrase
-t00018232,vida laboral,gl,expression
-t00018233,carreira,gl,paraphrase
-t00018234,vida real,gl,expression
-t00018235,realidade,gl,paraphrase
-t00018236,vivenda libre,gl,expression
-t00018237,privada,gl,paraphrase
-t00018238,vacante,gl,paraphrase
-t00018239,xente nova,gl,expression
-t00018240,mocidade,gl,paraphrase
-t00018241,xuventude,gl,paraphrase
-t00018242,baseball run,eng,paraphrase
-t00018243,public help,eng,paraphrase
-t00018244,politically unstable country,eng,paraphrase
-t00018245,series of events,eng,paraphrase
-t00018246,food commodity market,eng,paraphrase
-t00018247,angle story,eng,paraphrase
-t00018248,shut book,eng,paraphrase
-t00018249,lifeline,eng,paraphrase
-t00018250,address list and other publishers market is segmented into directory and address,eng,paraphrase
-t00018251,above criticism,eng,paraphrase
-t00018252,research group,eng,paraphrase
-t00018253,unexpected advantage,eng,paraphrase
-t00018254,easy target,eng,paraphrase
-t00018255,large fish,eng,paraphrase
-t00018256,"clean water is less dense than salt water, and so in regions where an excess of clean",eng,paraphrase
-t00018257,clean water would be pumped from the lake via a pipeline to a proposed headwall at the coast road where another pipeline would carry the clean,eng,paraphrase
-t00018258,"clean water with a combination of recycled and produced water for hydraulic fracturing, the main use of clean",eng,paraphrase
-t00018259,thin line,eng,paraphrase
-t00018260,weighty cross,eng,paraphrase
-t00018261,little kid,eng,paraphrase
-t00018262,little fry,eng,paraphrase
-t00018263,"yer in PNG that does not work for the government, and as such we are one of the only lawyer",eng,paraphrase
-t00018264,yer concept has often been employed by clients involved in mass torts and has been made up of partnerships among large lawyer,eng,paraphrase
-t00018265,early stages,eng,paraphrase
-t00018266,fake solution salesmen will exist for as long our media runs off fake solution,eng,paraphrase
-t00018267,distracting commotion,eng,paraphrase
-t00018268,calming sounds,eng,paraphrase
-t00018269,calming sounds of a river near us: its constant motion creates a kind of calming sounds,eng,paraphrase
-t00018270,football tackle,eng,paraphrase
-t00018271,"emergency lane, had Jason and Alexandru pulled on to the emergency lane",eng,paraphrase
-t00018272,herb root,eng,paraphrase
-t00018273,opaque,eng,paraphrase
-t00018274,rising market it can be difficult to ask the question: when will the rising,eng,paraphrase
-t00018275,calculations (although the calculations,eng,paraphrase
-t00018276,"hazardous substances, the proposed use of hazardous substance",eng,paraphrase
-t00018277,"sport season due to its status as a ""high risk"" sport, on Sept. 29 the CIAC announced plans for an alternative sport",eng,paraphrase
-t00018278,"study does not necessarily have to be one observation (N=1), but may include many observations (one or multiple individuals and entities across multiple time periods, all within the sam",eng,paraphrase
-t00018279,privileged seclusion,eng,paraphrase
-t00018280,disapointment,eng,paraphrase
-t00018281,blue eyes,eng,paraphrase
-t00018282,steady income,eng,paraphrase
-t00018283,"eye lenses (50.2%), ever napping in eye lenses (87.1%), ever topping off disinfecting solution (adding new solution to existing solution in the eye lens case instead of emptying and cleaning the case before adding new solution, 55.1%), extending the recommended replacement frequency of lenses (49.9%) or cases (82.3%), and ever showering (84.9%) or swimming (61.0%) in eye",eng,paraphrase
-t00018284,"eye lens wearers such as keeping all water away from eye lenses, discarding used disinfecting solution from the case and cleaning with fresh solution each day, and replacing their eye",eng,paraphrase
-t00018285,students because they could qualify for greater amounts of aid and loans in comparison to under,eng,paraphrase
-t00018286,roost egg,eng,paraphrase
-t00018287,profit rate cut as there are alternative accounts on the market paying a higher credit profi,eng,paraphrase
-t00018288,profit rate is that if the underlying profi,eng,paraphrase
-t00018289,"profit rates were falling for four years until reaching bottom at the end of 2012, so we shouldn’t worry about the normalization of profi",eng,paraphrase
-t00018290,"profit rates that financial institutions charge each other from day to day, it usually affects other profi",eng,paraphrase
-t00018291,metal spoon,eng,paraphrase
-t00018292,privileged background,eng,paraphrase
-t00018293,"barrier, but it was a barrier",eng,paraphrase
-t00018294,mirror ceiling,eng,paraphrase
-t00018295,sufficient restful sleep,eng,paraphrase
-t00018296,betrayal of the betrayal,eng,paraphrase
-t00018297,two cross-mark,eng,paraphrase
-t00018298,time to incubate,eng,paraphrase
-t00018299,time to incubate is 5 days,eng,paraphrase
-t00018300,"however, the time to incubate",eng,paraphrase
-t00018301,children's story,eng,paraphrase
-t00018302,children's story series totaled seven seasons and 155 episodes between 2011 and 2018 and jumped back-and-forth between a town called Storybrooke and a children's story,eng,paraphrase
-t00018303,fabricated story,eng,paraphrase
-t00018304,azure lifeblood,eng,paraphrase
-t00018305,"secondhand market can be strong, so you need good ideas for your secondhand",eng,paraphrase
-t00018306,mine,eng,paraphrase
-t00018307,awkward situation,eng,paraphrase
-t00018308,metal ring,eng,paraphrase
-t00018309,"fund deals or business accounts without a credit check, it’s worth determining whether you need a business bank fund",eng,paraphrase
-t00018310,conclusive test,eng,paraphrase
-t00018311,acidic test,eng,paraphrase
-t00018312,"trolleys and ropeways in tourism industry to attract more customer base, introduction of trolleys in public transport, steady growth of material handling industry where ropeways and trolley",eng,paraphrase
-t00018313,hange in climate consequences of its projects or activities and promote change in climat,eng,paraphrase
-t00018314,anonymous worker,eng,paraphrase
-t00018315,"bachelor party story started our marriage off badly and if I'm to be completely honest, the day my marriage ended was that bachelor party",eng,paraphrase
-t00018316,sizeable cheese,eng,paraphrase
-t00018317,important entity,eng,paraphrase
-t00018318,feeling guilt,eng,paraphrase
-t00018319,make feel guilty,eng,paraphrase
-t00018320,projectile knowledge,eng,paraphrase
-t00018321,"crazy person, but I guess you might say I was an optimistic crazy person",eng,paraphrase
-t00018322,in economic difficulties,eng,paraphrase
-t00018323,"monetary card companies have a history of taking advantage of young people who have little financial experience, so much so that federal regulations have been passed to curtail monetary",eng,paraphrase
-t00018324,"monetary cards in general, the individual benefits of each monetary card and the best monetary",eng,paraphrase
-t00018325,"monetary card to pay for your purchase instead of cash or a debit card, and you’ll never pay interest on a monetary",eng,paraphrase
-t00018326,"abandoned town, adding it to the 60 or so other abandoned",eng,paraphrase
-t00018327,abandoned town of Iditarod — the traditional midway point of the southern route — and a bit beyond to a abandoned,eng,paraphrase
-t00018328,government assistance premiums when not in receipt of explicit consent from the local government assist,eng,paraphrase
-t00018329,government assistance benefits and controlling costs than attempting to improve government assist,eng,paraphrase
-t00018330,"legal marriage law [of Lebanon], there is no lega",eng,paraphrase
-t00018331,"movie industry in 2020 reached 20.4 billion yuan, of which domestic films grossed 17.1 billion yuan, accounting for 83.7 percent of the total movie industry, and the top 10 films of the year in the movie industry",eng,paraphrase
-t00018332,"user so they can interact with and manipulate models without having to trudge through the finer points of datasets or code — in other words, the AI will do the heavy lifting on the back end, but a user-friendly explanation and UI empowers the",eng,paraphrase
-t00018333,lane without outlet,eng,paraphrase
-t00018334,position without hope,eng,paraphrase
-t00018335,financial statement,eng,paraphrase
-t00018336,"contest,” said Bray, who had never participated in a spelling contest",eng,paraphrase
-t00018337,large wig,eng,paraphrase
-t00018338,headmaster,eng,paraphrase
-t00018339,guaranteed solution that hasn’t been the guaranteed solution,eng,paraphrase
-t00018340,conclusive evidence,eng,paraphrase
-t00018341,thread maker,eng,paraphrase
-t00018342,insurance marketplaces but did not widely publicize the fact that people who lose their,eng,paraphrase
-t00018343,"insurance is not mandatory in India and there is no government owned universal healthcare system like one in the European countries where very citizen is enrolled in the national healthcare system, it will be a great move if there are certain initiatives in place which encourage people to invest in",eng,paraphrase
-t00018344,"circadian rhythm ticking away inside of their brain, and dozens of smaller circadian rhythm",eng,paraphrase
-t00018345,parking lot rave was advertised on Facebook at the Sunderland Civic Centre parking lot,eng,paraphrase
-t00018346,practical acadamic work,eng,paraphrase
-t00018347,temporary fortification,eng,paraphrase
-t00018348,"llegal trading is related to stock markets only, it cannot be attributed to land dealings and the sections of IPC do not apply to illegal",eng,paraphrase
-t00018349,"inspiration for us, but a reminder that we all have a chance to play inspiration",eng,paraphrase
-t00018350,"shortest day is the shortest day for those in the Northern Hemisphere, but oddly enough it's not the day with the latest sunrise and the earliest sunset (which actually happens two weeks before and two weeks after the shortest day",eng,paraphrase
-t00018351,"toxic trash but trust, transparency and considered talk can help take the heat out of the toxic trash",eng,paraphrase
-t00018352,"broadcaster, available on the Internet as well, has been ranked the number one community radio broadcaster",eng,paraphrase
-t00018353,worst situation,eng,paraphrase
-t00018354,baseball pitcher,eng,paraphrase
-t00018355,hunter,eng,paraphrase
-t00018356,peace negotiation,eng,paraphrase
-t00018357,rodent run,eng,paraphrase
-t00018358,avoiding attention,eng,paraphrase
-t00018359,flat profile,eng,paraphrase
-t00018360,takeover prevention strategy,eng,paraphrase
-t00018361,poison tablet,eng,paraphrase
-t00018362,"game publisher Bethesda revealed that one of its studios is working on an ""Indiana Jones""",eng,paraphrase
-t00018363,game spending as money spent at retail and digital storefronts on “,eng,paraphrase
-t00018364,fashion icon,eng,paraphrase
-t00018365,"preventive medicine (for example, expanding broadband access and including older adults and diverse populations31 when designing and testing new portals and apps) and within preventive medicin",eng,paraphrase
-t00018366,"preventive medicine sector perform better for their employees, they will have to ally with the one purchaser that has market power everywhere and that has successfully implemented fundamental changes in preventive medicin",eng,paraphrase
-t00018367,"preventive medicine legislation this year, some GOP lawmakers also plan to introduce bills related to preventive medicin",eng,paraphrase
-t00018368,preventive medicine markets to force change on resistant local preventive medicin,eng,paraphrase
-t00018369,"preventive medicine post with someone ready to do that hard work, Biden has put forth Becerra to fill the top preventive medicin",eng,paraphrase
-t00018370,slicing edge,eng,paraphrase
-t00018371,most advanced,eng,paraphrase
-t00018372,ing program could very easily replace Google in popularity in Australia if Google’ searching program,eng,paraphrase
-t00018373,ing programs currently hold approximately 94.5% of the searching program,eng,paraphrase
-t00018374,optimal man,eng,paraphrase
-t00018375,executar de fundo,pt,paraphrase
-t00018376,raiva impulsiva,pt,paraphrase
-t00018377,plasma cálido,pt,paraphrase
-t00018378,empregado viageiro,pt,paraphrase
-t00018379,fingir que não viu,pt,paraphrase
-t00018380,desaparecimento,pt,paraphrase
-t00018381,culpado injustamente,pt,paraphrase
-t00018382,cordão transmissor,pt,paraphrase
-t00018383,cerne nuclear,pt,paraphrase
-t00018384,símbolo esverdeado,pt,paraphrase
-t00018385,volume acessível,pt,paraphrase
-t00018386,qualidade marcante,pt,paraphrase
-t00018387,isto é o leite,pt,paraphrase
-t00018388,projeto de arquitetura,pt,paraphrase
-t00018389,brincadeira de presentear,pt,paraphrase
-t00018390,sem escrúpulos,pt,paraphrase
-t00018391,"empresa aérea apenas de Classe Executiva, que pretende ser a empres",pt,paraphrase
-t00018392,gravador de mensagens de ligações,pt,paraphrase
-t00018393,estes são direitos,pt,paraphrase
-t00018394,primeiros seis anos de vida,pt,paraphrase
-t00018395,"os seis anos de vida nos estados da Região Nordeste, para conhecer a realidade local e sensibilizar operadores e operadoras do Direito, equipes técnicas e demais profissionais da rede de atenção à primeiros seis anos de vid",pt,paraphrase
-t00018396,elixir com feitiçaria,pt,paraphrase
-t00018397,efeitos de imagem e som,pt,paraphrase
-t00018398,tipo de doce,pt,paraphrase
-t00018399,situação triste,pt,paraphrase
-t00018400,estas são pregas vocais,pt,paraphrase
-t00018401,bife alvo,pt,paraphrase
-t00018402,"bife alvo no feriado, as prefeituras da região organizam as feiras do peixe, na qual os piscicultores da região oferecem as mais variadas opções de espécies do animal de bife alvo",pt,paraphrase
-t00018403,obras públicas sem utilidade,pt,paraphrase
-t00018404,gravador aeronáutico,pt,paraphrase
-t00018405,primeiro momento,pt,paraphrase
-t00018406,nível inicial,pt,paraphrase
-t00018407,lugar de identificação,pt,paraphrase
-t00018408,prestígio,pt,paraphrase
-t00018409,alcatifa encarnada,pt,paraphrase
-t00018410,entrada de evento,pt,paraphrase
-t00018411,restaurante colonial,pt,paraphrase
-t00018412,tratamento desonesto,pt,paraphrase
-t00018413,relógio tradicional,pt,paraphrase
-t00018414,cérebro do cerebro de pessoas mais felizes esta relacionado tambem ao tamanho da cérebro,pt,paraphrase
-t00018415,ônibus de alta classe,pt,paraphrase
-t00018416,regime político,pt,paraphrase
-t00018417,"má qualidade, me desculpe o Uruguai, mas é uma república de má qualidade",pt,paraphrase
-t00018418,quinta classe,pt,paraphrase
-t00018419,ala de assistência imediata,pt,paraphrase
-t00018420,breve,pt,paraphrase
-t00018421,indivíduo na terceira posição,pt,paraphrase
-t00018422,terço indivíduo,pt,paraphrase
-t00018423,perspectiva externa,pt,paraphrase
-t00018424,refúgio fiscal não é um refúgi,pt,paraphrase
-t00018425,roupa exclusivas,pt,paraphrase
-t00018426,"roupa exclusivas é muito importante em termos de estratégia geral, o fato é que suas atividades de roupa exclusivas",pt,paraphrase
-t00018427,"roupa exclusivas estão comprando roupas esportivas também, mesmo que sejam forradas de cashmere - parece que nunca houve um momento mais oportuno para lidar com o que o cliente de roupa exclusivas",pt,paraphrase
-t00018428,conjunto dos grandes costureiros,pt,paraphrase
-t00018429,altos e baixos,pt,paraphrase
-t00018430,statistic and lunar phase with a slight increase in birth statistic,eng,paraphrase
-t00018431,"baseball runs list, behind Bonds' 762, the taint of the steroid era leaves Aaron in many people's minds as baseball's last legitimate baseball",eng,paraphrase
-t00018432,service helping people,eng,paraphrase
-t00018433,"troublemaker, the series acknowledged that they are all troublemaker",eng,paraphrase
-t00018434,wrapper in diamond shape,eng,paraphrase
-t00018435,place chicken slice vertically down centre of wrap,eng,paraphrase
-t00018436,"fluffy candy could come in colors aside from pink and blue, and that fluffy",eng,paraphrase
-t00018437,"provider’s stock privately or publicly to raise capital, you’re considered a stock insurance provider",eng,paraphrase
-t00018438,ties in business allows you to wear a,eng,paraphrase
-t00018439,terrible hat,eng,paraphrase
-t00018440,"The security personnel performed ``well within standards'' and the two staff aides were ``very sorry all this happened,'' Gainer said.",eng,paraphrase
-t00018441,found out the alarming incident had been caused by Concorde's powerful,eng,paraphrase
-t00018442,"China's foreign ministry said: ""We hope all parties will continue to make efforts and continue the process of dialogue.""",eng,paraphrase
-t00018443,C,eng,paraphrase
-t00018444,red double decker bus driving down a street,eng,paraphrase
-t00018445,is peeling,eng,paraphrase
-t00018446,puts on sun,eng,paraphrase
-t00018447,200 million USD in Texas wind farm project,eng,paraphrase
-t00018448,is laying on a,eng,paraphrase
-t00018449,The boy is taking a test at school,eng,paraphrase
-t00018450,A man is slicing,eng,paraphrase
-t00018451,The blond woman is searching for medical supplies,eng,paraphrase
-t00018452,is playing a,eng,paraphrase
-t00018453,y say second-quarter earnings reports will be key in giving investors that guidance,eng,paraphrase
-t00018454,es,eng,paraphrase
-t00018455,is playing,eng,paraphrase
-t00018456,.,eng,paraphrase
-t00018457,A person makes,eng,paraphrase
-t00018458,slic,eng,paraphrase
-t00018459,is singing and playing a guitar,eng,paraphrase
-t00018460,A man sliced a plastic bottle with a sword,eng,paraphrase
-t00018461,prioridade secundária,pt,paraphrase
-t00018462,cheio de ardor,pt,paraphrase
-t00018463,esposa de quem governa,pt,paraphrase
-t00018464,"esposa de quem governa Virginia Mendes, que fez a entrega pessoalmente a esposa de quem govern",pt,paraphrase
-t00018465,furo preto,pt,paraphrase
-t00018466,membro destro,pt,paraphrase
-t00018467,", a escassez de contêineres que já afetava o setor coincide com o aperto na oferta global de celulose, que enfrenta no momento uma demanda forte puxada pelo maior consumo de papel",pt,paraphrase
-t00018468,Um homem está fatiando uma cebola,pt,paraphrase
-t00018469,oto aquática está sendo pilotada por uma mulher,pt,paraphrase
-t00018470,mulher com uma faca está fatiando uma piment,pt,paraphrase
-t00018471,Um homem está parado em um,pt,paraphrase
-t00018472,pouco de alimento está sendo comido por um homem,pt,paraphrase
-t00018473,mulher,pt,paraphrase
-t00018474,pelagem castanha e branc,pt,paraphrase
-t00018475,n,pt,paraphrase
-t00018476,A mulher está despejando óleo na frigideira,pt,paraphrase
-t00018477,O homem está montando um cavalo,pt,paraphrase
-t00018478,come,pt,paraphrase
-t00018479,O gato está brinc,pt,paraphrase
-t00018480,as bagagens n,pt,paraphrase
-t00018481,O jogador de tênis com uma faixa de cabeça verde está batendo n,pt,paraphrase
-t00018482,Uma mulher está fatiando uma cenoura,pt,paraphrase
-t00018483,Um cigarro está sendo fumado pelo homem de chapéu de palha,pt,paraphrase
-t00018484,Um,pt,paraphrase
-t00018485,Uma cebola está sendo fatiada pela mulher,pt,paraphrase
-t00018486,O conteúdo de uma tigela está sendo misturado por um homem,pt,paraphrase
-t00018487,que está ralado dentro de,pt,paraphrase
-t00018488,passe,pt,paraphrase
-t00018489,homem está tocando violão e tem a capa do violão aberta,pt,paraphrase
-t00018490,Uma,pt,paraphrase
-t00018491,entregando bolas de vôlei para,pt,paraphrase
-t00018492,em uma camisa tingida de roxo está olhando para o homem de camisa preta que está fazendo uma cara,pt,paraphrase
-t00018493,alg,pt,paraphrase
-t00018494,pequenino cachorro está deitado em um,pt,paraphrase
-t00018495,all hell broke loose,eng,expression
-t00018496,pandemonium,eng,paraphrase
-t00018497,chaos,eng,paraphrase
-t00018498,off the hook,eng,expression
-t00018499,free,eng,paraphrase
-t00018500,cleared,eng,paraphrase
-t00018501,against the grain,eng,expression
-t00018502,contrary,eng,paraphrase
-t00018503,unconventional,eng,paraphrase
-t00018504,play with fire,eng,expression
-t00018505,risk,eng,paraphrase
-t00018506,make a killing,eng,expression
-t00018507,carry the can,eng,expression
-t00018508,accountable,eng,paraphrase
-t00018509,blame,eng,paraphrase
-t00018510,in the doghouse,eng,expression
-t00018511,disfavored,eng,paraphrase
-t00018512,trouble,eng,paraphrase
-t00018513,behind the scenes,eng,expression
-t00018514,privately,eng,paraphrase
-t00018515,secretly,eng,paraphrase
-t00018516,go to the wall,eng,expression
-t00018517,fail,eng,paraphrase
-t00018518,bankrupt,eng,paraphrase
-t00018519,see the light of day,eng,expression
-t00018520,emerge,eng,paraphrase
-t00018521,under the weather,eng,expression
-t00018522,ailing,eng,paraphrase
-t00018523,indisposed,eng,paraphrase
-t00018524,peaked,eng,paraphrase
-t00018525,poorly,eng,paraphrase
-t00018526,sickly,eng,paraphrase
-t00018527,unwell,eng,paraphrase
-t00018528,seedy,eng,paraphrase
-t00018529,ill,eng,paraphrase
-t00018530,jump through hoops,eng,expression
-t00018531,comply,eng,paraphrase
-t00018532,rigmarole,eng,paraphrase
-t00018533,on the horn,eng,expression
-t00018534,telephoning,eng,paraphrase
-t00018535,phoning,eng,paraphrase
-t00018536,to the bone,eng,expression
-t00018537,completely,eng,paraphrase
-t00018538,utterly,eng,paraphrase
-t00018539,look on the bright side,eng,expression
-t00018540,optimistic,eng,paraphrase
-t00018541,up to here,eng,expression
-t00018542,exasperated,eng,paraphrase
-t00018543,hitherto,eng,paraphrase
-t00018544,night and day,eng,expression
-t00018545,constantly,eng,paraphrase
-t00018546,head for the hills,eng,expression
-t00018547,scat,eng,paraphrase
-t00018548,scarper,eng,paraphrase
-t00018549,turn tail,eng,paraphrase
-t00018550,lam,eng,paraphrase
-t00018551,run away,eng,paraphrase
-t00018552,hightail it,eng,paraphrase
-t00018553,bunk,eng,paraphrase
-t00018554,take to the woods,eng,paraphrase
-t00018555,escape,eng,paraphrase
-t00018556,fly the coop,eng,paraphrase
-t00018557,break away,eng,paraphrase
-t00018558,flee,eng,paraphrase
-t00018559,pass the buck,eng,expression
-t00018560,shirk,eng,paraphrase
-t00018561,rise from the ashes,eng,expression
-t00018562,revive,eng,paraphrase
-t00018563,rebirth,eng,paraphrase
-t00018564,in bed with,eng,expression
-t00018565,colluding,eng,paraphrase
-t00018566,collusion,eng,paraphrase
-t00018567,in the pink,eng,expression
-t00018568,healthy,eng,paraphrase
-t00018569,go to town,eng,expression
-t00018570,indulge,eng,paraphrase
-t00018571,vim,eng,paraphrase
-t00018572,heart of gold,eng,expression
-t00018573,par for the course,eng,expression
-t00018574,typical,eng,paraphrase
-t00018575,out of line,eng,expression
-t00018576,inappropriate,eng,paraphrase
-t00018577,improper,eng,paraphrase
-t00018578,stay the course,eng,expression
-t00018579,persevere,eng,paraphrase
-t00018580,smoke and mirrors,eng,expression
-t00018581,get to the bottom of,eng,expression
-t00018582,uncover,eng,paraphrase
-t00018583,ascertain,eng,paraphrase
-t00018584,by the book,eng,expression
-t00018585,properly,eng,paraphrase
-t00018586,strictly,eng,paraphrase
-t00018587,in your face,eng,expression
-t00018588,confrontational,eng,paraphrase
-t00018589,brazen,eng,paraphrase
-t00018590,in the black,eng,expression
-t00018591,profitable,eng,paraphrase
-t00018592,hit the nail on the head,eng,expression
-t00018593,correct,eng,paraphrase
-t00018594,exactly,eng,paraphrase
-t00018595,in the driving seat,eng,expression
-t00018596,controlling,eng,paraphrase
-t00018597,join the club,eng,expression
-t00018598,ditto,eng,paraphrase
-t00018599,eat humble pie,eng,expression
-t00018600,apologize,eng,paraphrase
-t00018601,up the river,eng,expression
-t00018602,imprisoned,eng,paraphrase
-t00018603,look the part,eng,expression
-t00018604,fit,eng,paraphrase
-t00018605,convincing,eng,paraphrase
-t00018606,moment of truth,eng,expression
-t00018607,on the side of the angels,eng,expression
-t00018608,righteous,eng,paraphrase
-t00018609,virtuous,eng,paraphrase
-t00018610,jump on the bandwagon,eng,expression
-t00018611,join,eng,paraphrase
-t00018612,conform,eng,paraphrase
-t00018613,turn the other cheek,eng,expression
-t00018614,forgive,eng,paraphrase
-t00018615,forbearance,eng,paraphrase
-t00018616,do the right thing,eng,expression
-t00018617,behave,eng,paraphrase
-t00018618,pick up the pieces,eng,expression
-t00018619,recover,eng,paraphrase
-t00018620,touch and go,eng,expression
-t00018621,precarious,eng,paraphrase
-t00018622,off and running,eng,expression
-t00018623,underway,eng,paraphrase
-t00018624,horses for courses,eng,expression
-t00018625,suitability,eng,paraphrase
-t00018626,hit the jackpot,eng,expression
-t00018627,luck out,eng,paraphrase
-t00018628,win,eng,paraphrase
-t00018629,windfall,eng,paraphrase
-t00018630,round the bend,eng,expression
-t00018631,balmy,eng,paraphrase
-t00018632,barmy,eng,paraphrase
-t00018633,bats,eng,paraphrase
-t00018634,batty,eng,paraphrase
-t00018635,cracked,eng,paraphrase
-t00018636,crackers,eng,paraphrase
-t00018637,daft,eng,paraphrase
-t00018638,dotty,eng,paraphrase
-t00018639,fruity,eng,paraphrase
-t00018640,haywire,eng,paraphrase
-t00018641,kooky,eng,paraphrase
-t00018642,kookie,eng,paraphrase
-t00018643,loco,eng,paraphrase
-t00018644,loony,eng,paraphrase
-t00018645,loopy,eng,paraphrase
-t00018646,nuts,eng,paraphrase
-t00018647,nutty,eng,paraphrase
-t00018648,around the bend,eng,paraphrase
-t00018649,wacky,eng,paraphrase
-t00018650,whacky,eng,paraphrase
-t00018651,go for the jugular,eng,expression
-t00018652,nip and tuck,eng,expression
-t00018653,face lift,eng,paraphrase
-t00018654,facelift,eng,paraphrase
-t00018655,face lifting,eng,paraphrase
-t00018656,cosmetic surgery,eng,paraphrase
-t00018657,rhytidectomy,eng,paraphrase
-t00018658,rhytidoplasty,eng,paraphrase
-t00018659,neck and neck,eng,paraphrase
-t00018660,head-to-head,eng,paraphrase
-t00018661,throw the baby out with the bathwater,eng,expression
-t00018662,overreact,eng,paraphrase
-t00018663,overreaction,eng,paraphrase
-t00018664,out of order,eng,expression
-t00018665,broken,eng,paraphrase
-t00018666,muddy the waters,eng,expression
-t00018667,confuse,eng,paraphrase
-t00018668,move the goalposts,eng,expression
-t00018669,alter,eng,paraphrase
-t00018670,redefine,eng,paraphrase
-t00018671,hair of the dog,eng,expression
-t00018672,cure,eng,paraphrase
-t00018673,neither here nor there,eng,expression
-t00018674,out of the woods,eng,expression
-t00018675,safe,eng,paraphrase
-t00018676,sit on the fence,eng,expression
-t00018677,vacillate,eng,paraphrase
-t00018678,undecided,eng,paraphrase
-t00018679,keep the peace,eng,expression
-t00018680,pacify,eng,paraphrase
-t00018681,dead and buried,eng,expression
-t00018682,defunct,eng,paraphrase
-t00018683,finished,eng,paraphrase
-t00018684,down in the dumps,eng,expression
-t00018685,depressed,eng,paraphrase
-t00018686,know the score,eng,expression
-t00018687,be with it,eng,paraphrase
-t00018688,be on the ball,eng,paraphrase
-t00018689,know what's going on,eng,paraphrase
-t00018690,know what's what,eng,paraphrase
-t00018691,understand,eng,paraphrase
-t00018692,informed,eng,paraphrase
-t00018693,oil and water,eng,expression
-t00018694,incompatible,eng,paraphrase
-t00018695,power behind the throne,eng,expression
-t00018696,puppetmaster,eng,paraphrase
-t00018697,influence,eng,paraphrase
-t00018698,blood and guts,eng,expression
-t00018699,gore,eng,paraphrase
-t00018700,on the hop,eng,expression
-t00018701,let the cat out of the bag,eng,expression
-t00018702,spill the beans,eng,paraphrase
-t00018703,tattle,eng,paraphrase
-t00018704,blab,eng,paraphrase
-t00018705,peach,eng,paraphrase
-t00018706,babble,eng,paraphrase
-t00018707,sing,eng,paraphrase
-t00018708,babble out,eng,paraphrase
-t00018709,blab out,eng,paraphrase
-t00018710,divulge,eng,paraphrase
-t00018711,reveal,eng,paraphrase
-t00018712,on the bounce,eng,expression
-t00018713,consecutively,eng,paraphrase
-t00018714,immediately,eng,paraphrase
-t00018715,at a canter,eng,expression
-t00018716,easily,eng,paraphrase
-t00018717,swiftly,eng,paraphrase
-t00018718,out to lunch,eng,expression
-t00018719,distracted,eng,paraphrase
-t00018720,swings and roundabouts,eng,expression
-t00018721,tradeoffs,eng,paraphrase
-t00018722,balance,eng,paraphrase
-t00018723,on the ball,eng,expression
-t00018724,alert,eng,paraphrase
-t00018725,rob Peter to pay Paul,eng,expression
-t00018726,divert,eng,paraphrase
-t00018727,misappropriate,eng,paraphrase
-t00018728,ring a bell,eng,expression
-t00018729,remind,eng,paraphrase
-t00018730,to die for,eng,expression
-t00018731,irresistible,eng,paraphrase
-t00018732,everything but the kitchen sink,eng,expression
-t00018733,spend a penny,eng,expression
-t00018734,make,eng,paraphrase
-t00018735,urinate,eng,paraphrase
-t00018736,piddle,eng,paraphrase
-t00018737,puddle,eng,paraphrase
-t00018738,micturate,eng,paraphrase
-t00018739,piss,eng,paraphrase
-t00018740,pee,eng,paraphrase
-t00018741,pee-pee,eng,paraphrase
-t00018742,make water,eng,paraphrase
-t00018743,relieve oneself,eng,paraphrase
-t00018744,take a leak,eng,paraphrase
-t00018745,wee,eng,paraphrase
-t00018746,wee-wee,eng,paraphrase
-t00018747,pass water,eng,paraphrase
-t00018748,in black and white,eng,expression
-t00018749,written,eng,paraphrase
-t00018750,explicitly,eng,paraphrase
-t00018751,doom and gloom,eng,expression
-t00018752,pessimism,eng,paraphrase
-t00018753,keep tabs on,eng,expression
-t00018754,monitor,eng,paraphrase
-t00018755,get the picture,eng,expression
-t00018756,grok,eng,paraphrase
-t00018757,comprehend,eng,paraphrase
-t00018758,savvy,eng,paraphrase
-t00018759,dig,eng,paraphrase
-t00018760,grasp,eng,paraphrase
-t00018761,compass,eng,paraphrase
-t00018762,apprehend,eng,paraphrase
-t00018763,look the other way,eng,expression
-t00018764,ignore,eng,paraphrase
-t00018765,fall in line,eng,expression
-t00018766,water under the bridge,eng,expression
-t00018767,bygone,eng,paraphrase
-t00018768,bygones,eng,paraphrase
-t00018769,keep a lid on,eng,expression
-t00018770,suppress,eng,paraphrase
-t00018771,down the drain,eng,expression
-t00018772,wasted,eng,paraphrase
-t00018773,make the cut,eng,expression
-t00018774,qualify,eng,paraphrase
-t00018775,free and easy,eng,expression
-t00018776,casual,eng,paraphrase
-t00018777,easygoing,eng,paraphrase
-t00018778,with a vengeance,eng,expression
-t00018779,intensely,eng,paraphrase
-t00018780,fiercely,eng,paraphrase
-t00018781,cut both ways,eng,expression
-t00018782,ambivalent,eng,paraphrase
-t00018783,sing the praises of,eng,expression
-t00018784,extol,eng,paraphrase
-t00018785,praise,eng,paraphrase
-t00018786,hold the line,eng,expression
-t00018787,hang on,eng,paraphrase
-t00018788,hold on,eng,paraphrase
-t00018789,resist,eng,paraphrase
-t00018790,defend,eng,paraphrase
-t00018791,pull the plug,eng,expression
-t00018792,terminate,eng,paraphrase
-t00018793,make a move,eng,expression
-t00018794,act,eng,paraphrase
-t00018795,make a meal of,eng,expression
-t00018796,overdo,eng,paraphrase
-t00018797,in the red,eng,expression
-t00018798,indebted,eng,paraphrase
-t00018799,feel the pinch,eng,expression
-t00018800,struggle,eng,paraphrase
-t00018801,under the microscope,eng,expression
-t00018802,scrutinized,eng,paraphrase
-t00018803,on the trot,eng,expression
-t00018804,running,eng,paraphrase
-t00018805,peaches and cream,eng,expression
-t00018806,pleasant,eng,paraphrase
-t00018807,idyllic,eng,paraphrase
-t00018808,toe the line,eng,expression
-t00018809,grasp the nettle,eng,expression
-t00018810,tackle,eng,paraphrase
-t00018811,confront,eng,paraphrase
-t00018812,high and mighty,eng,expression
-t00018813,arrogant,eng,paraphrase
-t00018814,haughty,eng,paraphrase
-t00018815,in the offing,eng,expression
-t00018816,imminent,eng,paraphrase
-t00018817,ride roughshod over,eng,expression
-t00018818,trample,eng,paraphrase
-t00018819,bulldoze,eng,paraphrase
-t00018820,fight fire with fire,eng,expression
-t00018821,retaliate,eng,paraphrase
-t00018822,retaliation,eng,paraphrase
-t00018823,all over the place,eng,expression
-t00018824,scattered,eng,paraphrase
-t00018825,disorganized,eng,paraphrase
-t00018826,grind to a halt,eng,expression
-t00018827,get stuck,eng,paraphrase
-t00018828,bog down,eng,paraphrase
-t00018829,mire,eng,paraphrase
-t00018830,stop,eng,paraphrase
-t00018831,in a nutshell,eng,expression
-t00018832,briefly,eng,paraphrase
-t00018833,rise and shine,eng,expression
-t00018834,awaken,eng,paraphrase
-t00018835,awake,eng,paraphrase
-t00018836,take a back seat,eng,expression
-t00018837,yield,eng,paraphrase
-t00018838,withdraw,eng,paraphrase
-t00018839,bury the hatchet,eng,expression
-t00018840,reconcile,eng,paraphrase
-t00018841,in the soup,eng,expression
-t00018842,grease the wheels,eng,expression
-t00018843,facilitate,eng,paraphrase
-t00018844,apples and oranges,eng,expression
-t00018845,incomparable,eng,paraphrase
-t00018846,under the wire,eng,expression
-t00018847,barely,eng,paraphrase
-t00018848,narrowly,eng,paraphrase
-t00018849,out of the blue,eng,expression
-t00018850,unanticipated,eng,paraphrase
-t00018851,unforeseen,eng,paraphrase
-t00018852,unlooked-for,eng,paraphrase
-t00018853,unexpectedly,eng,paraphrase
-t00018854,over the moon,eng,expression
-t00018855,throw down the gauntlet,eng,expression
-t00018856,take the bull by the horns,eng,expression
-t00018857,over the top,eng,expression
-t00018858,excessive,eng,paraphrase
-t00018859,sweetness and light,eng,expression
-t00018860,amiability,eng,paraphrase
-t00018861,gentleness,eng,paraphrase
-t00018862,on the ropes,eng,expression
-t00018863,struggling,eng,paraphrase
-t00018864,beleaguered,eng,paraphrase
-t00018865,left and right,eng,expression
-t00018866,everywhere,eng,paraphrase
-t00018867,dead in the water,eng,expression
-t00018868,stalled,eng,paraphrase
-t00018869,doomed,eng,paraphrase
-t00018870,take no prisoners,eng,expression
-t00018871,ruthless,eng,paraphrase
-t00018872,run out of steam,eng,expression
-t00018873,flag,eng,paraphrase
-t00018874,exhausted,eng,paraphrase
-t00018875,take a hike,eng,expression
-t00018876,scram,eng,paraphrase
-t00018877,go the extra mile,eng,expression
-t00018878,overdeliver,eng,paraphrase
-t00018879,exceed,eng,paraphrase
-t00018880,under a cloud,eng,expression
-t00018881,suspected,eng,paraphrase
-t00018882,suspicion,eng,paraphrase
-t00018883,on the shelf,eng,expression
-t00018884,shelved,eng,paraphrase
-t00018885,idle,eng,paraphrase
-t00018886,cut and thrust,eng,expression
-t00018887,sparring,eng,paraphrase
-t00018888,song and dance,eng,expression
-t00018889,fairy tale,eng,paraphrase
-t00018890,fuss,eng,paraphrase
-t00018891,turn the tables,eng,expression
-t00018892,turn the tide,eng,paraphrase
-t00018893,reverse,eng,paraphrase
-t00018894,reversal,eng,paraphrase
-t00018895,over the hill,eng,expression
-t00018896,old,eng,paraphrase
-t00018897,out of the loop,eng,expression
-t00018898,uninformed,eng,paraphrase
-t00018899,on the rocks,eng,expression
-t00018900,slap on the wrist,eng,expression
-t00018901,reprimand,eng,paraphrase
-t00018902,on the make,eng,expression
-t00018903,opportunistic,eng,paraphrase
-t00018904,opportunist,eng,paraphrase
-t00018905,smell a rat,eng,expression
-t00018906,suspect,eng,paraphrase
-t00018907,shoot the messenger,eng,expression
-t00018908,scapegoating,eng,paraphrase
-t00018909,fun and games,eng,expression
-t00018910,amusement,eng,paraphrase
-t00018911,cast the first stone,eng,expression
-t00018912,criticize,eng,paraphrase
-t00018913,condemn,eng,paraphrase
-t00018914,kick the bucket,eng,expression
-t00018915,die,eng,paraphrase
-t00018916,decease,eng,paraphrase
-t00018917,perish,eng,paraphrase
-t00018918,go,eng,paraphrase
-t00018919,exit,eng,paraphrase
-t00018920,pass away,eng,paraphrase
-t00018921,expire,eng,paraphrase
-t00018922,pass,eng,paraphrase
-t00018923,cash in one's chips,eng,paraphrase
-t00018924,buy the farm,eng,paraphrase
-t00018925,conk,eng,paraphrase
-t00018926,give-up the ghost,eng,paraphrase
-t00018927,drop dead,eng,paraphrase
-t00018928,pop off,eng,paraphrase
-t00018929,choke,eng,paraphrase
-t00018930,croak,eng,paraphrase
-t00018931,snuff it,eng,paraphrase
-t00018932,in the clear,eng,expression
-t00018933,have a few,eng,expression
-t00018934,drink,eng,paraphrase
-t00018935,possess,eng,paraphrase
-t00018936,to the hilt,eng,expression
-t00018937,to the limit,eng,paraphrase
-t00018938,open the floodgates,eng,expression
-t00018939,unleash,eng,paraphrase
-t00018940,throw the book at,eng,expression
-t00018941,punish,eng,paraphrase
-t00018942,when the chips are down,eng,expression
-t00018943,between a rock and a hard place,eng,expression
-t00018944,dilemma,eng,paraphrase
-t00018945,put down roots,eng,expression
-t00018946,settle,eng,paraphrase
-t00018947,in your dreams,eng,expression
-t00018948,never,eng,paraphrase
-t00018949,short and sweet,eng,expression
-t00018950,concise,eng,paraphrase
-t00018951,succinct,eng,paraphrase
-t00018952,cut and dried,eng,expression
-t00018953,settled,eng,paraphrase
-t00018954,six of the best,eng,expression
-t00018955,caning,eng,paraphrase
-t00018956,behind closed doors,eng,expression
-t00018957,clear the decks,eng,expression
-t00018958,prepare,eng,paraphrase
-t00018959,on the game,eng,expression
-t00018960,prostituting,eng,paraphrase
-t00018961,involved,eng,paraphrase
-t00018962,with open arms,eng,expression
-t00018963,warmly,eng,paraphrase
-t00018964,welcoming,eng,paraphrase
-t00018965,flash in the pan,eng,expression
-t00018966,ephemeral,eng,paraphrase
-t00018967,fizzle,eng,paraphrase
-t00018968,rough around the edges,eng,expression
-t00018969,unpolished,eng,paraphrase
-t00018970,see the light,eng,expression
-t00018971,reform,eng,paraphrase
-t00018972,straighten out,eng,paraphrase
-t00018973,realize,eng,paraphrase
-t00018974,pour cold water on,eng,expression
-t00018975,throw cold water on,eng,paraphrase
-t00018976,discourage,eng,paraphrase
-t00018977,dampen,eng,paraphrase
-t00018978,get a grip,eng,expression
-t00018979,calm,eng,paraphrase
-t00018980,composure,eng,paraphrase
-t00018981,fly in the face of,eng,expression
-t00018982,fly in the teeth of,eng,paraphrase
-t00018983,defy,eng,paraphrase
-t00018984,get the boot,eng,expression
-t00018985,fired,eng,paraphrase
-t00018986,on and off,eng,expression
-t00018987,off and on,eng,paraphrase
-t00018988,intermittently,eng,paraphrase
-t00018989,on the same page,eng,expression
-t00018990,aligned,eng,paraphrase
-t00018991,run a mile,eng,expression
-t00018992,avoid,eng,paraphrase
-t00018993,on thin ice,eng,expression
-t00018994,close to home,eng,expression
-t00018995,personal,eng,paraphrase
-t00018996,in the bag,eng,expression
-t00018997,certain,eng,paraphrase
-t00018998,guaranteed,eng,paraphrase
-t00018999,in the raw,eng,expression
-t00019000,bare-assed,eng,paraphrase
-t00019001,bare-ass,eng,paraphrase
-t00019002,in the altogether,eng,paraphrase
-t00019003,in the buff,eng,paraphrase
-t00019004,raw,eng,paraphrase
-t00019005,peeled,eng,paraphrase
-t00019006,naked as a jaybird,eng,paraphrase
-t00019007,stark naked,eng,paraphrase
-t00019008,naked,eng,paraphrase
-t00019009,cut the mustard,eng,expression
-t00019010,succeed,eng,paraphrase
-t00019011,suffice,eng,paraphrase
-t00019012,in the final analysis,eng,expression
-t00019013,ultimately,eng,paraphrase
-t00019014,up in the air,eng,expression
-t00019015,uncertain,eng,paraphrase
-t00019016,fall from grace,eng,expression
-t00019017,disgrace,eng,paraphrase
-t00019018,downfall,eng,paraphrase
-t00019019,full of beans,eng,expression
-t00019020,energetic,eng,paraphrase
-t00019021,press the panic button,eng,expression
-t00019022,panic,eng,paraphrase
-t00019023,trigger,eng,paraphrase
-t00019024,on the fly,eng,expression
-t00019025,spontaneously,eng,paraphrase
-t00019026,improvised,eng,paraphrase
-t00019027,get stuck in,eng,expression
-t00019028,start,eng,paraphrase
-t00019029,dive,eng,paraphrase
-t00019030,out of the box,eng,expression
-t00019031,ready,eng,paraphrase
-t00019032,on the warpath,eng,expression
-t00019033,angry,eng,paraphrase
-t00019034,belligerent,eng,paraphrase
-t00019035,take a dive,eng,expression
-t00019036,lose,eng,paraphrase
-t00019037,scratch the surface,eng,expression
-t00019038,skim,eng,paraphrase
-t00019039,superficial,eng,paraphrase
-t00019040,hammer and tongs,eng,expression
-t00019041,vigorously,eng,paraphrase
-t00019042,make a clean break,eng,expression
-t00019043,sever,eng,paraphrase
-t00019044,at sixes and sevens,eng,expression
-t00019045,confused,eng,paraphrase
-t00019046,nuts and bolts,eng,expression
-t00019047,basics,eng,paraphrase
-t00019048,essentials,eng,paraphrase
-t00019049,get a life,eng,expression
-t00019050,live,eng,paraphrase
-t00019051,mature,eng,paraphrase
-t00019052,on the nose,eng,expression
-t00019053,on the button,eng,paraphrase
-t00019054,precisely,eng,paraphrase
-t00019055,on the dot,eng,paraphrase
-t00019056,exact,eng,paraphrase
-t00019057,on a shoestring,eng,expression
-t00019058,cheaply,eng,paraphrase
-t00019059,wet behind the ears,eng,expression
-t00019060,inexperienced,eng,paraphrase
-t00019061,walk all over,eng,expression
-t00019062,dominate,eng,paraphrase
-t00019063,exploit,eng,paraphrase
-t00019064,hot and heavy,eng,expression
-t00019065,passionate,eng,paraphrase
-t00019066,steamy,eng,paraphrase
-t00019067,strike a chord,eng,expression
-t00019068,hit home,eng,paraphrase
-t00019069,strike home,eng,paraphrase
-t00019070,strike a note,eng,paraphrase
-t00019071,touch a chord,eng,paraphrase
-t00019072,resonate,eng,paraphrase
-t00019073,batten down the hatches,eng,expression
-t00019074,cap in hand,eng,expression
-t00019075,humbly,eng,paraphrase
-t00019076,begging,eng,paraphrase
-t00019077,kicking and screaming,eng,expression
-t00019078,unwillingly,eng,paraphrase
-t00019079,reluctantly,eng,paraphrase
-t00019080,sick and tired,eng,expression
-t00019081,fedup,eng,paraphrase
-t00019082,on the cards,eng,expression
-t00019083,likely,eng,paraphrase
-t00019084,face the music,eng,expression
-t00019085,carry-the can,eng,paraphrase
-t00019086,come in from the cold,eng,expression
-t00019087,reintegrate,eng,paraphrase
-t00019088,head over heels,eng,expression
-t00019089,heels over head,eng,paraphrase
-t00019090,topsy-turvy,eng,paraphrase
-t00019091,topsy-turvily,eng,paraphrase
-t00019092,in great confusion,eng,paraphrase
-t00019093,smitten,eng,paraphrase
-t00019094,enamored,eng,paraphrase
-t00019095,reach for the stars,eng,expression
-t00019096,aspire,eng,paraphrase
-t00019097,ambition,eng,paraphrase
-t00019098,for a song,eng,expression
-t00019099,for a bargain price,eng,paraphrase
-t00019100,at a low price,eng,paraphrase
-t00019101,down the tubes,eng,expression
-t00019102,ruined,eng,paraphrase
-t00019103,no strings attached,eng,expression
-t00019104,unconditional,eng,paraphrase
-t00019105,spit it out,eng,expression
-t00019106,say,eng,paraphrase
-t00019107,stand up and be counted,eng,expression
-t00019108,declare,eng,paraphrase
-t00019109,advocate,eng,paraphrase
-t00019110,far and away,eng,expression
-t00019111,by far,eng,paraphrase
-t00019112,out and away,eng,paraphrase
-t00019113,vastly,eng,paraphrase
-t00019114,sink or swim,eng,expression
-t00019115,survive,eng,paraphrase
-t00019116,selfreliance,eng,paraphrase
-t00019117,turn over a new leaf,eng,expression
-t00019118,put the boot in,eng,expression
-t00019119,humiliate,eng,paraphrase
-t00019120,make a splash,eng,expression
-t00019121,impress,eng,paraphrase
-t00019122,get to grips with,eng,expression
-t00019123,up to speed,eng,expression
-t00019124,go with the flow,eng,expression
-t00019125,adapt,eng,paraphrase
-t00019126,acquiesce,eng,paraphrase
-t00019127,rule the roost,eng,expression
-t00019128,in the fast lane,eng,expression
-t00019129,hectically,eng,paraphrase
-t00019130,dynamic,eng,paraphrase
-t00019131,shut the door on,eng,expression
-t00019132,preclude,eng,paraphrase
-t00019133,exclude,eng,paraphrase
-t00019134,kiss of death,eng,expression
-t00019135,deathblow,eng,paraphrase
-t00019136,doom,eng,paraphrase
-t00019137,on the skids,eng,expression
-t00019138,declining,eng,paraphrase
-t00019139,light at the end of the tunnel,eng,expression
-t00019140,on a roll,eng,expression
-t00019141,successful,eng,paraphrase
-t00019142,streak,eng,paraphrase
-t00019143,rock the boat,eng,expression
-t00019144,disrupt,eng,paraphrase
-t00019145,below the belt,eng,expression
-t00019146,unfairly,eng,paraphrase
-t00019147,see eye to eye,eng,expression
-t00019148,agree,eng,paraphrase
-t00019149,get it up,eng,expression
-t00019150,erect,eng,paraphrase
-t00019151,get away with murder,eng,expression
-t00019152,impunity,eng,paraphrase
-t00019153,one of those things,eng,expression
-t00019154,unavoidable,eng,paraphrase
-t00019155,inevitability,eng,paraphrase
-t00019156,joined at the hip,eng,expression
-t00019157,inseparable,eng,paraphrase
-t00019158,have a ball,eng,expression
-t00019159,have a good time,eng,paraphrase
-t00019160,enjoy,eng,paraphrase
-t00019161,under the sun,eng,expression
-t00019162,anywhere,eng,paraphrase
-t00019163,on the wagon,eng,expression
-t00019164,sober,eng,paraphrase
-t00019165,call a spade a spade,eng,expression
-t00019166,blunt,eng,paraphrase
-t00019167,frankness,eng,paraphrase
-t00019168,spill the beans,eng,expression
-t00019169,let the cat out of the bag,eng,paraphrase
-t00019170,on the button,eng,expression
-t00019171,on the nose,eng,paraphrase
-t00019172,punctual,eng,paraphrase
-t00019173,black and blue,eng,expression
-t00019174,bruised,eng,paraphrase
-t00019175,put the cart before the horse,eng,expression
-t00019176,misordering,eng,paraphrase
-t00019177,bells and whistles,eng,expression
-t00019178,frills,eng,paraphrase
-t00019179,in cold blood,eng,expression
-t00019180,coldly,eng,paraphrase
-t00019181,ruthlessly,eng,paraphrase
-t00019182,carrot and stick,eng,expression
-t00019183,incentives,eng,paraphrase
-t00019184,down the road,eng,expression
-t00019185,later,eng,paraphrase
-t00019186,heads will roll,eng,expression
-t00019187,at the end of the day,eng,expression
-t00019188,heart and soul,eng,expression
-t00019189,kernel,eng,paraphrase
-t00019190,substance,eng,paraphrase
-t00019191,core,eng,paraphrase
-t00019192,centre,eng,paraphrase
-t00019193,gist,eng,paraphrase
-t00019194,heart,eng,paraphrase
-t00019195,inwardness,eng,paraphrase
-t00019196,marrow,eng,paraphrase
-t00019197,meat,eng,paraphrase
-t00019198,nub,eng,paraphrase
-t00019199,pith,eng,paraphrase
-t00019200,sum,eng,paraphrase
-t00019201,nitty-gritty,eng,paraphrase
-t00019202,body and soul,eng,paraphrase
-t00019203,wholeheartedly,eng,paraphrase
-t00019204,tie the knot,eng,expression
-t00019205,marry,eng,paraphrase
-t00019206,step on it,eng,expression
-t00019207,rush,eng,paraphrase
-t00019208,hotfoot,eng,paraphrase
-t00019209,hasten,eng,paraphrase
-t00019210,hie,eng,paraphrase
-t00019211,speed,eng,paraphrase
-t00019212,race,eng,paraphrase
-t00019213,pelt along,eng,paraphrase
-t00019214,rush along,eng,paraphrase
-t00019215,cannonball along,eng,paraphrase
-t00019216,bucket along,eng,paraphrase
-t00019217,belt along,eng,paraphrase
-t00019218,hurry,eng,paraphrase
-t00019219,out of the picture,eng,expression
-t00019220,uninvolved,eng,paraphrase
-t00019221,absent,eng,paraphrase
-t00019222,break the ice,eng,expression
-t00019223,initiate,eng,paraphrase
-t00019224,pop the question,eng,expression
-t00019225,propose,eng,paraphrase
-t00019226,declare oneself,eng,paraphrase
-t00019227,offer,eng,paraphrase
-t00019228,full speed ahead,eng,expression
-t00019229,rapidly,eng,paraphrase
-t00019230,accelerate,eng,paraphrase
-t00019231,point the finger,eng,expression
-t00019232,accuse,eng,paraphrase
-t00019233,sign on the dotted line,eng,expression
-t00019234,commit,eng,paraphrase
-t00019235,up the ante,eng,expression
-t00019236,escalate,eng,paraphrase
-t00019237,bring home the bacon,eng,expression
-t00019238,come through,eng,paraphrase
-t00019239,deliver the goods,eng,paraphrase
-t00019240,provide,eng,paraphrase
-t00019241,breadwinner,eng,paraphrase
-t00019242,with a view to,eng,expression
-t00019243,intending,eng,paraphrase
-t00019244,move heaven and earth,eng,expression
-t00019245,strive,eng,paraphrase
-t00019246,across the board,eng,expression
-t00019247,universally,eng,paraphrase
-t00019248,universal,eng,paraphrase
-t00019249,tip the scales,eng,expression
-t00019250,sway,eng,paraphrase
-t00019251,face to face,eng,expression
-t00019252,directly,eng,paraphrase
-t00019253,inperson,eng,paraphrase
-t00019254,cut from the same cloth,eng,expression
-t00019255,alike,eng,paraphrase
-t00019256,licence to print money,eng,expression
-t00019257,on the mend,eng,expression
-t00019258,recovering,eng,paraphrase
-t00019259,go all the way,eng,expression
-t00019260,finish,eng,paraphrase
-t00019261,on the back of,eng,expression
-t00019262,following,eng,paraphrase
-t00019263,because,eng,paraphrase
-t00019264,get off the ground,eng,expression
-t00019265,take off,eng,paraphrase
-t00019266,begin,eng,paraphrase
-t00019267,under the table,eng,expression
-t00019268,illicitly,eng,paraphrase
-t00019269,down to the wire,eng,expression
-t00019270,eleventhhour,eng,paraphrase
-t00019271,go the distance,eng,expression
-t00019272,fast and furious,eng,expression
-t00019273,frenetic,eng,paraphrase
-t00019274,watch this space,eng,expression
-t00019275,anticipate,eng,paraphrase
-t00019276,updates,eng,paraphrase
-t00019277,set the wheels in motion,eng,expression
-t00019278,to the tune of,eng,expression
-t00019279,amounting,eng,paraphrase
-t00019280,approximately,eng,paraphrase
-t00019281,on the back burner,eng,expression
-t00019282,deferred,eng,paraphrase
-t00019283,turn the screw,eng,expression
-t00019284,push the envelope,eng,expression
-t00019285,innovate,eng,paraphrase
-t00019286,meat and potatoes,eng,expression
-t00019287,walk the plank,eng,expression
-t00019288,drown,eng,paraphrase
-t00019289,circle the wagons,eng,expression
-t00019290,all bets are off,eng,expression
-t00019291,knock someone's socks off,eng,expression
-t00019292,amaze,eng,paraphrase
-t00019293,raise the roof,eng,expression
-t00019294,clamor,eng,paraphrase
-t00019295,revel,eng,paraphrase
-t00019296,on the square,eng,expression
-t00019297,honestly,eng,paraphrase
-t00019298,honest,eng,paraphrase
-t00019299,wipe the slate clean,eng,expression
-t00019300,reset,eng,paraphrase
-t00019301,restart,eng,paraphrase
-t00019302,have someone's number,eng,expression
-t00019303,insight,eng,paraphrase
-t00019304,six feet under,eng,expression
-t00019305,dead,eng,paraphrase
-t00019306,add fuel to the fire,eng,expression
-t00019307,exacerbate,eng,paraphrase
-t00019308,strike while the iron is hot,eng,expression
-t00019309,capitalize,eng,paraphrase
-t00019310,seize,eng,paraphrase
-t00019311,all over the map,eng,expression
-t00019312,varied,eng,paraphrase
-t00019313,blaze a trail,eng,expression
-t00019314,pioneer,eng,paraphrase
-t00019315,twist someone's arm,eng,expression
-t00019316,coerce,eng,paraphrase
-t00019317,persuade,eng,paraphrase
-t00019318,burst someone's bubble,eng,expression
-t00019319,disillusion,eng,paraphrase
-t00019320,the icing on the cake,eng,expression
-t00019321,bonus,eng,paraphrase
-t00019322,pay the piper,eng,expression
-t00019323,suffer,eng,paraphrase
-t00019324,consequences,eng,paraphrase
-t00019325,in the hole,eng,expression
-t00019326,take the fall,eng,expression
-t00019327,crash and burn,eng,expression
-t00019328,dyed in the wool,eng,expression
-t00019329,inveterate,eng,paraphrase
-t00019330,ingrained,eng,paraphrase
-t00019331,take a bath,eng,expression
-t00019332,bathe,eng,paraphrase
-t00019333,follow in someone's footsteps,eng,expression
-t00019334,emulate,eng,paraphrase
-t00019335,behind someone's back,eng,expression
-t00019336,take the cake,eng,expression
-t00019337,surpass,eng,paraphrase
-t00019338,ridiculous,eng,paraphrase
-t00019339,dig up dirt,eng,expression
-t00019340,muckrake,eng,paraphrase
-t00019341,expose,eng,paraphrase
-t00019342,in someone's pocket,eng,expression
-t00019343,controlled,eng,paraphrase
-t00019344,subservient,eng,paraphrase
-t00019345,pound the pavement,eng,expression
-t00019346,canvass,eng,paraphrase
-t00019347,hustle,eng,paraphrase
-t00019348,drop the ball,eng,expression
-t00019349,sin,eng,paraphrase
-t00019350,blunder,eng,paraphrase
-t00019351,boob,eng,paraphrase
-t00019352,goof,eng,paraphrase
-t00019353,the buck stops here,eng,expression
-t00019354,accountability,eng,paraphrase
-t00019355,responsibility,eng,paraphrase
-t00019356,break someone's heart,eng,expression
-t00019357,devastate,eng,paraphrase
-t00019358,hurt,eng,paraphrase
-t00019359,steal someone's thunder,eng,expression
-t00019360,upstage,eng,paraphrase
-t00019361,things that go bump in the night,eng,expression
-t00019362,ghosts,eng,paraphrase
-t00019363,monsters,eng,paraphrase
-t00019364,push the boat out,eng,expression
-t00019365,splurge,eng,paraphrase
-t00019366,wake up and smell the coffee,eng,expression
-t00019367,realization,eng,paraphrase
-t00019368,fly a kite,eng,expression
-t00019369,float,eng,paraphrase
-t00019370,leave,eng,paraphrase
-t00019371,fly off the handle,eng,expression
-t00019372,flip one's lid,eng,paraphrase
-t00019373,blow up,eng,paraphrase
-t00019374,throw a fit,eng,paraphrase
-t00019375,hit the roof,eng,paraphrase
-t00019376,hit the ceiling,eng,paraphrase
-t00019377,have kittens,eng,paraphrase
-t00019378,have a fit,eng,paraphrase
-t00019379,combust,eng,paraphrase
-t00019380,blow one's stack,eng,paraphrase
-t00019381,flip one's wig,eng,paraphrase
-t00019382,lose one's temper,eng,paraphrase
-t00019383,blow a fuse,eng,paraphrase
-t00019384,go ballistic,eng,paraphrase
-t00019385,explode,eng,paraphrase
-t00019386,rage,eng,paraphrase
-t00019387,fire in the belly,eng,expression
-t00019388,drive,eng,paraphrase
-t00019389,passion,eng,paraphrase
-t00019390,in the loop,eng,expression
-t00019391,cook the books,eng,expression
-t00019392,falsify,eng,paraphrase
-t00019393,force someone's hand,eng,expression
-t00019394,compel,eng,paraphrase
-t00019395,have a heart,eng,expression
-t00019396,sympathize,eng,paraphrase
-t00019397,compassion,eng,paraphrase
-t00019398,the ball is in someone's court,eng,expression
-t00019399,turn,eng,paraphrase
-t00019400,in the driver's seat,eng,expression
-t00019401,up a tree,eng,expression
-t00019402,stuck,eng,paraphrase
-t00019403,predicament,eng,paraphrase
-t00019404,pick someone's brain,eng,expression
-t00019405,consult,eng,paraphrase
-t00019406,fill someone's shoes,eng,expression
-t00019407,replace,eng,paraphrase
-t00019408,save someone's skin,eng,expression
-t00019409,rescue,eng,paraphrase
-t00019410,don't hold your breath,eng,expression
-t00019411,hit the bottle,eng,expression
-t00019412,draw a line in the sand,eng,expression
-t00019413,boundary,eng,paraphrase
-t00019414,push someone's buttons,eng,expression
-t00019415,provoke,eng,paraphrase
-t00019416,separate the wheat from the chaff,eng,expression
-t00019417,winnow,eng,paraphrase
-t00019418,distinguish,eng,paraphrase
-t00019419,get under someone's skin,eng,expression
-t00019420,irritate,eng,paraphrase
-t00019421,break the back of,eng,expression
-t00019422,put words in someone's mouth,eng,expression
-t00019423,misrepresent,eng,paraphrase
-t00019424,misattribute,eng,paraphrase
-t00019425,pack a punch,eng,expression
-t00019426,impact,eng,paraphrase
-t00019427,eat someone alive,eng,expression
-t00019428,overwhelm,eng,paraphrase
-t00019429,crush,eng,paraphrase
-t00019430,hold someone's hand,eng,expression
-t00019431,assist,eng,paraphrase
-t00019432,come with the territory,eng,expression
-t00019433,inevitable,eng,paraphrase
-t00019434,the bee's knees,eng,expression
-t00019435,excellent,eng,paraphrase
-t00019436,get a rise out of,eng,expression
-t00019437,do someone proud,eng,expression
-t00019438,boys,eng,head
-t00019439,apples,eng,head
-t00019440,accounts,eng,head
-t00019441,proceedings,eng,head
-t00019442,wigs,eng,head
-t00019443,boxes,eng,head
-t00019444,operations,eng,head
-t00019445,bloods,eng,head
-t00019446,months,eng,head
-t00019447,studies,eng,head
-t00019448,cows,eng,head
-t00019449,potatoes,eng,head
-t00019450,tears,eng,head
-t00019451,users,eng,head
-t00019452,rooms,eng,head
-t00019453,tales,eng,head
-t00019454,guys,eng,head
-t00019455,plates,eng,head
-t00019456,students,eng,head
-t00019457,roots,eng,head
-t00019458,hunters,eng,head
-t00019459,teachers,eng,head
-t00019460,checks,eng,head
-t00019461,parties,eng,head
-t00019462,rates,eng,head
-t00019463,fairs,eng,head
-t00019464,courts,eng,head
-t00019465,firms,eng,head
-t00019466,songs,eng,head
-t00019467,consultants,eng,head
-t00019468,procedures,eng,head
-t00019469,disorders,eng,head
-t00019470,teeth,eng,head
-t00019471,festivals,eng,head
-t00019472,complaints,eng,head
-t00019473,timers,eng,head
-t00019474,killers,eng,head
-t00019475,conferences,eng,head
-t00019476,services,eng,head
-t00019477,stations,eng,head
-t00019478,materials,eng,head
-t00019479,projects,eng,head
-t00019480,models,eng,head
-t00019481,engines,eng,head
-t00019482,bullets,eng,head
-t00019483,screens,eng,head
-t00019484,bees,eng,head
-t00019485,girls,eng,head
-t00019486,games,eng,head
-t00019487,anniversaries,eng,head
+t00018111,baseball run,eng,paraphrase
+t00018112,house run,eng,paraphrase
+t00018113,public help,eng,paraphrase
+t00018114,service helping people,eng,paraphrase
+t00018115,bird song,eng,paraphrase
+t00018116,banana,eng,head
+t00018117,republic,eng,modifier
+t00018118,politically unstable country,eng,paraphrase
+t00018119,fruit republic,eng,paraphrase
+t00018120,anniversary,eng,modifier
+t00018121,bad,eng,head
+t00018122,apple,eng,modifier
+t00018123,awful apple,eng,paraphrase
+t00018124,bear car,eng,paraphrase
+t00018125,eager,eng,head
+t00018126,beaver,eng,modifier
+t00018127,restless beaver,eng,paraphrase
+t00018128,paddy notepad,eng,paraphrase
+t00018129,chain,eng,head
+t00018130,reaction,eng,modifier
+t00018131,series of events,eng,paraphrase
+t00018132,health,eng,head
+t00018133,check,eng,modifier
+t00018134,fabric candy,eng,paraphrase
+t00018135,food commodity market,eng,paraphrase
+t00018136,company,eng,modifier
+t00018137,pillow,eng,head
+t00018138,slip,eng,modifier
+t00018139,bloom child,eng,paraphrase
+t00018140,angle story,eng,paraphrase
+t00018141,private,eng,head
+t00018142,personal eye,eng,paraphrase
+t00018143,shut book,eng,paraphrase
+t00018144,hat,eng,modifier
+t00018145,terrible hat,eng,paraphrase
+t00018146,vest,eng,modifier
+t00018147,lifeline,eng,paraphrase
+t00018148,existence vest,eng,paraphrase
+t00018149,mailing,eng,head
+t00018150,list,eng,modifier
+t00018151,address list and other publishers market is segmented into directory and address,eng,paraphrase
+t00018152,room,eng,modifier
+t00018153,joint room,eng,paraphrase
+t00018154,centre,eng,modifier
+t00018155,ticket,eng,modifier
+t00018156,fantasy ticket,eng,paraphrase
+t00018157,sacred,eng,head
+t00018158,cow,eng,modifier
+t00018159,above criticism,eng,paraphrase
+t00018160,divine cow,eng,paraphrase
+t00018161,skin,eng,head
+t00018162,tone,eng,modifier
+t00018163,carbohydrate daddy,eng,paraphrase
+t00018164,think,eng,head
+t00018165,tank,eng,modifier
+t00018166,research group,eng,paraphrase
+t00018167,armored tank,eng,paraphrase
+t00018168,silver,eng,head
+t00018169,lining,eng,modifier
+t00018170,unexpected advantage,eng,paraphrase
+t00018171,grey lining,eng,paraphrase
+t00018172,sitting,eng,head
+t00018173,duck,eng,modifier
+t00018174,easy target,eng,paraphrase
+t00018175,seated duck,eng,paraphrase
+t00018176,goose,eng,head
+t00018177,egg,eng,modifier
+t00018178,duck egg,eng,paraphrase
+t00018179,loan,eng,head
+t00018180,shark,eng,modifier
+t00018181,debt fish,eng,paraphrase
+t00018182,busy,eng,head
+t00018183,bee,eng,modifier
+t00018184,unavailable bee,eng,paraphrase
+t00018185,ancient,eng,head
+t00018186,history,eng,modifier
+t00018187,critical,eng,head
+t00018188,review,eng,modifier
+t00018189,top,eng,head
+t00018190,dog,eng,modifier
+t00018191,best dog,eng,paraphrase
+t00018192,con,eng,head
+t00018193,artist,eng,modifier
+t00018194,cooking,eng,head
+t00018195,stove,eng,modifier
+t00018196,big,eng,head
+t00018197,large fish,eng,paraphrase
+t00018198,book,eng,modifier
+t00018199,narrow,eng,head
+t00018200,escape,eng,modifier
+t00018201,night hooter,eng,paraphrase
+t00018202,sanguine fluid bath,eng,paraphrase
+t00018203,thin line,eng,paraphrase
+t00018204,fall,eng,head
+t00018205,guy,eng,modifier
+t00018206,drop guy,eng,paraphrase
+t00018207,reptile tear,eng,paraphrase
+t00018208,weighty cross,eng,paraphrase
+t00018209,cerebellum drain,eng,paraphrase
+t00018210,little kid,eng,paraphrase
+t00018211,little fry,eng,paraphrase
+t00018212,law,eng,head
+t00018213,firm,eng,modifier
+t00018214,early stages,eng,paraphrase
+t00018215,snake,eng,head
+t00018216,oil,eng,modifier
+t00018217,serpent oil,eng,paraphrase
+t00018218,lily position,eng,paraphrase
+t00018219,smoke,eng,head
+t00018220,screen,eng,modifier
+t00018221,trauma time,eng,paraphrase
+t00018222,distracting commotion,eng,paraphrase
+t00018223,snowy noise,eng,paraphrase
+t00018224,hard,eng,head
+t00018225,shoulder,eng,modifier
+t00018226,football tackle,eng,paraphrase
+t00018227,melting,eng,head
+t00018228,pot,eng,modifier
+t00018229,unfrozen pot,eng,paraphrase
+t00018230,herb root,eng,paraphrase
+t00018231,black,eng,head
+t00018232,opaque,eng,paraphrase
+t00018233,dark box,eng,paraphrase
+t00018234,bull retail,eng,paraphrase
+t00018235,crime,eng,head
+t00018236,rate,eng,modifier
+t00018237,crunching,eng,paraphrase
+t00018238,radioactive,eng,head
+t00018239,material,eng,modifier
+t00018240,football,eng,head
+t00018241,season,eng,modifier
+t00018242,large picture,eng,paraphrase
+t00018243,ocular candy,eng,paraphrase
+t00018244,ivory,eng,head
+t00018245,tower,eng,modifier
+t00018246,privileged seclusion,eng,paraphrase
+t00018247,tusk tower,eng,paraphrase
+t00018248,disapointment,eng,paraphrase
+t00018249,damp,eng,head
+t00018250,humid squib,eng,paraphrase
+t00018251,granddad clock,eng,paraphrase
+t00018252,baby,eng,head
+t00018253,blues,eng,modifier
+t00018254,blue eyes,eng,paraphrase
+t00018255,drive,eng,modifier
+t00018256,solid drive,eng,paraphrase
+t00018257,cash,eng,head
+t00018258,steady income,eng,paraphrase
+t00018259,money cow,eng,paraphrase
+t00018260,contact,eng,head
+t00018261,lens,eng,modifier
+t00018262,"eye lenses (50.2%), ever napping in eye lenses (87.1%), ever topping off disinfecting solution (adding new solution to existing solution in the eye lens case instead of emptying and cleaning the case before adding new solution, 55.1%), extending the recommended replacement frequency of lenses (49.9%) or cases (82.3%), and ever showering (84.9%) or swimming (61.0%) in eye",eng,paraphrase
+t00018263,"nection lenses (50.2%), ever napping in connection lenses (87.1%), ever topping off disinfecting solution (adding new solution to existing solution in the connection lens case instead of emptying and cleaning the case before adding new solution, 55.1%), extending the recommended replacement frequency of lenses (49.9%) or cases (82.3%), and ever showering (84.9%) or swimming (61.0%) in connection",eng,paraphrase
+t00018264,graduate,eng,head
+t00018265,student,eng,modifier
+t00018266,honey,eng,head
+t00018267,trap,eng,modifier
+t00018268,sweetener trap,eng,paraphrase
+t00018269,roost egg,eng,paraphrase
+t00018270,profit rate cut as there are alternative accounts on the market paying a higher credit profi,eng,paraphrase
+t00018271,metal spoon,eng,paraphrase
+t00018272,privileged background,eng,paraphrase
+t00018273,mirror ceiling,eng,paraphrase
+t00018274,tube dream,eng,paraphrase
+t00018275,sufficient restful sleep,eng,paraphrase
+t00018276,charm nap,eng,paraphrase
+t00018277,double,eng,head
+t00018278,cross,eng,modifier
+t00018279,two cross-mark,eng,paraphrase
+t00018280,gastropod mail,eng,paraphrase
+t00018281,cemetery shift,eng,paraphrase
+t00018282,incubation,eng,head
+t00018283,period,eng,modifier
+t00018284,time to incubate,eng,paraphrase
+t00018285,suffering aunt,eng,paraphrase
+t00018286,swimming,eng,head
+t00018287,pool,eng,modifier
+t00018288,fairy,eng,head
+t00018289,tale,eng,modifier
+t00018290,children's story,eng,paraphrase
+t00018291,sprite story,eng,paraphrase
+t00018292,azure lifeblood,eng,paraphrase
+t00018293,gas,eng,modifier
+t00018294,teardrop gas,eng,paraphrase
+t00018295,shelf,eng,head
+t00018296,fea retail,eng,paraphrase
+t00018297,shrinking,eng,head
+t00018298,violet,eng,modifier
+t00018299,contracting violet,eng,paraphrase
+t00018300,rat,eng,head
+t00018301,race,eng,modifier
+t00018302,mouse race,eng,paraphrase
+t00018303,mine,eng,paraphrase
+t00018304,hot,eng,head
+t00018305,potato,eng,modifier
+t00018306,blazing potato,eng,paraphrase
+t00018307,brass,eng,head
+t00018308,ring,eng,modifier
+t00018309,metal ring,eng,paraphrase
+t00018310,bank,eng,head
+t00018311,account,eng,modifier
+t00018312,conclusive test,eng,paraphrase
+t00018313,acidic test,eng,paraphrase
+t00018314,lip,eng,head
+t00018315,service,eng,modifier
+t00018316,mouth service,eng,paraphrase
+t00018317,inky operation,eng,paraphrase
+t00018318,backroom,eng,head
+t00018319,boy,eng,modifier
+t00018320,anonymous worker,eng,paraphrase
+t00018321,private room boy,eng,paraphrase
+t00018322,deer night,eng,paraphrase
+t00018323,monkey,eng,head
+t00018324,business,eng,modifier
+t00018325,ape business,eng,paraphrase
+t00018326,sizeable cheese,eng,paraphrase
+t00018327,important entity,eng,paraphrase
+t00018328,guilt,eng,head
+t00018329,trip,eng,modifier
+t00018330,feeling guilt,eng,paraphrase
+t00018331,regret jouney,eng,paraphrase
+t00018332,play,eng,modifier
+t00018333,equal game,eng,paraphrase
+t00018334,shift,eng,modifier
+t00018335,web,eng,head
+t00018336,site,eng,modifier
+t00018337,whammy,eng,modifier
+t00018338,rocket,eng,head
+t00018339,science,eng,modifier
+t00018340,projectile knowledge,eng,paraphrase
+t00018341,computer,eng,head
+t00018342,expert,eng,modifier
+t00018343,basket,eng,paraphrase
+t00018344,credit,eng,head
+t00018345,card,eng,modifier
+t00018346,ghost,eng,head
+t00018347,town,eng,modifier
+t00018348,spectre town,eng,paraphrase
+t00018349,social,eng,head
+t00018350,"movie industry in 2020 reached 20.4 billion yuan, of which domestic films grossed 17.1 billion yuan, accounting for 83.7 percent of the total movie industry, and the top 10 films of the year in the movie industry",eng,paraphrase
+t00018351,"crate office in 2020 reached 20.4 billion yuan, of which domestic films grossed 17.1 billion yuan, accounting for 83.7 percent of the total crate office, and the top 10 films of the year in the crate",eng,paraphrase
+t00018352,blast course,eng,paraphrase
+t00018353,lane without outlet,eng,paraphrase
+t00018354,unsighted alley,eng,paraphrase
+t00018355,speed,eng,head
+t00018356,velocity trap,eng,paraphrase
+t00018357,job,eng,head
+t00018358,cloud,eng,head
+t00018359,overcast nine,eng,paraphrase
+t00018360,appetizer dress,eng,paraphrase
+t00018361,pain,eng,head
+t00018362,killer,eng,modifier
+t00018363,hurt killer,eng,paraphrase
+t00018364,balance,eng,head
+t00018365,sheet,eng,modifier
+t00018366,financial statement,eng,paraphrase
+t00018367,stability sheet,eng,paraphrase
+t00018368,plane interim,eng,paraphrase
+t00018369,spelling,eng,head
+t00018370,wig,eng,modifier
+t00018371,large wig,eng,paraphrase
+t00018372,head,eng,head
+t00018373,teacher,eng,modifier
+t00018374,headmaster,eng,paraphrase
+t00018375,mind teacher,eng,paraphrase
+t00018376,rush,eng,head
+t00018377,hour,eng,modifier
+t00018378,bullet,eng,paraphrase
+t00018379,smoking,eng,head
+t00018380,gun,eng,modifier
+t00018381,conclusive evidence,eng,paraphrase
+t00018382,smoky gun,eng,paraphrase
+t00018383,spinning,eng,head
+t00018384,jenny,eng,modifier
+t00018385,thread maker,eng,paraphrase
+t00018386,rotating donkey,eng,paraphrase
+t00018387,biological,eng,head
+t00018388,clock,eng,modifier
+t00018389,organic clock,eng,paraphrase
+t00018390,memory,eng,head
+t00018391,lane,eng,modifier
+t00018392,retention lane,eng,paraphrase
+t00018393,park,eng,modifier
+t00018394,car garden,eng,paraphrase
+t00018395,practical acadamic work,eng,paraphrase
+t00018396,pasture work,eng,paraphrase
+t00018397,jacket for smoking,eng,paraphrase
+t00018398,copy,eng,head
+t00018399,replicate cat,eng,paraphrase
+t00018400,white alcohol,eng,paraphrase
+t00018401,representative trading,eng,paraphrase
+t00018402,function example,eng,paraphrase
+t00018403,dark,eng,head
+t00018404,horse,eng,modifier
+t00018405,black horse,eng,paraphrase
+t00018406,winter,eng,head
+t00018407,solstice,eng,modifier
+t00018408,hollannder courage,eng,paraphrase
+t00018409,couch,eng,head
+t00018410,sofa potato,eng,paraphrase
+t00018411,waste,eng,modifier
+t00018412,asia clay,eng,paraphrase
+t00018413,radio,eng,head
+t00018414,station,eng,modifier
+t00018415,rock,eng,head
+t00018416,bottom,eng,modifier
+t00018417,worst situation,eng,paraphrase
+t00018418,gravel bottom,eng,paraphrase
+t00018419,zebra junction,eng,paraphrase
+t00018420,marsupial court,eng,paraphrase
+t00018421,brain hunter,eng,paraphrase
+t00018422,peace,eng,head
+t00018423,talk,eng,modifier
+t00018424,peace negotiation,eng,paraphrase
+t00018425,tranquility talk,eng,paraphrase
+t00018426,rodent run,eng,paraphrase
+t00018427,avoiding attention,eng,paraphrase
+t00018428,flat profile,eng,paraphrase
+t00018429,poison,eng,head
+t00018430,pill,eng,modifier
+t00018431,takeover prevention strategy,eng,paraphrase
+t00018432,poison tablet,eng,paraphrase
+t00018433,fashion,eng,head
+t00018434,plate,eng,modifier
+t00018435,fashion icon,eng,paraphrase
+t00018436,vogue plate,eng,paraphrase
+t00018437,criticism game,eng,paraphrase
+t00018438,limit,eng,modifier
+t00018439,chicken party,eng,paraphrase
+t00018440,forepart runner,eng,paraphrase
+t00018441,"preventive medicine (for example, expanding broadband access and including older adults and diverse populations31 when designing and testing new portals and apps) and within preventive medicin",eng,paraphrase
+t00018442,jump year,eng,paraphrase
+t00018443,slicing edge,eng,paraphrase
+t00018444,cutting,eng,head
+t00018445,most advanced,eng,paraphrase
+t00018446,parking,eng,head
+t00018447,lot,eng,modifier
+t00018448,gravy,eng,head
+t00018449,train,eng,modifier
+t00018450,sauce train,eng,paraphrase
+t00018451,search,eng,head
+t00018452,optimal man,eng,paraphrase
+t00018453,cheat,eng,head
+t00018454,cheat page,eng,paraphrase
+t00018455,biting order,eng,paraphrase
+t00018456,segundo,pt,head
+t00018457,plano,pt,modifier
+t00018458,executar de fundo,pt,paraphrase
+t00018459,nível secundário,pt,paraphrase
+t00018460,militar,pt,head
+t00018461,desfile,pt,modifier
+t00018462,raiva impulsiva,pt,paraphrase
+t00018463,plasma cálido,pt,paraphrase
+t00018464,alto-falante,pt,head
+t00018465,elevada época,pt,paraphrase
+t00018466,círculo voante,pt,paraphrase
+t00018467,viajante,pt,head
+t00018468,caixeiro,pt,modifier
+t00018469,empregado viageiro,pt,paraphrase
+t00018470,fingir que não viu,pt,paraphrase
+t00018471,visão espessa,pt,paraphrase
+t00018472,linha índia,pt,paraphrase
+t00018473,desaparecimento,pt,paraphrase
+t00018474,furo preto,pt,paraphrase
+t00018475,expiatório,pt,head
+t00018476,bode,pt,modifier
+t00018477,culpado injustamente,pt,paraphrase
+t00018478,bode castigado,pt,paraphrase
+t00018479,condutor,pt,head
+t00018480,fio,pt,modifier
+t00018481,cordão transmissor,pt,paraphrase
+t00018482,membro destro,pt,paraphrase
+t00018483,alemão,pt,head
+t00018484,pastor,pt,modifier
+t00018485,pegureiro germânico,pt,paraphrase
+t00018486,cirúrgica,pt,head
+t00018487,sala,pt,modifier
+t00018488,ano-novo,pt,head
+t00018489,cheiro-verde,pt,head
+t00018490,odor esverdeado,pt,paraphrase
+t00018491,roda moscovita,pt,paraphrase
+t00018492,comercial,pt,head
+t00018493,centro,pt,modifier
+t00018494,congregação mercantil,pt,paraphrase
+t00018495,sexta percepção,pt,paraphrase
+t00018496,primeira,pt,head
+t00018497,necessidade,pt,modifier
+t00018498,exigência inicial,pt,paraphrase
+t00018499,cerne nuclear,pt,paraphrase
+t00018500,malha comunitária,pt,paraphrase
+t00018501,negra,pt,head
+t00018502,ovelha,pt,modifier
+t00018503,borrega preta,pt,paraphrase
+t00018504,símbolo esverdeado,pt,paraphrase
+t00018505,volume acessível,pt,paraphrase
+t00018506,este é transparente,pt,paraphrase
+t00018507,qualidade marcante,pt,paraphrase
+t00018508,lugar duro,pt,paraphrase
+t00018509,isto é o leite,pt,paraphrase
+t00018510,laticínio íntegro,pt,paraphrase
+t00018511,projeto de arquitetura,pt,paraphrase
+t00018512,baixa,pt,head
+t00018513,planta,pt,modifier
+t00018514,planta pequena,pt,paraphrase
+t00018515,oculto,pt,head
+t00018516,amigo,pt,modifier
+t00018517,brincadeira de presentear,pt,paraphrase
+t00018518,companheiro escondido,pt,paraphrase
+t00018519,frio,pt,head
+t00018520,sangue,pt,modifier
+t00018521,sem escrúpulos,pt,paraphrase
+t00018522,plasma gelado,pt,paraphrase
+t00018523,companheiro oculto,pt,paraphrase
+t00018524,batata-doce,pt,head
+t00018525,gravador de mensagens de ligações,pt,paraphrase
+t00018526,ajudante digital,pt,paraphrase
+t00018527,estes são direitos,pt,paraphrase
+t00018528,estes são benefícios humanais,pt,paraphrase
+t00018529,primeiros seis anos de vida,pt,paraphrase
+t00018530,meninice inicial,pt,paraphrase
+t00018531,elixir com feitiçaria,pt,paraphrase
+t00018532,efeitos de imagem e som,pt,paraphrase
+t00018533,execução incomum,pt,paraphrase
+t00018534,livre-docente,pt,head
+t00018535,professor liberto,pt,paraphrase
+t00018536,categoria administradora,pt,paraphrase
+t00018537,carro-forte,pt,head
+t00018538,viatura dura,pt,paraphrase
+t00018539,pirexia amarelada,pt,paraphrase
+t00018540,algodão-doce,pt,head
+t00018541,tipo de doce,pt,paraphrase
+t00018542,algodoeiro açucarado,pt,paraphrase
+t00018543,alma quebrada,pt,paraphrase
+t00018544,tarefa prisioneira,pt,paraphrase
+t00018545,vocais,pt,head
+t00018546,cordas,pt,modifier
+t00018547,estas são pregas vocais,pt,paraphrase
+t00018548,estes são cabos orais,pt,paraphrase
+t00018549,branca,pt,head
+t00018550,carne,pt,modifier
+t00018551,bife alvo,pt,paraphrase
+t00018552,obras públicas sem utilidade,pt,paraphrase
+t00018553,paquiderme alvo,pt,paraphrase
+t00018554,pé-frio,pt,head
+t00018555,pata fresca,pt,paraphrase
+t00018556,terça vida,pt,paraphrase
+t00018557,contorno incluído,pt,paraphrase
+t00018558,caixa-preta,pt,head
+t00018559,gravador aeronáutico,pt,paraphrase
+t00018560,arca negra,pt,paraphrase
+t00018561,pau-mandado,pt,head
+t00018562,madeiro ordenado,pt,paraphrase
+t00018563,longa-metragem,pt,head
+t00018564,medição comprida,pt,paraphrase
+t00018565,condicionado,pt,head
+t00018566,ar,pt,modifier
+t00018567,estes são propósitos secundários,pt,paraphrase
+t00018568,primeiro,pt,head
+t00018569,primeiro momento,pt,paraphrase
+t00018570,nível inicial,pt,paraphrase
+t00018571,mau-olhado,pt,head
+t00018572,observado ruim,pt,paraphrase
+t00018573,lugar-comum,pt,head
+t00018574,local público,pt,paraphrase
+t00018575,caixa-forte,pt,head
+t00018576,arca resistente,pt,paraphrase
+t00018577,prestígio,pt,paraphrase
+t00018578,alcatifa encarnada,pt,paraphrase
+t00018579,cafeeiro colonialista,pt,paraphrase
+t00018580,má-fé,pt,head
+t00018581,tratamento desonesto,pt,paraphrase
+t00018582,crença ruim,pt,paraphrase
+t00018583,constipação aviculária,pt,paraphrase
+t00018584,pão-duro,pt,head
+t00018585,broa rígida,pt,paraphrase
+t00018586,rígido,pt,head
+t00018587,disco,pt,modifier
+t00018588,círculo rijo,pt,paraphrase
+t00018589,relógio tradicional,pt,paraphrase
+t00018590,temporizador análogo,pt,paraphrase
+t00018591,virtuoso,pt,head
+t00018592,círculo,pt,modifier
+t00018593,circunferência honrada,pt,paraphrase
+t00018594,cinzenta,pt,head
+t00018595,massa,pt,modifier
+t00018596,matéria alvacenta,pt,paraphrase
+t00018597,curto-circuito,pt,head
+t00018598,contorno limitado,pt,paraphrase
+t00018599,correspondência acessível,pt,paraphrase
+t00018600,negócio preto,pt,paraphrase
+t00018601,ônibus de alta classe,pt,paraphrase
+t00018602,político,pt,head
+t00018603,sistema,pt,modifier
+t00018604,regime político,pt,paraphrase
+t00018605,bife encarnado,pt,paraphrase
+t00018606,quinta classe,pt,paraphrase
+t00018607,pronto-socorro,pt,head
+t00018608,ala de assistência imediata,pt,paraphrase
+t00018609,assistência rápida,pt,paraphrase
+t00018610,cadente,pt,head
+t00018611,estrela,pt,modifier
+t00018612,astro descente,pt,paraphrase
+t00018613,champanhe alvo,pt,paraphrase
+t00018614,terceira,pt,head
+t00018615,pessoa,pt,modifier
+t00018616,indivíduo na terceira posição,pt,paraphrase
+t00018617,terço indivíduo,pt,paraphrase
+t00018618,tartaruga-marinha,pt,head
+t00018619,tarefa braquial,pt,paraphrase
+t00018620,refúgio fiscal não é um refúgi,pt,paraphrase
+t00018621,éden tributário não é um éden tributário,pt,paraphrase
+t00018622,vicioso,pt,head
+t00018623,circunferência viciada,pt,paraphrase
+t00018624,alta-costura,pt,head
+t00018625,roupa exclusivas,pt,paraphrase
+t00018626,elevada sutura,pt,paraphrase
+t00018627,montanha-russa,pt,head
+t00018628,monte moscovita,pt,paraphrase
+t00018629,encantado,pt,head
+t00018630,príncipe,pt,modifier
+t00018631,príncipe enfeitiçado,pt,paraphrase
+t00018632,temporizador orgânico,pt,paraphrase
+t00018633,amor-próprio,pt,head
+t00018634,gato-pingado,pt,head
+t00018635,felino chuviscado,pt,paraphrase
+t00018636,sex,eng,head
+t00018637,bomb,eng,modifier
+t00018638,function explosive,eng,paraphrase
+t00018639,primeira-dama,pt,head
+t00018640,esposa de quem governa,pt,paraphrase
+t00018641,mulher inicial,pt,paraphrase
+t00018642,colégio,pt,modifier
+t00018643,escola bélica,pt,paraphrase
+t00018644,all hell broke loose,eng,expression
+t00018645,broke,eng,head
+t00018646,hell loose,eng,modifier
+t00018647,pandemonium,eng,paraphrase
+t00018648,chaos,eng,paraphrase
+t00018649,off the hook,eng,expression
+t00018650,hook,eng,head
+t00018651,free,eng,paraphrase
+t00018652,cleared,eng,paraphrase
+t00018653,against the grain,eng,expression
+t00018654,grain,eng,head
+t00018655,contrary,eng,paraphrase
+t00018656,unconventional,eng,paraphrase
+t00018657,play with fire,eng,expression
+t00018658,fire,eng,modifier
+t00018659,risk,eng,paraphrase
+t00018660,make a killing,eng,expression
+t00018661,make,eng,head
+t00018662,killing,eng,modifier
+t00018663,carry the can,eng,expression
+t00018664,can,eng,head
+t00018665,carry,eng,modifier
+t00018666,accountable,eng,paraphrase
+t00018667,blame,eng,paraphrase
+t00018668,in the doghouse,eng,expression
+t00018669,doghouse,eng,head
+t00018670,disfavored,eng,paraphrase
+t00018671,trouble,eng,paraphrase
+t00018672,behind the scenes,eng,expression
+t00018673,scenes,eng,head
+t00018674,privately,eng,paraphrase
+t00018675,secretly,eng,paraphrase
+t00018676,go to the wall,eng,expression
+t00018677,go,eng,head
+t00018678,wall,eng,modifier
+t00018679,fail,eng,paraphrase
+t00018680,bankrupt,eng,paraphrase
+t00018681,see the light of day,eng,expression
+t00018682,see,eng,head
+t00018683,light day,eng,modifier
+t00018684,emerge,eng,paraphrase
+t00018685,under the weather,eng,expression
+t00018686,weather,eng,head
+t00018687,unwell,eng,paraphrase
+t00018688,ailing,eng,paraphrase
+t00018689,indisposed,eng,paraphrase
+t00018690,peaked,eng,paraphrase
+t00018691,poorly,eng,paraphrase
+t00018692,sickly,eng,paraphrase
+t00018693,seedy,eng,paraphrase
+t00018694,ill,eng,paraphrase
+t00018695,jump through hoops,eng,expression
+t00018696,hoops,eng,head
+t00018697,jump,eng,modifier
+t00018698,comply,eng,paraphrase
+t00018699,rigmarole,eng,paraphrase
+t00018700,on the horn,eng,expression
+t00018701,horn,eng,head
+t00018702,telephoning,eng,paraphrase
+t00018703,phoning,eng,paraphrase
+t00018704,to the bone,eng,expression
+t00018705,bone,eng,head
+t00018706,completely,eng,paraphrase
+t00018707,utterly,eng,paraphrase
+t00018708,look on the bright side,eng,expression
+t00018709,bright,eng,head
+t00018710,look side,eng,modifier
+t00018711,optimistic,eng,paraphrase
+t00018712,up to here,eng,expression
+t00018713,here,eng,head
+t00018714,exasperated,eng,paraphrase
+t00018715,hitherto,eng,paraphrase
+t00018716,night and day,eng,expression
+t00018717,constantly,eng,paraphrase
+t00018718,head for the hills,eng,expression
+t00018719,hills,eng,head
+t00018720,flee,eng,paraphrase
+t00018721,scat,eng,paraphrase
+t00018722,scarper,eng,paraphrase
+t00018723,turn tail,eng,paraphrase
+t00018724,lam,eng,paraphrase
+t00018725,run away,eng,paraphrase
+t00018726,hightail it,eng,paraphrase
+t00018727,bunk,eng,paraphrase
+t00018728,take to the woods,eng,paraphrase
+t00018729,escape,eng,paraphrase
+t00018730,fly the coop,eng,paraphrase
+t00018731,break away,eng,paraphrase
+t00018732,pass the buck,eng,expression
+t00018733,pass,eng,head
+t00018734,buck,eng,modifier
+t00018735,shirk,eng,paraphrase
+t00018736,rise from the ashes,eng,expression
+t00018737,rise,eng,head
+t00018738,ashes,eng,modifier
+t00018739,revive,eng,paraphrase
+t00018740,rebirth,eng,paraphrase
+t00018741,in bed with,eng,expression
+t00018742,bed,eng,head
+t00018743,colluding,eng,paraphrase
+t00018744,collusion,eng,paraphrase
+t00018745,in the pink,eng,expression
+t00018746,pink,eng,head
+t00018747,healthy,eng,paraphrase
+t00018748,go to town,eng,expression
+t00018749,indulge,eng,paraphrase
+t00018750,vim,eng,paraphrase
+t00018751,heart of gold,eng,expression
+t00018752,gold,eng,head
+t00018753,heart,eng,modifier
+t00018754,par for the course,eng,expression
+t00018755,par,eng,head
+t00018756,course,eng,modifier
+t00018757,typical,eng,paraphrase
+t00018758,out of line,eng,expression
+t00018759,inappropriate,eng,paraphrase
+t00018760,improper,eng,paraphrase
+t00018761,stay the course,eng,expression
+t00018762,stay,eng,head
+t00018763,persevere,eng,paraphrase
+t00018764,smoke and mirrors,eng,expression
+t00018765,mirrors,eng,modifier
+t00018766,get to the bottom of,eng,expression
+t00018767,get,eng,head
+t00018768,uncover,eng,paraphrase
+t00018769,ascertain,eng,paraphrase
+t00018770,by the book,eng,expression
+t00018771,properly,eng,paraphrase
+t00018772,strictly,eng,paraphrase
+t00018773,in your face,eng,expression
+t00018774,face,eng,head
+t00018775,confrontational,eng,paraphrase
+t00018776,brazen,eng,paraphrase
+t00018777,in the black,eng,expression
+t00018778,profitable,eng,paraphrase
+t00018779,hit the nail on the head,eng,expression
+t00018780,hit,eng,head
+t00018781,nail head,eng,modifier
+t00018782,correct,eng,paraphrase
+t00018783,exactly,eng,paraphrase
+t00018784,in the driving seat,eng,expression
+t00018785,driving,eng,head
+t00018786,seat,eng,modifier
+t00018787,controlling,eng,paraphrase
+t00018788,join the club,eng,expression
+t00018789,club,eng,head
+t00018790,join,eng,modifier
+t00018791,ditto,eng,paraphrase
+t00018792,eat humble pie,eng,expression
+t00018793,humble,eng,head
+t00018794,eat pie,eng,modifier
+t00018795,apologize,eng,paraphrase
+t00018796,up the river,eng,expression
+t00018797,river,eng,head
+t00018798,imprisoned,eng,paraphrase
+t00018799,look the part,eng,expression
+t00018800,part,eng,head
+t00018801,look,eng,modifier
+t00018802,fit,eng,paraphrase
+t00018803,convincing,eng,paraphrase
+t00018804,moment of truth,eng,expression
+t00018805,truth,eng,head
+t00018806,moment,eng,modifier
+t00018807,on the side of the angels,eng,expression
+t00018808,angels,eng,head
+t00018809,side,eng,modifier
+t00018810,righteous,eng,paraphrase
+t00018811,virtuous,eng,paraphrase
+t00018812,jump on the bandwagon,eng,expression
+t00018813,bandwagon,eng,head
+t00018814,join,eng,paraphrase
+t00018815,conform,eng,paraphrase
+t00018816,turn the other cheek,eng,expression
+t00018817,turn,eng,head
+t00018818,other cheek,eng,modifier
+t00018819,forgive,eng,paraphrase
+t00018820,forbearance,eng,paraphrase
+t00018821,do the right thing,eng,expression
+t00018822,do,eng,head
+t00018823,right thing,eng,modifier
+t00018824,behave,eng,paraphrase
+t00018825,pick up the pieces,eng,expression
+t00018826,pieces,eng,head
+t00018827,pick,eng,modifier
+t00018828,recover,eng,paraphrase
+t00018829,touch and go,eng,expression
+t00018830,touch,eng,head
+t00018831,go,eng,modifier
+t00018832,precarious,eng,paraphrase
+t00018833,off and running,eng,expression
+t00018834,off,eng,head
+t00018835,running,eng,modifier
+t00018836,underway,eng,paraphrase
+t00018837,horses for courses,eng,expression
+t00018838,courses,eng,head
+t00018839,horses,eng,modifier
+t00018840,suitability,eng,paraphrase
+t00018841,hit the jackpot,eng,expression
+t00018842,jackpot,eng,modifier
+t00018843,win,eng,paraphrase
+t00018844,luck out,eng,paraphrase
+t00018845,windfall,eng,paraphrase
+t00018846,round the bend,eng,expression
+t00018847,bend,eng,head
+t00018848,round,eng,modifier
+t00018849,balmy,eng,paraphrase
+t00018850,barmy,eng,paraphrase
+t00018851,bats,eng,paraphrase
+t00018852,batty,eng,paraphrase
+t00018853,cracked,eng,paraphrase
+t00018854,crackers,eng,paraphrase
+t00018855,daft,eng,paraphrase
+t00018856,dotty,eng,paraphrase
+t00018857,fruity,eng,paraphrase
+t00018858,haywire,eng,paraphrase
+t00018859,kooky,eng,paraphrase
+t00018860,kookie,eng,paraphrase
+t00018861,loco,eng,paraphrase
+t00018862,loony,eng,paraphrase
+t00018863,loopy,eng,paraphrase
+t00018864,nuts,eng,paraphrase
+t00018865,nutty,eng,paraphrase
+t00018866,around the bend,eng,paraphrase
+t00018867,wacky,eng,paraphrase
+t00018868,whacky,eng,paraphrase
+t00018869,go for the jugular,eng,expression
+t00018870,jugular,eng,head
+t00018871,nip and tuck,eng,expression
+t00018872,nip,eng,head
+t00018873,tuck,eng,modifier
+t00018874,face lift,eng,paraphrase
+t00018875,facelift,eng,paraphrase
+t00018876,face lifting,eng,paraphrase
+t00018877,cosmetic surgery,eng,paraphrase
+t00018878,rhytidectomy,eng,paraphrase
+t00018879,rhytidoplasty,eng,paraphrase
+t00018880,neck and neck,eng,paraphrase
+t00018881,head-to-head,eng,paraphrase
+t00018882,throw the baby out with the bathwater,eng,expression
+t00018883,bathwater,eng,head
+t00018884,throw baby,eng,modifier
+t00018885,overreact,eng,paraphrase
+t00018886,overreaction,eng,paraphrase
+t00018887,out of order,eng,expression
+t00018888,broken,eng,paraphrase
+t00018889,muddy the waters,eng,expression
+t00018890,muddy,eng,head
+t00018891,waters,eng,modifier
+t00018892,confuse,eng,paraphrase
+t00018893,move the goalposts,eng,expression
+t00018894,move,eng,head
+t00018895,goalposts,eng,modifier
+t00018896,alter,eng,paraphrase
+t00018897,redefine,eng,paraphrase
+t00018898,hair of the dog,eng,expression
+t00018899,hair,eng,head
+t00018900,cure,eng,paraphrase
+t00018901,neither here nor there,eng,expression
+t00018902,there,eng,modifier
+t00018903,out of the woods,eng,expression
+t00018904,woods,eng,head
+t00018905,safe,eng,paraphrase
+t00018906,sit on the fence,eng,expression
+t00018907,sit,eng,head
+t00018908,fence,eng,modifier
+t00018909,vacillate,eng,paraphrase
+t00018910,undecided,eng,paraphrase
+t00018911,keep the peace,eng,expression
+t00018912,keep,eng,head
+t00018913,pacify,eng,paraphrase
+t00018914,dead and buried,eng,expression
+t00018915,dead,eng,head
+t00018916,buried,eng,modifier
+t00018917,defunct,eng,paraphrase
+t00018918,finished,eng,paraphrase
+t00018919,down in the dumps,eng,expression
+t00018920,dumps,eng,head
+t00018921,down,eng,modifier
+t00018922,depressed,eng,paraphrase
+t00018923,know the score,eng,expression
+t00018924,score,eng,head
+t00018925,know,eng,modifier
+t00018926,understand,eng,paraphrase
+t00018927,be with it,eng,paraphrase
+t00018928,be on the ball,eng,paraphrase
+t00018929,know what's going on,eng,paraphrase
+t00018930,know what's what,eng,paraphrase
+t00018931,informed,eng,paraphrase
+t00018932,oil and water,eng,expression
+t00018933,incompatible,eng,paraphrase
+t00018934,power behind the throne,eng,expression
+t00018935,throne,eng,head
+t00018936,power,eng,modifier
+t00018937,puppetmaster,eng,paraphrase
+t00018938,influence,eng,paraphrase
+t00018939,blood and guts,eng,expression
+t00018940,guts,eng,head
+t00018941,gore,eng,paraphrase
+t00018942,on the hop,eng,expression
+t00018943,hop,eng,head
+t00018944,let the cat out of the bag,eng,expression
+t00018945,let,eng,head
+t00018946,cat bag,eng,modifier
+t00018947,divulge,eng,paraphrase
+t00018948,spill the beans,eng,paraphrase
+t00018949,tattle,eng,paraphrase
+t00018950,blab,eng,paraphrase
+t00018951,peach,eng,paraphrase
+t00018952,babble,eng,paraphrase
+t00018953,sing,eng,paraphrase
+t00018954,babble out,eng,paraphrase
+t00018955,blab out,eng,paraphrase
+t00018956,reveal,eng,paraphrase
+t00018957,on the bounce,eng,expression
+t00018958,bounce,eng,head
+t00018959,consecutively,eng,paraphrase
+t00018960,immediately,eng,paraphrase
+t00018961,at a canter,eng,expression
+t00018962,canter,eng,head
+t00018963,easily,eng,paraphrase
+t00018964,swiftly,eng,paraphrase
+t00018965,out to lunch,eng,expression
+t00018966,lunch,eng,head
+t00018967,distracted,eng,paraphrase
+t00018968,swings and roundabouts,eng,expression
+t00018969,roundabouts,eng,head
+t00018970,swings,eng,modifier
+t00018971,tradeoffs,eng,paraphrase
+t00018972,balance,eng,paraphrase
+t00018973,on the ball,eng,expression
+t00018974,ball,eng,head
+t00018975,alert,eng,paraphrase
+t00018976,rob Peter to pay Paul,eng,expression
+t00018977,rob,eng,head
+t00018978,Peter pay Paul,eng,modifier
+t00018979,divert,eng,paraphrase
+t00018980,misappropriate,eng,paraphrase
+t00018981,ring a bell,eng,expression
+t00018982,bell,eng,modifier
+t00018983,remind,eng,paraphrase
+t00018984,to die for,eng,expression
+t00018985,die,eng,head
+t00018986,irresistible,eng,paraphrase
+t00018987,everything but the kitchen sink,eng,expression
+t00018988,sink,eng,head
+t00018989,kitchen,eng,modifier
+t00018990,spend a penny,eng,expression
+t00018991,spend,eng,head
+t00018992,penny,eng,modifier
+t00018993,urinate,eng,paraphrase
+t00018994,make,eng,paraphrase
+t00018995,piddle,eng,paraphrase
+t00018996,puddle,eng,paraphrase
+t00018997,micturate,eng,paraphrase
+t00018998,piss,eng,paraphrase
+t00018999,pee,eng,paraphrase
+t00019000,pee-pee,eng,paraphrase
+t00019001,make water,eng,paraphrase
+t00019002,relieve oneself,eng,paraphrase
+t00019003,take a leak,eng,paraphrase
+t00019004,wee,eng,paraphrase
+t00019005,wee-wee,eng,paraphrase
+t00019006,pass water,eng,paraphrase
+t00019007,in black and white,eng,expression
+t00019008,white,eng,head
+t00019009,written,eng,paraphrase
+t00019010,explicitly,eng,paraphrase
+t00019011,doom and gloom,eng,expression
+t00019012,doom,eng,head
+t00019013,gloom,eng,modifier
+t00019014,pessimism,eng,paraphrase
+t00019015,keep tabs on,eng,expression
+t00019016,tabs,eng,modifier
+t00019017,monitor,eng,paraphrase
+t00019018,get the picture,eng,expression
+t00019019,picture,eng,modifier
+t00019020,grok,eng,paraphrase
+t00019021,comprehend,eng,paraphrase
+t00019022,savvy,eng,paraphrase
+t00019023,dig,eng,paraphrase
+t00019024,grasp,eng,paraphrase
+t00019025,compass,eng,paraphrase
+t00019026,apprehend,eng,paraphrase
+t00019027,look the other way,eng,expression
+t00019028,look,eng,head
+t00019029,other way,eng,modifier
+t00019030,ignore,eng,paraphrase
+t00019031,fall in line,eng,expression
+t00019032,line,eng,modifier
+t00019033,water under the bridge,eng,expression
+t00019034,bridge,eng,modifier
+t00019035,bygones,eng,paraphrase
+t00019036,bygone,eng,paraphrase
+t00019037,keep a lid on,eng,expression
+t00019038,lid,eng,modifier
+t00019039,suppress,eng,paraphrase
+t00019040,down the drain,eng,expression
+t00019041,wasted,eng,paraphrase
+t00019042,make the cut,eng,expression
+t00019043,cut,eng,head
+t00019044,make,eng,modifier
+t00019045,qualify,eng,paraphrase
+t00019046,free and easy,eng,expression
+t00019047,easy,eng,head
+t00019048,free,eng,modifier
+t00019049,casual,eng,paraphrase
+t00019050,easygoing,eng,paraphrase
+t00019051,with a vengeance,eng,expression
+t00019052,vengeance,eng,head
+t00019053,intensely,eng,paraphrase
+t00019054,fiercely,eng,paraphrase
+t00019055,cut both ways,eng,expression
+t00019056,ways,eng,modifier
+t00019057,ambivalent,eng,paraphrase
+t00019058,sing the praises of,eng,expression
+t00019059,praises,eng,head
+t00019060,sing,eng,modifier
+t00019061,extol,eng,paraphrase
+t00019062,praise,eng,paraphrase
+t00019063,hold the line,eng,expression
+t00019064,hold,eng,head
+t00019065,resist,eng,paraphrase
+t00019066,hang on,eng,paraphrase
+t00019067,hold on,eng,paraphrase
+t00019068,defend,eng,paraphrase
+t00019069,pull the plug,eng,expression
+t00019070,plug,eng,head
+t00019071,pull,eng,modifier
+t00019072,terminate,eng,paraphrase
+t00019073,make a move,eng,expression
+t00019074,move,eng,modifier
+t00019075,act,eng,paraphrase
+t00019076,make a meal of,eng,expression
+t00019077,meal,eng,modifier
+t00019078,overdo,eng,paraphrase
+t00019079,in the red,eng,expression
+t00019080,red,eng,head
+t00019081,indebted,eng,paraphrase
+t00019082,feel the pinch,eng,expression
+t00019083,feel,eng,head
+t00019084,pinch,eng,modifier
+t00019085,struggle,eng,paraphrase
+t00019086,under the microscope,eng,expression
+t00019087,microscope,eng,head
+t00019088,scrutinized,eng,paraphrase
+t00019089,on the trot,eng,expression
+t00019090,trot,eng,head
+t00019091,running,eng,paraphrase
+t00019092,peaches and cream,eng,expression
+t00019093,peaches,eng,head
+t00019094,cream,eng,modifier
+t00019095,pleasant,eng,paraphrase
+t00019096,idyllic,eng,paraphrase
+t00019097,toe the line,eng,expression
+t00019098,toe,eng,head
+t00019099,grasp the nettle,eng,expression
+t00019100,nettle,eng,head
+t00019101,grasp,eng,modifier
+t00019102,tackle,eng,paraphrase
+t00019103,confront,eng,paraphrase
+t00019104,high and mighty,eng,expression
+t00019105,high,eng,head
+t00019106,mighty,eng,modifier
+t00019107,arrogant,eng,paraphrase
+t00019108,haughty,eng,paraphrase
+t00019109,in the offing,eng,expression
+t00019110,offing,eng,head
+t00019111,imminent,eng,paraphrase
+t00019112,ride roughshod over,eng,expression
+t00019113,roughshod,eng,head
+t00019114,ride,eng,modifier
+t00019115,trample,eng,paraphrase
+t00019116,bulldoze,eng,paraphrase
+t00019117,fight fire with fire,eng,expression
+t00019118,fight,eng,head
+t00019119,fire fire,eng,modifier
+t00019120,retaliate,eng,paraphrase
+t00019121,retaliation,eng,paraphrase
+t00019122,all over the place,eng,expression
+t00019123,all,eng,modifier
+t00019124,scattered,eng,paraphrase
+t00019125,disorganized,eng,paraphrase
+t00019126,grind to a halt,eng,expression
+t00019127,grind,eng,head
+t00019128,halt,eng,modifier
+t00019129,stop,eng,paraphrase
+t00019130,get stuck,eng,paraphrase
+t00019131,bog down,eng,paraphrase
+t00019132,mire,eng,paraphrase
+t00019133,in a nutshell,eng,expression
+t00019134,nutshell,eng,head
+t00019135,briefly,eng,paraphrase
+t00019136,rise and shine,eng,expression
+t00019137,shine,eng,modifier
+t00019138,awaken,eng,paraphrase
+t00019139,awake,eng,paraphrase
+t00019140,take a back seat,eng,expression
+t00019141,take,eng,head
+t00019142,back seat,eng,modifier
+t00019143,yield,eng,paraphrase
+t00019144,withdraw,eng,paraphrase
+t00019145,bury the hatchet,eng,expression
+t00019146,hatchet,eng,head
+t00019147,bury,eng,modifier
+t00019148,reconcile,eng,paraphrase
+t00019149,in the soup,eng,expression
+t00019150,soup,eng,head
+t00019151,grease the wheels,eng,expression
+t00019152,wheels,eng,modifier
+t00019153,facilitate,eng,paraphrase
+t00019154,apples and oranges,eng,expression
+t00019155,apples,eng,head
+t00019156,oranges,eng,modifier
+t00019157,incomparable,eng,paraphrase
+t00019158,under the wire,eng,expression
+t00019159,wire,eng,head
+t00019160,barely,eng,paraphrase
+t00019161,narrowly,eng,paraphrase
+t00019162,out of the blue,eng,expression
+t00019163,blue,eng,head
+t00019164,unexpectedly,eng,paraphrase
+t00019165,unanticipated,eng,paraphrase
+t00019166,unforeseen,eng,paraphrase
+t00019167,unlooked-for,eng,paraphrase
+t00019168,over the moon,eng,expression
+t00019169,moon,eng,head
+t00019170,throw down the gauntlet,eng,expression
+t00019171,gauntlet,eng,head
+t00019172,throw,eng,modifier
+t00019173,take the bull by the horns,eng,expression
+t00019174,bull horns,eng,modifier
+t00019175,over the top,eng,expression
+t00019176,excessive,eng,paraphrase
+t00019177,sweetness and light,eng,expression
+t00019178,sweetness,eng,head
+t00019179,light,eng,modifier
+t00019180,amiability,eng,paraphrase
+t00019181,gentleness,eng,paraphrase
+t00019182,on the ropes,eng,expression
+t00019183,ropes,eng,head
+t00019184,struggling,eng,paraphrase
+t00019185,beleaguered,eng,paraphrase
+t00019186,left and right,eng,expression
+t00019187,right,eng,head
+t00019188,left,eng,modifier
+t00019189,everywhere,eng,paraphrase
+t00019190,dead in the water,eng,expression
+t00019191,water,eng,modifier
+t00019192,stalled,eng,paraphrase
+t00019193,doomed,eng,paraphrase
+t00019194,take no prisoners,eng,expression
+t00019195,prisoners,eng,modifier
+t00019196,ruthless,eng,paraphrase
+t00019197,run out of steam,eng,expression
+t00019198,steam,eng,modifier
+t00019199,flag,eng,paraphrase
+t00019200,exhausted,eng,paraphrase
+t00019201,take a hike,eng,expression
+t00019202,hike,eng,modifier
+t00019203,scram,eng,paraphrase
+t00019204,go the extra mile,eng,expression
+t00019205,extra mile,eng,modifier
+t00019206,overdeliver,eng,paraphrase
+t00019207,exceed,eng,paraphrase
+t00019208,under a cloud,eng,expression
+t00019209,suspected,eng,paraphrase
+t00019210,suspicion,eng,paraphrase
+t00019211,on the shelf,eng,expression
+t00019212,shelved,eng,paraphrase
+t00019213,idle,eng,paraphrase
+t00019214,cut and thrust,eng,expression
+t00019215,thrust,eng,modifier
+t00019216,sparring,eng,paraphrase
+t00019217,song and dance,eng,expression
+t00019218,dance,eng,head
+t00019219,song,eng,modifier
+t00019220,fairy tale,eng,paraphrase
+t00019221,fuss,eng,paraphrase
+t00019222,turn the tables,eng,expression
+t00019223,tables,eng,modifier
+t00019224,reverse,eng,paraphrase
+t00019225,turn the tide,eng,paraphrase
+t00019226,reversal,eng,paraphrase
+t00019227,over the hill,eng,expression
+t00019228,hill,eng,head
+t00019229,old,eng,paraphrase
+t00019230,out of the loop,eng,expression
+t00019231,loop,eng,head
+t00019232,uninformed,eng,paraphrase
+t00019233,on the rocks,eng,expression
+t00019234,rocks,eng,head
+t00019235,slap on the wrist,eng,expression
+t00019236,slap,eng,head
+t00019237,wrist,eng,modifier
+t00019238,reprimand,eng,paraphrase
+t00019239,on the make,eng,expression
+t00019240,opportunistic,eng,paraphrase
+t00019241,opportunist,eng,paraphrase
+t00019242,smell a rat,eng,expression
+t00019243,smell,eng,head
+t00019244,suspect,eng,paraphrase
+t00019245,shoot the messenger,eng,expression
+t00019246,messenger,eng,head
+t00019247,shoot,eng,modifier
+t00019248,scapegoating,eng,paraphrase
+t00019249,fun and games,eng,expression
+t00019250,games,eng,head
+t00019251,fun,eng,modifier
+t00019252,amusement,eng,paraphrase
+t00019253,cast the first stone,eng,expression
+t00019254,first,eng,head
+t00019255,cast stone,eng,modifier
+t00019256,criticize,eng,paraphrase
+t00019257,condemn,eng,paraphrase
+t00019258,kick the bucket,eng,expression
+t00019259,bucket,eng,head
+t00019260,kick,eng,modifier
+t00019261,die,eng,paraphrase
+t00019262,decease,eng,paraphrase
+t00019263,perish,eng,paraphrase
+t00019264,go,eng,paraphrase
+t00019265,exit,eng,paraphrase
+t00019266,pass away,eng,paraphrase
+t00019267,expire,eng,paraphrase
+t00019268,pass,eng,paraphrase
+t00019269,cash in one's chips,eng,paraphrase
+t00019270,buy the farm,eng,paraphrase
+t00019271,conk,eng,paraphrase
+t00019272,give-up the ghost,eng,paraphrase
+t00019273,drop dead,eng,paraphrase
+t00019274,pop off,eng,paraphrase
+t00019275,choke,eng,paraphrase
+t00019276,croak,eng,paraphrase
+t00019277,snuff it,eng,paraphrase
+t00019278,in the clear,eng,expression
+t00019279,clear,eng,head
+t00019280,have a few,eng,expression
+t00019281,have,eng,head
+t00019282,few,eng,modifier
+t00019283,drink,eng,paraphrase
+t00019284,possess,eng,paraphrase
+t00019285,to the hilt,eng,expression
+t00019286,hilt,eng,head
+t00019287,to the limit,eng,paraphrase
+t00019288,open the floodgates,eng,expression
+t00019289,floodgates,eng,head
+t00019290,open,eng,modifier
+t00019291,unleash,eng,paraphrase
+t00019292,throw the book at,eng,expression
+t00019293,punish,eng,paraphrase
+t00019294,when the chips are down,eng,expression
+t00019295,chips,eng,head
+t00019296,between a rock and a hard place,eng,expression
+t00019297,rock place,eng,modifier
+t00019298,dilemma,eng,paraphrase
+t00019299,put down roots,eng,expression
+t00019300,put,eng,head
+t00019301,roots,eng,modifier
+t00019302,settle,eng,paraphrase
+t00019303,in your dreams,eng,expression
+t00019304,dreams,eng,head
+t00019305,never,eng,paraphrase
+t00019306,short and sweet,eng,expression
+t00019307,sweet,eng,head
+t00019308,short,eng,modifier
+t00019309,concise,eng,paraphrase
+t00019310,succinct,eng,paraphrase
+t00019311,cut and dried,eng,expression
+t00019312,dried,eng,modifier
+t00019313,settled,eng,paraphrase
+t00019314,six of the best,eng,expression
+t00019315,best,eng,head
+t00019316,six,eng,modifier
+t00019317,caning,eng,paraphrase
+t00019318,behind closed doors,eng,expression
+t00019319,closed,eng,head
+t00019320,doors,eng,modifier
+t00019321,clear the decks,eng,expression
+t00019322,decks,eng,modifier
+t00019323,prepare,eng,paraphrase
+t00019324,on the game,eng,expression
+t00019325,prostituting,eng,paraphrase
+t00019326,involved,eng,paraphrase
+t00019327,with open arms,eng,expression
+t00019328,open,eng,head
+t00019329,arms,eng,modifier
+t00019330,warmly,eng,paraphrase
+t00019331,welcoming,eng,paraphrase
+t00019332,flash in the pan,eng,expression
+t00019333,flash,eng,head
+t00019334,pan,eng,modifier
+t00019335,ephemeral,eng,paraphrase
+t00019336,fizzle,eng,paraphrase
+t00019337,rough around the edges,eng,expression
+t00019338,rough,eng,head
+t00019339,edges,eng,modifier
+t00019340,unpolished,eng,paraphrase
+t00019341,see the light,eng,expression
+t00019342,reform,eng,paraphrase
+t00019343,straighten out,eng,paraphrase
+t00019344,realize,eng,paraphrase
+t00019345,pour cold water on,eng,expression
+t00019346,pour,eng,head
+t00019347,cold water,eng,modifier
+t00019348,discourage,eng,paraphrase
+t00019349,throw cold water on,eng,paraphrase
+t00019350,dampen,eng,paraphrase
+t00019351,get a grip,eng,expression
+t00019352,grip,eng,modifier
+t00019353,calm,eng,paraphrase
+t00019354,composure,eng,paraphrase
+t00019355,fly in the face of,eng,expression
+t00019356,fly,eng,head
+t00019357,defy,eng,paraphrase
+t00019358,fly in the teeth of,eng,paraphrase
+t00019359,get the boot,eng,expression
+t00019360,boot,eng,head
+t00019361,get,eng,modifier
+t00019362,fired,eng,paraphrase
+t00019363,on and off,eng,expression
+t00019364,intermittently,eng,paraphrase
+t00019365,off and on,eng,paraphrase
+t00019366,on the same page,eng,expression
+t00019367,page,eng,head
+t00019368,same,eng,modifier
+t00019369,aligned,eng,paraphrase
+t00019370,run a mile,eng,expression
+t00019371,mile,eng,modifier
+t00019372,avoid,eng,paraphrase
+t00019373,on thin ice,eng,expression
+t00019374,thin,eng,head
+t00019375,ice,eng,modifier
+t00019376,close to home,eng,expression
+t00019377,close,eng,head
+t00019378,personal,eng,paraphrase
+t00019379,in the bag,eng,expression
+t00019380,bag,eng,head
+t00019381,certain,eng,paraphrase
+t00019382,guaranteed,eng,paraphrase
+t00019383,in the raw,eng,expression
+t00019384,raw,eng,head
+t00019385,naked,eng,paraphrase
+t00019386,bare-assed,eng,paraphrase
+t00019387,bare-ass,eng,paraphrase
+t00019388,in the altogether,eng,paraphrase
+t00019389,in the buff,eng,paraphrase
+t00019390,raw,eng,paraphrase
+t00019391,peeled,eng,paraphrase
+t00019392,naked as a jaybird,eng,paraphrase
+t00019393,stark naked,eng,paraphrase
+t00019394,cut the mustard,eng,expression
+t00019395,mustard,eng,modifier
+t00019396,succeed,eng,paraphrase
+t00019397,suffice,eng,paraphrase
+t00019398,in the final analysis,eng,expression
+t00019399,analysis,eng,head
+t00019400,final,eng,modifier
+t00019401,ultimately,eng,paraphrase
+t00019402,up in the air,eng,expression
+t00019403,air,eng,head
+t00019404,uncertain,eng,paraphrase
+t00019405,fall from grace,eng,expression
+t00019406,grace,eng,head
+t00019407,disgrace,eng,paraphrase
+t00019408,downfall,eng,paraphrase
+t00019409,full of beans,eng,expression
+t00019410,beans,eng,head
+t00019411,full,eng,modifier
+t00019412,energetic,eng,paraphrase
+t00019413,press the panic button,eng,expression
+t00019414,panic,eng,head
+t00019415,press button,eng,modifier
+t00019416,panic,eng,paraphrase
+t00019417,trigger,eng,paraphrase
+t00019418,on the fly,eng,expression
+t00019419,spontaneously,eng,paraphrase
+t00019420,improvised,eng,paraphrase
+t00019421,get stuck in,eng,expression
+t00019422,stuck,eng,head
+t00019423,start,eng,paraphrase
+t00019424,dive,eng,paraphrase
+t00019425,out of the box,eng,expression
+t00019426,ready,eng,paraphrase
+t00019427,on the warpath,eng,expression
+t00019428,warpath,eng,head
+t00019429,angry,eng,paraphrase
+t00019430,belligerent,eng,paraphrase
+t00019431,take a dive,eng,expression
+t00019432,dive,eng,head
+t00019433,take,eng,modifier
+t00019434,lose,eng,paraphrase
+t00019435,scratch the surface,eng,expression
+t00019436,surface,eng,head
+t00019437,scratch,eng,modifier
+t00019438,skim,eng,paraphrase
+t00019439,superficial,eng,paraphrase
+t00019440,hammer and tongs,eng,expression
+t00019441,tongs,eng,head
+t00019442,hammer,eng,modifier
+t00019443,vigorously,eng,paraphrase
+t00019444,make a clean break,eng,expression
+t00019445,break,eng,head
+t00019446,make clean,eng,modifier
+t00019447,sever,eng,paraphrase
+t00019448,at sixes and sevens,eng,expression
+t00019449,sixes,eng,head
+t00019450,sevens,eng,modifier
+t00019451,confused,eng,paraphrase
+t00019452,nuts and bolts,eng,expression
+t00019453,nuts,eng,head
+t00019454,bolts,eng,modifier
+t00019455,basics,eng,paraphrase
+t00019456,essentials,eng,paraphrase
+t00019457,get a life,eng,expression
+t00019458,live,eng,paraphrase
+t00019459,mature,eng,paraphrase
+t00019460,on the nose,eng,expression
+t00019461,nose,eng,head
+t00019462,on the button,eng,paraphrase
+t00019463,precisely,eng,paraphrase
+t00019464,on the dot,eng,paraphrase
+t00019465,exact,eng,paraphrase
+t00019466,on a shoestring,eng,expression
+t00019467,shoestring,eng,head
+t00019468,cheaply,eng,paraphrase
+t00019469,wet behind the ears,eng,expression
+t00019470,wet,eng,head
+t00019471,ears,eng,modifier
+t00019472,inexperienced,eng,paraphrase
+t00019473,walk all over,eng,expression
+t00019474,walk,eng,head
+t00019475,all over,eng,modifier
+t00019476,dominate,eng,paraphrase
+t00019477,exploit,eng,paraphrase
+t00019478,hot and heavy,eng,expression
+t00019479,heavy,eng,head
+t00019480,passionate,eng,paraphrase
+t00019481,steamy,eng,paraphrase
+t00019482,strike a chord,eng,expression
+t00019483,chord,eng,head
+t00019484,strike,eng,modifier
+t00019485,resonate,eng,paraphrase
+t00019486,hit home,eng,paraphrase
+t00019487,strike home,eng,paraphrase
+t00019488,strike a note,eng,paraphrase
+t00019489,touch a chord,eng,paraphrase
+t00019490,batten down the hatches,eng,expression
+t00019491,batten,eng,head
+t00019492,hatches,eng,modifier
+t00019493,cap in hand,eng,expression
+t00019494,cap,eng,head
+t00019495,hand,eng,modifier
+t00019496,humbly,eng,paraphrase
+t00019497,begging,eng,paraphrase
+t00019498,kicking and screaming,eng,expression
+t00019499,kicking,eng,head
+t00019500,screaming,eng,modifier
+t00019501,unwillingly,eng,paraphrase
+t00019502,reluctantly,eng,paraphrase
+t00019503,sick and tired,eng,expression
+t00019504,sick,eng,head
+t00019505,tired,eng,modifier
+t00019506,fedup,eng,paraphrase
+t00019507,on the cards,eng,expression
+t00019508,cards,eng,head
+t00019509,likely,eng,paraphrase
+t00019510,face the music,eng,expression
+t00019511,music,eng,head
+t00019512,carry-the can,eng,paraphrase
+t00019513,come in from the cold,eng,expression
+t00019514,come,eng,head
+t00019515,cold,eng,modifier
+t00019516,reintegrate,eng,paraphrase
+t00019517,head over heels,eng,expression
+t00019518,heels,eng,modifier
+t00019519,smitten,eng,paraphrase
+t00019520,heels over head,eng,paraphrase
+t00019521,topsy-turvy,eng,paraphrase
+t00019522,topsy-turvily,eng,paraphrase
+t00019523,in great confusion,eng,paraphrase
+t00019524,enamored,eng,paraphrase
+t00019525,reach for the stars,eng,expression
+t00019526,reach,eng,head
+t00019527,stars,eng,modifier
+t00019528,aspire,eng,paraphrase
+t00019529,ambition,eng,paraphrase
+t00019530,for a song,eng,expression
+t00019531,for a bargain price,eng,paraphrase
+t00019532,at a low price,eng,paraphrase
+t00019533,down the tubes,eng,expression
+t00019534,tubes,eng,head
+t00019535,ruined,eng,paraphrase
+t00019536,no strings attached,eng,expression
+t00019537,attached,eng,head
+t00019538,strings,eng,modifier
+t00019539,unconditional,eng,paraphrase
+t00019540,spit it out,eng,expression
+t00019541,spit,eng,head
+t00019542,say,eng,paraphrase
+t00019543,stand up and be counted,eng,expression
+t00019544,counted,eng,head
+t00019545,stand,eng,modifier
+t00019546,declare,eng,paraphrase
+t00019547,advocate,eng,paraphrase
+t00019548,far and away,eng,expression
+t00019549,away,eng,head
+t00019550,far,eng,modifier
+t00019551,by far,eng,paraphrase
+t00019552,out and away,eng,paraphrase
+t00019553,vastly,eng,paraphrase
+t00019554,sink or swim,eng,expression
+t00019555,swim,eng,modifier
+t00019556,survive,eng,paraphrase
+t00019557,selfreliance,eng,paraphrase
+t00019558,turn over a new leaf,eng,expression
+t00019559,new leaf,eng,modifier
+t00019560,put the boot in,eng,expression
+t00019561,put,eng,modifier
+t00019562,humiliate,eng,paraphrase
+t00019563,make a splash,eng,expression
+t00019564,splash,eng,modifier
+t00019565,impress,eng,paraphrase
+t00019566,get to grips with,eng,expression
+t00019567,grips,eng,head
+t00019568,up to speed,eng,expression
+t00019569,go with the flow,eng,expression
+t00019570,flow,eng,modifier
+t00019571,adapt,eng,paraphrase
+t00019572,acquiesce,eng,paraphrase
+t00019573,rule the roost,eng,expression
+t00019574,roost,eng,head
+t00019575,rule,eng,modifier
+t00019576,in the fast lane,eng,expression
+t00019577,fast,eng,head
+t00019578,hectically,eng,paraphrase
+t00019579,dynamic,eng,paraphrase
+t00019580,shut the door on,eng,expression
+t00019581,shut,eng,head
+t00019582,door,eng,modifier
+t00019583,preclude,eng,paraphrase
+t00019584,exclude,eng,paraphrase
+t00019585,kiss of death,eng,expression
+t00019586,death,eng,head
+t00019587,kiss,eng,modifier
+t00019588,deathblow,eng,paraphrase
+t00019589,doom,eng,paraphrase
+t00019590,on the skids,eng,expression
+t00019591,skids,eng,head
+t00019592,declining,eng,paraphrase
+t00019593,light at the end of the tunnel,eng,expression
+t00019594,light,eng,head
+t00019595,end tunnel,eng,modifier
+t00019596,on a roll,eng,expression
+t00019597,roll,eng,head
+t00019598,successful,eng,paraphrase
+t00019599,streak,eng,paraphrase
+t00019600,rock the boat,eng,expression
+t00019601,boat,eng,modifier
+t00019602,disrupt,eng,paraphrase
+t00019603,below the belt,eng,expression
+t00019604,unfairly,eng,paraphrase
+t00019605,see eye to eye,eng,expression
+t00019606,eye eye,eng,modifier
+t00019607,agree,eng,paraphrase
+t00019608,get it up,eng,expression
+t00019609,erect,eng,paraphrase
+t00019610,get away with murder,eng,expression
+t00019611,murder,eng,head
+t00019612,impunity,eng,paraphrase
+t00019613,one of those things,eng,expression
+t00019614,one,eng,head
+t00019615,things,eng,modifier
+t00019616,unavoidable,eng,paraphrase
+t00019617,inevitability,eng,paraphrase
+t00019618,joined at the hip,eng,expression
+t00019619,joined,eng,head
+t00019620,hip,eng,modifier
+t00019621,inseparable,eng,paraphrase
+t00019622,have a ball,eng,expression
+t00019623,ball,eng,modifier
+t00019624,enjoy,eng,paraphrase
+t00019625,have a good time,eng,paraphrase
+t00019626,under the sun,eng,expression
+t00019627,sun,eng,head
+t00019628,anywhere,eng,paraphrase
+t00019629,on the wagon,eng,expression
+t00019630,wagon,eng,head
+t00019631,sober,eng,paraphrase
+t00019632,call a spade a spade,eng,expression
+t00019633,spade,eng,head
+t00019634,call spade,eng,modifier
+t00019635,blunt,eng,paraphrase
+t00019636,frankness,eng,paraphrase
+t00019637,spill the beans,eng,expression
+t00019638,spill,eng,head
+t00019639,beans,eng,modifier
+t00019640,let the cat out of the bag,eng,paraphrase
+t00019641,on the button,eng,expression
+t00019642,button,eng,head
+t00019643,on the nose,eng,paraphrase
+t00019644,punctual,eng,paraphrase
+t00019645,black and blue,eng,expression
+t00019646,bruised,eng,paraphrase
+t00019647,put the cart before the horse,eng,expression
+t00019648,cart horse,eng,modifier
+t00019649,misordering,eng,paraphrase
+t00019650,bells and whistles,eng,expression
+t00019651,whistles,eng,head
+t00019652,bells,eng,modifier
+t00019653,frills,eng,paraphrase
+t00019654,in cold blood,eng,expression
+t00019655,cold,eng,head
+t00019656,ruthlessly,eng,paraphrase
+t00019657,coldly,eng,paraphrase
+t00019658,carrot and stick,eng,expression
+t00019659,stick,eng,head
+t00019660,carrot,eng,modifier
+t00019661,incentives,eng,paraphrase
+t00019662,down the road,eng,expression
+t00019663,road,eng,head
+t00019664,later,eng,paraphrase
+t00019665,heads will roll,eng,expression
+t00019666,heads,eng,modifier
+t00019667,at the end of the day,eng,expression
+t00019668,heart and soul,eng,expression
+t00019669,heart,eng,head
+t00019670,soul,eng,modifier
+t00019671,wholeheartedly,eng,paraphrase
+t00019672,kernel,eng,paraphrase
+t00019673,substance,eng,paraphrase
+t00019674,core,eng,paraphrase
+t00019675,centre,eng,paraphrase
+t00019676,gist,eng,paraphrase
+t00019677,heart,eng,paraphrase
+t00019678,inwardness,eng,paraphrase
+t00019679,marrow,eng,paraphrase
+t00019680,meat,eng,paraphrase
+t00019681,nub,eng,paraphrase
+t00019682,pith,eng,paraphrase
+t00019683,sum,eng,paraphrase
+t00019684,nitty-gritty,eng,paraphrase
+t00019685,body and soul,eng,paraphrase
+t00019686,tie the knot,eng,expression
+t00019687,knot,eng,head
+t00019688,tie,eng,modifier
+t00019689,marry,eng,paraphrase
+t00019690,step on it,eng,expression
+t00019691,step,eng,head
+t00019692,hurry,eng,paraphrase
+t00019693,rush,eng,paraphrase
+t00019694,hotfoot,eng,paraphrase
+t00019695,hasten,eng,paraphrase
+t00019696,hie,eng,paraphrase
+t00019697,speed,eng,paraphrase
+t00019698,race,eng,paraphrase
+t00019699,pelt along,eng,paraphrase
+t00019700,rush along,eng,paraphrase
+t00019701,cannonball along,eng,paraphrase
+t00019702,bucket along,eng,paraphrase
+t00019703,belt along,eng,paraphrase
+t00019704,out of the picture,eng,expression
+t00019705,uninvolved,eng,paraphrase
+t00019706,absent,eng,paraphrase
+t00019707,break the ice,eng,expression
+t00019708,initiate,eng,paraphrase
+t00019709,pop the question,eng,expression
+t00019710,pop,eng,head
+t00019711,question,eng,modifier
+t00019712,propose,eng,paraphrase
+t00019713,declare oneself,eng,paraphrase
+t00019714,offer,eng,paraphrase
+t00019715,full speed ahead,eng,expression
+t00019716,ahead,eng,head
+t00019717,full speed,eng,modifier
+t00019718,rapidly,eng,paraphrase
+t00019719,accelerate,eng,paraphrase
+t00019720,point the finger,eng,expression
+t00019721,point,eng,head
+t00019722,finger,eng,modifier
+t00019723,accuse,eng,paraphrase
+t00019724,sign on the dotted line,eng,expression
+t00019725,dotted,eng,head
+t00019726,sign line,eng,modifier
+t00019727,commit,eng,paraphrase
+t00019728,up the ante,eng,expression
+t00019729,ante,eng,head
+t00019730,escalate,eng,paraphrase
+t00019731,bring home the bacon,eng,expression
+t00019732,bring,eng,head
+t00019733,home bacon,eng,modifier
+t00019734,provide,eng,paraphrase
+t00019735,come through,eng,paraphrase
+t00019736,deliver the goods,eng,paraphrase
+t00019737,breadwinner,eng,paraphrase
+t00019738,with a view to,eng,expression
+t00019739,view,eng,head
+t00019740,intending,eng,paraphrase
+t00019741,move heaven and earth,eng,expression
+t00019742,heaven earth,eng,modifier
+t00019743,strive,eng,paraphrase
+t00019744,across the board,eng,expression
+t00019745,board,eng,head
+t00019746,universally,eng,paraphrase
+t00019747,universal,eng,paraphrase
+t00019748,tip the scales,eng,expression
+t00019749,scales,eng,head
+t00019750,tip,eng,modifier
+t00019751,sway,eng,paraphrase
+t00019752,face to face,eng,expression
+t00019753,directly,eng,paraphrase
+t00019754,inperson,eng,paraphrase
+t00019755,cut from the same cloth,eng,expression
+t00019756,same cloth,eng,modifier
+t00019757,alike,eng,paraphrase
+t00019758,licence to print money,eng,expression
+t00019759,licence money,eng,modifier
+t00019760,on the mend,eng,expression
+t00019761,mend,eng,head
+t00019762,recovering,eng,paraphrase
+t00019763,go all the way,eng,expression
+t00019764,way,eng,modifier
+t00019765,finish,eng,paraphrase
+t00019766,on the back of,eng,expression
+t00019767,back,eng,head
+t00019768,following,eng,paraphrase
+t00019769,because,eng,paraphrase
+t00019770,get off the ground,eng,expression
+t00019771,take off,eng,paraphrase
+t00019772,begin,eng,paraphrase
+t00019773,under the table,eng,expression
+t00019774,table,eng,head
+t00019775,illicitly,eng,paraphrase
+t00019776,down to the wire,eng,expression
+t00019777,eleventhhour,eng,paraphrase
+t00019778,go the distance,eng,expression
+t00019779,distance,eng,modifier
+t00019780,fast and furious,eng,expression
+t00019781,furious,eng,modifier
+t00019782,frenetic,eng,paraphrase
+t00019783,watch this space,eng,expression
+t00019784,space,eng,head
+t00019785,watch,eng,modifier
+t00019786,anticipate,eng,paraphrase
+t00019787,updates,eng,paraphrase
+t00019788,set the wheels in motion,eng,expression
+t00019789,set,eng,head
+t00019790,wheels motion,eng,modifier
+t00019791,to the tune of,eng,expression
+t00019792,tune,eng,head
+t00019793,amounting,eng,paraphrase
+t00019794,approximately,eng,paraphrase
+t00019795,on the back burner,eng,expression
+t00019796,burner,eng,head
+t00019797,back,eng,modifier
+t00019798,deferred,eng,paraphrase
+t00019799,turn the screw,eng,expression
+t00019800,screw,eng,modifier
+t00019801,glass,eng,head
+t00019802,ceiling,eng,modifier
+t00019803,grass,eng,head
+t00019804,root,eng,modifier
+t00019805,hunter,eng,modifier
+t00019806,crocodile,eng,head
+t00019807,cheese,eng,modifier
+t00019808,flower,eng,head
+t00019809,child,eng,modifier
+t00019810,panda,eng,head
+t00019811,flea,eng,head
+t00019812,low,eng,head
+t00019813,profile,eng,modifier
+t00019814,grandfather,eng,head
+t00019815,kangaroo,eng,head
+t00019816,court,eng,modifier
+t00019817,swan,eng,head
+t00019818,zebra,eng,head
+t00019819,crossing,eng,modifier
+t00019820,agony,eng,head
+t00019821,aunt,eng,modifier
+t00019822,push the envelope,eng,expression
+t00019823,push,eng,head
+t00019824,envelope,eng,modifier
+t00019825,innovate,eng,paraphrase
+t00019826,meat and potatoes,eng,expression
+t00019827,meat,eng,head
+t00019828,potatoes,eng,modifier
+t00019829,walk the plank,eng,expression
+t00019830,plank,eng,head
+t00019831,walk,eng,modifier
+t00019832,drown,eng,paraphrase
+t00019833,circle the wagons,eng,expression
+t00019834,wagons,eng,head
+t00019835,circle,eng,modifier
+t00019836,all bets are off,eng,expression
+t00019837,bets,eng,modifier
+t00019838,knock someone's socks off,eng,expression
+t00019839,knock socks,eng,modifier
+t00019840,amaze,eng,paraphrase
+t00019841,raise the roof,eng,expression
+t00019842,raise,eng,head
+t00019843,roof,eng,modifier
+t00019844,clamor,eng,paraphrase
+t00019845,revel,eng,paraphrase
+t00019846,on the square,eng,expression
+t00019847,square,eng,head
+t00019848,honestly,eng,paraphrase
+t00019849,honest,eng,paraphrase
+t00019850,wipe the slate clean,eng,expression
+t00019851,slate,eng,head
+t00019852,wipe clean,eng,modifier
+t00019853,reset,eng,paraphrase
+t00019854,restart,eng,paraphrase
+t00019855,have someone's number,eng,expression
+t00019856,insight,eng,paraphrase
+t00019857,six feet under,eng,expression
+t00019858,six,eng,head
+t00019859,feet,eng,modifier
+t00019860,dead,eng,paraphrase
+t00019861,add fuel to the fire,eng,expression
+t00019862,add,eng,head
+t00019863,fuel fire,eng,modifier
+t00019864,exacerbate,eng,paraphrase
+t00019865,strike while the iron is hot,eng,expression
+t00019866,strike,eng,head
+t00019867,iron hot,eng,modifier
+t00019868,capitalize,eng,paraphrase
+t00019869,seize,eng,paraphrase
+t00019870,all over the map,eng,expression
+t00019871,map,eng,head
+t00019872,varied,eng,paraphrase
+t00019873,blaze a trail,eng,expression
+t00019874,blaze,eng,head
+t00019875,trail,eng,modifier
+t00019876,pioneer,eng,paraphrase
+t00019877,twist someone's arm,eng,expression
+t00019878,twist,eng,head
+t00019879,arm,eng,modifier
+t00019880,coerce,eng,paraphrase
+t00019881,persuade,eng,paraphrase
+t00019882,burst someone's bubble,eng,expression
+t00019883,burst,eng,head
+t00019884,bubble,eng,modifier
+t00019885,disillusion,eng,paraphrase
+t00019886,the icing on the cake,eng,expression
+t00019887,cake,eng,head
+t00019888,icing,eng,modifier
+t00019889,bonus,eng,paraphrase
+t00019890,pay the piper,eng,expression
+t00019891,piper,eng,head
+t00019892,pay,eng,modifier
+t00019893,suffer,eng,paraphrase
+t00019894,consequences,eng,paraphrase
+t00019895,in the hole,eng,expression
+t00019896,hole,eng,head
+t00019897,take the fall,eng,expression
+t00019898,crash and burn,eng,expression
+t00019899,crash,eng,head
+t00019900,burn,eng,modifier
+t00019901,dyed in the wool,eng,expression
+t00019902,dyed,eng,head
+t00019903,wool,eng,modifier
+t00019904,inveterate,eng,paraphrase
+t00019905,ingrained,eng,paraphrase
+t00019906,take a bath,eng,expression
+t00019907,bath,eng,modifier
+t00019908,bathe,eng,paraphrase
+t00019909,follow in someone's footsteps,eng,expression
+t00019910,follow,eng,head
+t00019911,footsteps,eng,modifier
+t00019912,emulate,eng,paraphrase
+t00019913,behind someone's back,eng,expression
+t00019914,take the cake,eng,expression
+t00019915,cake,eng,modifier
+t00019916,surpass,eng,paraphrase
+t00019917,ridiculous,eng,paraphrase
+t00019918,dig up dirt,eng,expression
+t00019919,dirt,eng,head
+t00019920,dig,eng,modifier
+t00019921,muckrake,eng,paraphrase
+t00019922,expose,eng,paraphrase
+t00019923,in someone's pocket,eng,expression
+t00019924,pocket,eng,head
+t00019925,controlled,eng,paraphrase
+t00019926,subservient,eng,paraphrase
+t00019927,pound the pavement,eng,expression
+t00019928,pavement,eng,head
+t00019929,pound,eng,modifier
+t00019930,canvass,eng,paraphrase
+t00019931,hustle,eng,paraphrase
+t00019932,drop the ball,eng,expression
+t00019933,drop,eng,head
+t00019934,sin,eng,paraphrase
+t00019935,blunder,eng,paraphrase
+t00019936,boob,eng,paraphrase
+t00019937,goof,eng,paraphrase
+t00019938,the buck stops here,eng,expression
+t00019939,buck stops,eng,modifier
+t00019940,accountability,eng,paraphrase
+t00019941,responsibility,eng,paraphrase
+t00019942,break someone's heart,eng,expression
+t00019943,devastate,eng,paraphrase
+t00019944,hurt,eng,paraphrase
+t00019945,steal someone's thunder,eng,expression
+t00019946,steal,eng,head
+t00019947,thunder,eng,modifier
+t00019948,upstage,eng,paraphrase
+t00019949,things that go bump in the night,eng,expression
+t00019950,things,eng,head
+t00019951,go bump night,eng,modifier
+t00019952,ghosts,eng,paraphrase
+t00019953,monsters,eng,paraphrase
+t00019954,push the boat out,eng,expression
+t00019955,splurge,eng,paraphrase
+t00019956,wake up and smell the coffee,eng,expression
+t00019957,wake coffee,eng,modifier
+t00019958,realization,eng,paraphrase
+t00019959,fly a kite,eng,expression
+t00019960,kite,eng,head
+t00019961,fly,eng,modifier
+t00019962,float,eng,paraphrase
+t00019963,leave,eng,paraphrase
+t00019964,fly off the handle,eng,expression
+t00019965,handle,eng,modifier
+t00019966,explode,eng,paraphrase
+t00019967,flip one's lid,eng,paraphrase
+t00019968,blow up,eng,paraphrase
+t00019969,throw a fit,eng,paraphrase
+t00019970,hit the roof,eng,paraphrase
+t00019971,hit the ceiling,eng,paraphrase
+t00019972,have kittens,eng,paraphrase
+t00019973,have a fit,eng,paraphrase
+t00019974,combust,eng,paraphrase
+t00019975,blow one's stack,eng,paraphrase
+t00019976,flip one's wig,eng,paraphrase
+t00019977,lose one's temper,eng,paraphrase
+t00019978,blow a fuse,eng,paraphrase
+t00019979,go ballistic,eng,paraphrase
+t00019980,rage,eng,paraphrase
+t00019981,fire in the belly,eng,expression
+t00019982,belly,eng,head
+t00019983,drive,eng,paraphrase
+t00019984,passion,eng,paraphrase
+t00019985,in the loop,eng,expression
+t00019986,cook the books,eng,expression
+t00019987,cook,eng,head
+t00019988,books,eng,modifier
+t00019989,falsify,eng,paraphrase
+t00019990,force someone's hand,eng,expression
+t00019991,force,eng,head
+t00019992,compel,eng,paraphrase
+t00019993,have a heart,eng,expression
+t00019994,have,eng,modifier
+t00019995,sympathize,eng,paraphrase
+t00019996,compassion,eng,paraphrase
+t00019997,the ball is in someone's court,eng,expression
+t00019998,turn,eng,paraphrase
+t00019999,in the driver's seat,eng,expression
+t00020000,driver,eng,head
+t00020001,up a tree,eng,expression
+t00020002,stuck,eng,paraphrase
+t00020003,predicament,eng,paraphrase
+t00020004,pick someone's brain,eng,expression
+t00020005,pick,eng,head
+t00020006,consult,eng,paraphrase
+t00020007,fill someone's shoes,eng,expression
+t00020008,fill,eng,head
+t00020009,shoes,eng,modifier
+t00020010,replace,eng,paraphrase
+t00020011,save someone's skin,eng,expression
+t00020012,save,eng,head
+t00020013,rescue,eng,paraphrase
+t00020014,don't hold your breath,eng,expression
+t00020015,breath,eng,modifier
+t00020016,hit the bottle,eng,expression
+t00020017,bottle,eng,head
+t00020018,hit,eng,modifier
+t00020019,draw a line in the sand,eng,expression
+t00020020,sand,eng,head
+t00020021,draw line,eng,modifier
+t00020022,boundary,eng,paraphrase
+t00020023,push someone's buttons,eng,expression
+t00020024,buttons,eng,modifier
+t00020025,provoke,eng,paraphrase
+t00020026,separate the wheat from the chaff,eng,expression
+t00020027,chaff,eng,head
+t00020028,separate wheat,eng,modifier
+t00020029,winnow,eng,paraphrase
+t00020030,distinguish,eng,paraphrase
+t00020031,get under someone's skin,eng,expression
+t00020032,irritate,eng,paraphrase
+t00020033,break the back of,eng,expression
+t00020034,put words in someone's mouth,eng,expression
+t00020035,words mouth,eng,modifier
+t00020036,misrepresent,eng,paraphrase
+t00020037,misattribute,eng,paraphrase
+t00020038,pack a punch,eng,expression
+t00020039,pack,eng,head
+t00020040,punch,eng,modifier
+t00020041,impact,eng,paraphrase
+t00020042,eat someone alive,eng,expression
+t00020043,eat,eng,head
+t00020044,alive,eng,modifier
+t00020045,overwhelm,eng,paraphrase
+t00020046,crush,eng,paraphrase
+t00020047,hold someone's hand,eng,expression
+t00020048,assist,eng,paraphrase
+t00020049,come with the territory,eng,expression
+t00020050,territory,eng,modifier
+t00020051,inevitable,eng,paraphrase
+t00020052,the bee's knees,eng,expression
+t00020053,knees,eng,head
+t00020054,excellent,eng,paraphrase
+t00020055,get a rise out of,eng,expression
+t00020056,rise,eng,modifier
+t00020057,do someone proud,eng,expression
+t00020058,proud,eng,modifier
+t00020059,broke,eng,paraphrase
+t00020060,off,eng,paraphrase
+t00020061,against,eng,head
+t00020062,against,eng,paraphrase
+t00020063,carry,eng,head
+t00020064,carry,eng,paraphrase
+t00020065,in,eng,head
+t00020066,in,eng,paraphrase
+t00020067,behind,eng,head
+t00020068,behind,eng,paraphrase
+t00020069,see,eng,paraphrase
+t00020070,under,eng,head
+t00020071,under,eng,paraphrase
+t00020072,jump,eng,head
+t00020073,jump,eng,paraphrase
+t00020074,on,eng,head
+t00020075,on,eng,paraphrase
+t00020076,to,eng,head
+t00020077,to,eng,paraphrase
+t00020078,push,eng,paraphrase
+t00020079,look,eng,paraphrase
+t00020080,up,eng,head
+t00020081,up,eng,paraphrase
+t00020082,night,eng,paraphrase
+t00020083,with,eng,head
+t00020084,with,eng,paraphrase
+t00020085,par,eng,paraphrase
+t00020086,out,eng,head
+t00020087,out,eng,paraphrase
+t00020088,stay,eng,paraphrase
+t00020089,smoke,eng,paraphrase
+t00020090,get,eng,paraphrase
+t00020091,by,eng,head
+t00020092,by,eng,paraphrase
+t00020093,join,eng,head
+t00020094,walk,eng,paraphrase
+t00020095,eat,eng,paraphrase
+t00020096,circle,eng,paraphrase
+t00020097,moment,eng,head
+t00020098,moment,eng,paraphrase
+t00020099,are,eng,head
+t00020100,off,eng,modifier
+t00020101,are,eng,paraphrase
+t00020102,knock,eng,head
+t00020103,knock,eng,paraphrase
+t00020104,raise,eng,paraphrase
+t00020105,do,eng,paraphrase
+t00020106,pick,eng,paraphrase
+t00020107,touch,eng,paraphrase
+t00020108,running,eng,head
+t00020109,horses,eng,head
+t00020110,horses,eng,paraphrase
+t00020111,wipe,eng,head
+t00020112,wipe,eng,paraphrase
+t00020113,round,eng,head
+t00020114,round,eng,paraphrase
+t00020115,nip,eng,paraphrase
+t00020116,throw,eng,head
+t00020117,throw,eng,paraphrase
+t00020118,muddy,eng,paraphrase
+t00020119,move,eng,paraphrase
+t00020120,hair,eng,paraphrase
+t00020121,have,eng,paraphrase
+t00020122,sit,eng,paraphrase
+t00020123,keep,eng,paraphrase
+t00020124,know,eng,head
+t00020125,know,eng,paraphrase
+t00020126,oil,eng,paraphrase
+t00020127,add,eng,paraphrase
+t00020128,power,eng,head
+t00020129,power,eng,paraphrase
+t00020130,blood,eng,paraphrase
+t00020131,strike,eng,paraphrase
+t00020132,over,eng,head
+t00020133,over,eng,paraphrase
+t00020134,let,eng,paraphrase
+t00020135,blaze,eng,paraphrase
+t00020136,at,eng,head
+t00020137,at,eng,paraphrase
+t00020138,twist,eng,paraphrase
+t00020139,swings,eng,head
+t00020140,swings,eng,paraphrase
+t00020141,peter,eng,paraphrase
+t00020142,ring,eng,paraphrase
+t00020143,spend,eng,paraphrase
+t00020144,burst,eng,paraphrase
+t00020145,fall,eng,paraphrase
+t00020146,down,eng,head
+t00020147,down,eng,paraphrase
+t00020148,cut,eng,paraphrase
+t00020149,sing,eng,head
+t00020150,hold,eng,paraphrase
+t00020151,pull,eng,head
+t00020152,pull,eng,paraphrase
+t00020153,icing,eng,head
+t00020154,icing,eng,paraphrase
+t00020155,feel,eng,paraphrase
+t00020156,pay,eng,head
+t00020157,pay,eng,paraphrase
+t00020158,peaches,eng,paraphrase
+t00020159,toe,eng,paraphrase
+t00020160,grasp,eng,head
+t00020161,take,eng,paraphrase
+t00020162,ride,eng,head
+t00020163,roughshod over,eng,modifier
+t00020164,ride,eng,paraphrase
+t00020165,crash,eng,paraphrase
+t00020166,dyed,eng,paraphrase
+t00020167,fight,eng,paraphrase
+t00020168,bury,eng,head
+t00020169,bury,eng,paraphrase
+t00020170,grease,eng,paraphrase
+t00020171,apples,eng,paraphrase
+t00020172,follow,eng,paraphrase
+t00020173,sweetness,eng,paraphrase
+t00020174,'s,eng,head
+t00020175,'s,eng,paraphrase
+t00020176,dig,eng,head
+t00020177,pound,eng,head
+t00020178,pound,eng,paraphrase
+t00020179,song,eng,paraphrase
+t00020180,drop,eng,paraphrase
+t00020181,stops,eng,head
+t00020182,here,eng,modifier
+t00020183,stops,eng,paraphrase
+t00020184,break,eng,paraphrase
+t00020185,steal,eng,paraphrase
+t00020186,slap,eng,paraphrase
+t00020187,bump,eng,head
+t00020188,smell,eng,paraphrase
+t00020189,shoot,eng,head
+t00020190,shoot,eng,paraphrase
+t00020191,wake,eng,head
+t00020192,wake,eng,paraphrase
+t00020193,fun,eng,head
+t00020194,fun,eng,paraphrase
+t00020195,cast,eng,head
+t00020196,cast,eng,paraphrase
+t00020197,kick,eng,head
+t00020198,kick,eng,paraphrase
+t00020199,fly,eng,paraphrase
+t00020200,open,eng,paraphrase
+t00020201,when down,eng,modifier
+t00020202,between,eng,head
+t00020203,between,eng,paraphrase
+t00020204,put,eng,paraphrase
+t00020205,flash,eng,paraphrase
+t00020206,pour,eng,paraphrase
+t00020207,fire,eng,head
+t00020208,fire,eng,paraphrase
+t00020209,cook,eng,paraphrase
+t00020210,press,eng,head
+t00020211,scratch,eng,head
+t00020212,scratch,eng,paraphrase
+t00020213,hammer,eng,head
+t00020214,hammer,eng,paraphrase
+t00020215,is,eng,head
+t00020216,is,eng,paraphrase
+t00020217,tree,eng,modifier
+t00020218,fill,eng,paraphrase
+t00020219,save,eng,paraphrase
+t00020220,over,eng,modifier
+t00020221,batten,eng,paraphrase
+t00020222,kicking,eng,paraphrase
+t00020223,come,eng,paraphrase
+t00020224,reach,eng,paraphrase
+t00020225,for,eng,head
+t00020226,for,eng,paraphrase
+t00020227,attached,eng,paraphrase
+t00020228,spit,eng,paraphrase
+t00020229,stand,eng,head
+t00020230,stand,eng,paraphrase
+t00020231,sink,eng,paraphrase
+t00020232,draw,eng,head
+t00020233,draw,eng,paraphrase
+t00020234,separate,eng,head
+t00020235,separate,eng,paraphrase
+t00020236,up,eng,modifier
+t00020237,rule,eng,head
+t00020238,rule,eng,paraphrase
+t00020239,shut,eng,paraphrase
+t00020240,kiss,eng,head
+t00020241,kiss,eng,paraphrase
+t00020242,light,eng,paraphrase
+t00020243,rock,eng,paraphrase
+t00020244,below,eng,head
+t00020245,below,eng,paraphrase
+t00020246,away,eng,modifier
+t00020247,joined,eng,paraphrase
+t00020248,call,eng,paraphrase
+t00020249,spill,eng,paraphrase
+t00020250,bells,eng,head
+t00020251,bells,eng,paraphrase
+t00020252,carrot,eng,head
+t00020253,carrot,eng,paraphrase
+t00020254,roll,eng,paraphrase
+t00020255,step,eng,paraphrase
+t00020256,pop,eng,paraphrase
+t00020257,full ahead,eng,modifier
+t00020258,sign,eng,head
+t00020259,sign,eng,paraphrase
+t00020260,bring,eng,paraphrase
+t00020261,across,eng,head
+t00020262,across,eng,paraphrase
+t00020263,tip,eng,head
+t00020264,tip,eng,paraphrase
+t00020265,licence,eng,head
+t00020266,licence,eng,paraphrase
+t00020267,knees,eng,paraphrase
+t00020268,watch,eng,head
+t00020269,watch,eng,paraphrase
+t00020270,set,eng,paraphrase
+t00020271,ceiling,eng,paraphrase
+t00020272,root,eng,paraphrase
+t00020273,hunter,eng,paraphrase
+t00020274,cross,eng,paraphrase
+t00020275,republic,eng,paraphrase
+t00020276,tear,eng,paraphrase
+t00020277,beaver,eng,paraphrase
+t00020278,cutting,eng,paraphrase
+t00020279,pot,eng,paraphrase
+t00020280,potato,eng,paraphrase
+t00020281,cheese,eng,paraphrase
+t00020282,egg,eng,paraphrase
+t00020283,picture,eng,paraphrase
+t00020284,owl,eng,paraphrase
+t00020285,plate,eng,paraphrase
+t00020286,wig,eng,paraphrase
+t00020287,box,eng,paraphrase
+t00020288,alley,eng,paraphrase
+t00020289,profile,eng,paraphrase
+t00020290,pig,eng,paraphrase
+t00020291,shift,eng,paraphrase
+t00020292,science,eng,paraphrase
+t00020293,pill,eng,paraphrase
+t00020294,violet,eng,paraphrase
+t00020295,horse,eng,paraphrase
+t00020296,tower,eng,paraphrase
+t00020297,sitting,eng,paraphrase
+t00020298,gun,eng,paraphrase
+t00020299,dutch,eng,paraphrase
+t00020300,flame,eng,paraphrase
+t00020301,crossing,eng,paraphrase
+t00020302,lining,eng,paraphrase
+t00020303,dog,eng,paraphrase
+t00020304,hat,eng,paraphrase
+t00020305,fish,eng,paraphrase
+t00020306,aunt,eng,paraphrase
+t00020307,bee,eng,paraphrase
+t00020308,boys,eng,head
+t00020309,accounts,eng,head
+t00020310,proceedings,eng,head
+t00020311,wigs,eng,head
+t00020312,boxes,eng,head
+t00020313,operations,eng,head
+t00020314,bloods,eng,head
+t00020315,months,eng,head
+t00020316,studies,eng,head
+t00020317,cows,eng,head
+t00020318,potatoes,eng,head
+t00020319,tears,eng,head
+t00020320,users,eng,head
+t00020321,rooms,eng,head
+t00020322,tales,eng,head
+t00020323,guys,eng,head
+t00020324,plates,eng,head
+t00020325,students,eng,head
+t00020326,roots,eng,head
+t00020327,hunters,eng,head
+t00020328,teachers,eng,head
+t00020329,checks,eng,head
+t00020330,parties,eng,head
+t00020331,rates,eng,head
+t00020332,fairs,eng,head
+t00020333,courts,eng,head
+t00020334,firms,eng,head
+t00020335,songs,eng,head
+t00020336,consultants,eng,head
+t00020337,procedures,eng,head
+t00020338,disorders,eng,head
+t00020339,teeth,eng,head
+t00020340,festivals,eng,head
+t00020341,complaints,eng,head
+t00020342,timers,eng,head
+t00020343,killers,eng,head
+t00020344,conferences,eng,head
+t00020345,services,eng,head
+t00020346,stations,eng,head
+t00020347,materials,eng,head
+t00020348,projects,eng,head
+t00020349,models,eng,head
+t00020350,engines,eng,head
+t00020351,bullets,eng,head
+t00020352,screens,eng,head
+t00020353,bees,eng,head
+t00020354,girls,eng,head
+t00020355,anniversaries,eng,head

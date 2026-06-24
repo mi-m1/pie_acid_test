@@ -7,9 +7,9 @@ Dense embeddings generated from Maggie's preprocessed chapter data.
 - Model: `xlm-roberta-base`
 - Pooling: `mean`
 - L2 normalized: `False`
-- Max token length: ``
-- Rows: `16429`
-- Unique texts: `19488`
+- Max token length: `64`
+- Rows: `3719`
+- Unique texts: `20356`
 - Embedding dimension: `768`
 
 ## Files
@@ -21,8 +21,8 @@ Dense embeddings generated from Maggie's preprocessed chapter data.
 
 | file | bytes | sha256 | sharded |
 | --- | ---: | --- | --- |
-| `unique_text_embeddings.npz` | 35500973 | `c2ef242ef3ceddffbf6d73dd27fed497491bc22952b9b52f3b3081308d99c44b` | no |
-| `row_embeddings.npz` | 32568341 | `9f3b2a8cbec675fc14037e69719d6b43beee039d0fb76ee70c83690312c1b6e2` | no |
+| `unique_text_embeddings.npz` | 57645256 | `21fc1d11d7f57c1704d22c54ab7cc9e6f6a706466a5e908e932c6479dde70108` | yes |
+| `row_embeddings.npz` | 46215893 | `75a356a768f0f3a61353fe259a9b059b2c899778ebe504cd58734682f4074d77` | no |
 
 If an `.npz` file is sharded, reconstruct it in this directory with:
 

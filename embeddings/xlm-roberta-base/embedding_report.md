@@ -3,7 +3,7 @@
 Status: OK
 
 - Embedding directory: `embeddings/xlm-roberta-base`
-- Rows validated: 16429
+- Rows validated: 3719
 - Embedding dimension: 768
 
 ## Errors

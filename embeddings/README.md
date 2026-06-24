@@ -9,29 +9,33 @@ The embedding inputs were checked against this repository before upload:
 
 | File | Rows | sha256 |
 | --- | ---: | --- |
-| `data/processed/unified.csv` | 16,429 | `82c9e6a5ef30969c8048778b1ff833dbd13caa60e778997764f1e91d24a556c7` |
+| `data/processed/unified.csv` | 3,719 | `a8a627bfac995dc34509262f260e57068738b754dff404df35bf5a0fbd52ebaf` |
 | `data/processed/paraphrases.csv` | 1,121 | `b11be82e97b466fc6898fa39616f9683e4534fc8b269c833c381eb3230ef71ed` |
 
 The pipeline uses the expression, component, label, compositionality, raw
 paraphrase, split, and model paraphrase columns. Reasoning text and token-count
 columns in `paraphrases.csv` are not used as embedding input.
 
+For SemEval-B and DICE rows in this revised dataset, the row-level
+`raw_paraphrase` is sense-dependent and is used as the canonical paraphrase
+before expression-level paraphrases from `paraphrases.csv`.
+
 ## Model Directories
 
 | Directory | Model | Rows | Unique texts | Dimension | Pooling | Normalized |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| `xlm-roberta-base/` | `xlm-roberta-base` | 16,429 | 19,488 | 768 | `mean` | no |
-| `BAAI-bge-m3/` | `BAAI/bge-m3` | 16,429 | 19,488 | 1024 | `cls` | yes |
+| `xlm-roberta-base/` | `xlm-roberta-base` | 3,719 | 20,356 | 768 | `mean` | no |
+| `BAAI-bge-m3/` | `BAAI/bge-m3` | 3,719 | 20,356 | 1024 | `cls` | yes |
 
 ## JSON Format
 
-`json_format/` contains compound-only JSON exports using the schema from
+`json_format/` contains head/modifier JSON exports using the schema from
 Rodrigo's `fake_dataset.json`, plus fields for dataset, language, split, and
-the two target labels. The JSON exports include the 1,848 rows with complete
+the two target labels. The JSON exports include the 2,726 rows with complete
 head, modifier, and paraphrase embeddings.
 
 `json_format_variable_mwe/` contains a separate sharded JSON export for the
-labeled SemEval-A and DICE rows. These expressions can have more than two
+labeled SemEval-B and DICE rows. These expressions can have more than two
 words, so the records use variable fields `w1..wN` and `v1..vN`, where
 `N == n_words`.
 
@@ -42,9 +46,9 @@ two target labels:
 - `label_head_modifier`: `LOW`, `MID`, `HIGH`, or `UNKNOWN`
 - `label_idiomaticity`: `IDIOMATIC`, `LITERAL`, or `UNKNOWN`
 
-The older `label` field remains for backward compatibility. In the compound
-files it matches `label_head_modifier`; in the SemEval-A/DICE variable-length
-files it matches `label_idiomaticity`.
+The older `label` field remains for backward compatibility. In the
+head/modifier files it matches `label_head_modifier`; in the SemEval-B/DICE
+variable-length files it matches `label_idiomaticity`.
 
 Each model directory contains:
 

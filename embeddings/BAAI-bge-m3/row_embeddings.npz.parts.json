@@ -1,18 +1,18 @@
 {
   "original_name": "row_embeddings.npz",
-  "bytes": 62030315,
-  "sha256": "a6d7f3c094300b4bb411c9bb6c5c6edc1a58cb054dbb11dd8e747c2b2d569444",
+  "bytes": 61698444,
+  "sha256": "975fa22538d27415a4ec6dc1d0c15b035734cea67629f64a7090f76439a5ecd6",
   "sharded": true,
   "parts": [
     {
       "name": "row_embeddings.npz.part-000",
       "bytes": 50331648,
-      "sha256": "feba81598359caabe493b82857eae6b5f429450f1a0b45bd1747ac3a93ff76e3"
+      "sha256": "61857592a30c44cd91441f7cb77cc3592c36dc0b2bad82fc145139bf5ea552ef"
     },
     {
       "name": "row_embeddings.npz.part-001",
-      "bytes": 11698667,
-      "sha256": "5893bbfa2bd18f3ce35025c5f826f94767f38bbbbdd8635ebb5cb4c6216a33f0"
+      "bytes": 11366796,
+      "sha256": "3c7cf4e3a58c464cd2c7964162bfaa512971dfc99d54b9c041dbdfd347a85708"
     }
   ]
 }

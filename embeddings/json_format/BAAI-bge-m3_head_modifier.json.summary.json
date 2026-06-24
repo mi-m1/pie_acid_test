@@ -1,8 +1,8 @@
 {
-  "output": "embeddings/rodrigo_json/BAAI-bge-m3_compounds.json",
-  "rows": 1848,
-  "bytes": 59461398,
-  "sha256": "25c770282854b2be4478ef28ac8aabbd0490887050c8740f2c4c5cd8199d03a3",
+  "output": "embeddings/rodrigo_json/BAAI-bge-m3_head_modifier.json",
+  "rows": 2726,
+  "bytes": 87727038,
+  "sha256": "e95972dbb5ec56c0a368f145b1f0af5adda25289fdc1aeed2d10cd58f42d7580",
   "schema": [
     "id",
     "dataset",

@@ -1,0 +1,18 @@
+{
+  "rows": 3719,
+  "split_counts": [
+    [
+      "train",
+      2596
+    ],
+    [
+      "test",
+      751
+    ],
+    [
+      "dev",
+      372
+    ]
+  ],
+  "warnings": []
+}

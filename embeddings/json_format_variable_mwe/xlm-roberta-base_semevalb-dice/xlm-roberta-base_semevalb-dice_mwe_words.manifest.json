@@ -1,0 +1,42 @@
+{
+  "model_name": "xlm-roberta-base",
+  "embedding_dim": 768,
+  "rows": 1330,
+  "sources": [
+    "semeval_b",
+    "dice"
+  ],
+  "source_counts": {
+    "semeval_b": 548,
+    "dice": 782
+  },
+  "label_counts": {
+    "IDIOMATIC": 728,
+    "LITERAL": 602
+  },
+  "max_words": 7,
+  "unique_words_embedded": 1007,
+  "schema_fixed_fields": [
+    "id",
+    "dataset",
+    "lang",
+    "expression",
+    "n_words",
+    "paraphrase",
+    "vp",
+    "label",
+    "label_head_modifier",
+    "label_idiomaticity",
+    "split",
+    "original_split"
+  ],
+  "schema_dynamic_fields": "w1..wN and v1..vN, where N == n_words",
+  "parts": [
+    {
+      "name": "xlm-roberta-base_semevalb-dice_mwe_words.part-000.json",
+      "rows": 1330,
+      "bytes": 39621659,
+      "sha256": "63e5f6f2d074bc6b0c4f402b21bd7588cf8514cd49a457d4c236326709566c83"
+    }
+  ]
+}

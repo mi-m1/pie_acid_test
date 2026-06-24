@@ -1,0 +1,48 @@
+{
+  "model_name": "BAAI/bge-m3",
+  "embedding_dim": 1024,
+  "rows": 1330,
+  "sources": [
+    "semeval_b",
+    "dice"
+  ],
+  "source_counts": {
+    "semeval_b": 548,
+    "dice": 782
+  },
+  "label_counts": {
+    "IDIOMATIC": 728,
+    "LITERAL": 602
+  },
+  "max_words": 7,
+  "unique_words_embedded": 1007,
+  "schema_fixed_fields": [
+    "id",
+    "dataset",
+    "lang",
+    "expression",
+    "n_words",
+    "paraphrase",
+    "vp",
+    "label",
+    "label_head_modifier",
+    "label_idiomaticity",
+    "split",
+    "original_split"
+  ],
+  "schema_dynamic_fields": "w1..wN and v1..vN, where N == n_words",
+  "parts": [
+    {
+      "name": "BAAI-bge-m3_semevalb-dice_mwe_words.part-000.json",
+      "rows": 1255,
+      "bytes": 50321524,
+      "sha256": "9c34287d427a997616c5fc4be55192f7b0600a7f635a2f18e28db4017e3db245"
+    },
+    {
+      "name": "BAAI-bge-m3_semevalb-dice_mwe_words.part-001.json",
+      "rows": 75,
+      "bytes": 2758041,
+      "sha256": "fe0688657ba23c9324d1280785a1b24b645180bf0990b44e4c52091f6226f56f"
+    }
+  ]
+}

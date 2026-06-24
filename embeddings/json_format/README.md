@@ -1,7 +1,8 @@
-# Rodrigo JSON Format
+# Rodrigo Head/Modifier JSON Format
 
-These files reformat the compound embeddings into the JSON schema from
-`fake_dataset.json`:
+These files reformat rows with complete `head`, `modifier`, and canonical
+paraphrase embeddings into the JSON schema from Rodrigo's `fake_dataset.json`,
+with extra fields for dataset, language, split, and the two target labels.
 
 ```json
 {
@@ -25,31 +26,37 @@ These files reformat the compound embeddings into the JSON schema from
 Fields:
 
 - `id`: source row id from the processed dataset.
-- `dataset`: source dataset from `data/processed/unified.csv`, e.g. `nc`, `nctti`, or `ncimp`.
+- `dataset`: source dataset from `data/processed/unified.csv`.
 - `lang`: expression language.
 - `split`: normalized split for train/dev/test filtering.
 - `original_split`: original dataset split when present; otherwise empty.
-- `w1`: head word.
-- `w2`: modifier word.
+- `w1`: head word or phrase.
+- `w2`: modifier word or phrase.
 - `paraphrase`: canonical paraphrase used by the embedding pipeline.
 - `v1`: embedding vector for `w1`.
 - `v2`: embedding vector for `w2`.
 - `vp`: embedding vector for `paraphrase`.
-- `label`: backward-compatible label field. For these compound files it matches `label_head_modifier`.
-- `label_head_modifier`: derived head/modifier compositionality category, one of `LOW`, `MID`, `HIGH`, or `UNKNOWN`.
-- `label_idiomaticity`: idiomatic/literal target, one of `IDIOMATIC`, `LITERAL`, or `UNKNOWN`. It is `UNKNOWN` for these compound-only rows.
+- `label`: backward-compatible label field. In this export it matches `label_head_modifier`.
+- `label_head_modifier`: head/modifier compositionality category, one of `LOW`, `MID`, `HIGH`, or `UNKNOWN`.
+- `label_idiomaticity`: idiomatic/literal target, one of `IDIOMATIC`, `LITERAL`, or `UNKNOWN`.
 
-Only rows with complete `head`, `modifier`, and canonical paraphrase embeddings
-are included. This yields 1,848 compound rows from `nc`, `nctti`, and `ncimp`.
-Filter by source dataset with `record["dataset"]` and by split with
-`record["split"]`.
+This refresh includes 2,726 rows with complete head, modifier, and paraphrase
+embeddings:
+
+| Dataset | Rows |
+| --- | ---: |
+| `ncimp` | 837 |
+| `nc` | 550 |
+| `semeval_b` | 488 |
+| `nctti` | 461 |
+| `dice` | 390 |
 
 Available files:
 
 | File | Model | Rows | Vector dim | sha256 |
 | --- | --- | ---: | ---: | --- |
-| `xlm-roberta-base_compounds.json` | `xlm-roberta-base` | 1,848 | 768 | `9b723f0100b00cbe12c31fa51489240e97b027428f31ff366d0fc6e1a1d66b8e` |
-| `BAAI-bge-m3_compounds.json` | `BAAI/bge-m3` | 1,848 | 1024 | `25c770282854b2be4478ef28ac8aabbd0490887050c8740f2c4c5cd8199d03a3` |
+| `xlm-roberta-base_head_modifier.json` | `xlm-roberta-base` | 2,726 | 768 | `df10c17d494667cb41d31ac3c1ad713c9f7e88fad155be93b5768c7c91b4d4b7` |
+| `BAAI-bge-m3_head_modifier.json` | `BAAI/bge-m3` | 2,726 | 1024 | `e95972dbb5ec56c0a368f145b1f0af5adda25289fdc1aeed2d10cd58f42d7580` |
 
 The `.summary.json` and `.sha256` sidecar files record the schema, row count,
 file size, and checksum.

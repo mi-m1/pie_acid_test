@@ -70,18 +70,22 @@ Dense embeddings are stored under `embeddings/`. They were generated from the
 current `main` versions of:
 
 - `data/processed/unified.csv`
-  - rows: 16,429
-  - sha256: `82c9e6a5ef30969c8048778b1ff833dbd13caa60e778997764f1e91d24a556c7`
+  - rows: 3,719
+  - sha256: `a8a627bfac995dc34509262f260e57068738b754dff404df35bf5a0fbd52ebaf`
 - `data/processed/paraphrases.csv`
   - rows: 1,121
   - sha256: `b11be82e97b466fc6898fa39616f9683e4534fc8b269c833c381eb3230ef71ed`
+
+This embedding refresh uses the revised `unified.csv` where SemEval/DICE rows
+come from SemEval-B/DICE and include row-level, sense-dependent
+`raw_paraphrase`, plus generated `head` and `modifier` fields.
 
 Available embedding sets:
 
 | Directory | Model | Rows | Unique texts | Dimension | Pooling | Normalized |
 | --- | --- | ---: | ---: | ---: | --- | --- |
-| `embeddings/xlm-roberta-base/` | `xlm-roberta-base` | 16,429 | 19,488 | 768 | `mean` | no |
-| `embeddings/BAAI-bge-m3/` | `BAAI/bge-m3` | 16,429 | 19,488 | 1024 | `cls` | yes |
+| `embeddings/xlm-roberta-base/` | `xlm-roberta-base` | 3,719 | 20,356 | 768 | `mean` | no |
+| `embeddings/BAAI-bge-m3/` | `BAAI/bge-m3` | 3,719 | 20,356 | 1024 | `cls` | yes |
 
 See `embeddings/README.md` and each model directory for metadata, checksums,
 and shard reconstruction commands.

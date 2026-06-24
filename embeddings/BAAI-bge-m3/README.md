@@ -7,9 +7,9 @@ Dense embeddings generated from Maggie's preprocessed chapter data.
 - Model: `BAAI/bge-m3`
 - Pooling: `cls`
 - L2 normalized: `True`
-- Max token length: `128`
-- Rows: `16429`
-- Unique texts: `19488`
+- Max token length: `64`
+- Rows: `3719`
+- Unique texts: `20356`
 - Embedding dimension: `1024`
 
 ## Files
@@ -21,8 +21,8 @@ Dense embeddings generated from Maggie's preprocessed chapter data.
 
 | file | bytes | sha256 | sharded |
 | --- | ---: | --- | --- |
-| `unique_text_embeddings.npz` | 73677509 | `7f41ceefe0c7d54aa680a35505cc90e85dc6c43135fe3ee9f28b327ea25f628a` | yes |
-| `row_embeddings.npz` | 62030315 | `a6d7f3c094300b4bb411c9bb6c5c6edc1a58cb054dbb11dd8e747c2b2d569444` | yes |
+| `unique_text_embeddings.npz` | 76762961 | `228c1dfbc960c734a5507a508f91a6d5d5d6dd655b2bd9f5d87ec36b263a5133` | yes |
+| `row_embeddings.npz` | 61698444 | `975fa22538d27415a4ec6dc1d0c15b035734cea67629f64a7090f76439a5ecd6` | yes |
 
 If an `.npz` file is sharded, reconstruct it in this directory with:
 

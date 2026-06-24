@@ -31,27 +31,27 @@ The `<model>` suffix is one of `gpt55pro20260423` or `gpt5nano20250807`.
 
 ## `unified.csv`
 
-16,429 rows pooling several idiom / multiword-expression datasets into one
+3,719 rows pooling several idiom / multiword-expression datasets into one
 schema. Because the contributing datasets differ in what they annotate, most
 columns are populated only for the sources that provide them — many cells are
 empty by design.
 
-Sources (`source` column): `semeval_a` (7,712), `semeval_b` (4,263),
-`dice` (2,066), `ncimp` (1,377), `nc` (550), `nctti` (461).
-Languages: `eng` (11,219), `pt` (4,317), `gl` (713), `fr` (180).
+Sources (`source` column): `ncimp` (1,377), `dice` (782), `nc` (550),
+`semeval_b` (549), `nctti` (461).
+Languages: `eng` (2,447), `pt` (1,092), `fr` (180).
 
 ### Columns
 
 | Column | Description |
 | --- | --- |
-| `source` | Originating dataset: `semeval_a`, `semeval_b`, `dice`, `ncimp`, `nc`, `nctti`. |
-| `lang` | Language (`eng`, `pt`, `gl`, `fr`). |
+| `source` | Originating dataset: `semeval_b`, `dice`, `ncimp`, `nc`, `nctti`. |
+| `lang` | Language (`eng`, `pt`, `fr`). |
 | `expression` | The expression (noun compound or idiom). |
-| `head` | Head word of the compound (noun-compound sources `nc`, `nctti`, `ncimp` only). |
-| `modifier` | Modifier word of the compound (`nc`, `nctti`, `ncimp` only). |
-| `label` | Idiomaticity label — binary `0.0`/`1.0` (`semeval_a`) or `i` (idiomatic) / `l` (literal) (`dice`). |
+| `head` | Head word or phrase. For SemEval-B and DICE, this is extracted by Maggie's revised preprocessing. |
+| `modifier` | Modifier word or phrase. For SemEval-B and DICE, this is extracted by Maggie's revised preprocessing and may be empty when no suitable modifier was found. |
+| `label` | Idiomaticity label: `i` (idiomatic) or `l` (literal) where available. |
 | `compositionality_score` | Human compositionality rating, 0–5 (`nc`, `nctti`). |
 | `compositionality_type` | Type-level compositionality rating (`ncimp`). |
 | `compositionality_token` | Token-level compositionality rating (`ncimp`). |
-| `raw_paraphrase` | Raw human paraphrases with vote counts, e.g. `old news(6);in the past(3);...` (`nc`, `nctti`, `semeval_b`). |
-| `original_split` | Train/dev/test split from the source dataset (`semeval_a`, `semeval_b`). |
+| `raw_paraphrase` | Raw paraphrase from the source or preprocessing. For SemEval-B and DICE it is sense-dependent by row. |
+| `original_split` | Train/dev/test split from the source dataset where available (`semeval_b`). |

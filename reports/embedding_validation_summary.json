@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "rows": 3719,
+  "embedding_dim": 1024,
+  "embedding_dir": "embeddings/BAAI-bge-m3"
+}
