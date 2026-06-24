@@ -423,6 +423,28 @@ def combine_semeval_b(datasets, name, save_data=False):
     # idiomatic ("i") and one literal ("l") row (mirrors the DICE / SubTaskA dedup).
     combined = combined.drop_duplicates(subset=["expression", "label"]).reset_index(drop=True)
 
+    # head / modifier (multilingual EN+PT), same scheme as DICE but per-language:
+    #   literal ("l")   -> syntactic head + modifier from the per-language parse
+    #   idiomatic ("i") -> multilingual-BERT contextual cosine vs the paraphrase,
+    #                      embedding the expression in sentence_1 (which contains it)
+    multi_tok, multi_model = _get_bert(_MULTI_BERT)
+
+    def _head_mod(row):
+        lang = LANG_NORMALIZE.get(row["lang"], row["lang"])
+        if lang not in _SPACY_MODELS:        # no parser available for this language
+            return pd.Series([None, None])
+        nlp = _get_nlp(lang)
+        if row["label"] == "l":
+            return pd.Series(syntactic_head_mod(row["expression"], nlp))
+        if row["label"] == "i":
+            return pd.Series(
+                similarity_head_mod(row["expression"], row["raw_paraphrase"], row["sentence_1"], nlp, multi_tok, multi_model)
+            )
+        return pd.Series([None, None])
+
+    tqdm.pandas(desc="SemEval-B head/modifier")
+    combined[["head", "modifier"]] = combined.progress_apply(_head_mod, axis=1)
+
     combined = add_metadata(combined, "semeval_b")
 
     if save_data:
@@ -440,16 +462,17 @@ DICE_PARAPHRASE_COL = "paraphrase1_gpt55pro20260423"
 # spaCy POS of a phrase's head token -> the phrase type it implies
 _POS_TO_PHRASE = {"VERB": "VP", "AUX": "VP", "ADP": "PP", "NOUN": "NP", "PROPN": "NP"}
 
-# spaCy is heavy to import/load, so load it lazily and only once
-_NLP = None
+# spaCy is heavy to import/load, so load each language model lazily and once.
+# Keyed by normalised language code (see LANG_NORMALIZE).
+_SPACY_MODELS = {"eng": "en_core_web_sm", "pt": "pt_core_news_sm"}
+_NLP_CACHE = {}
 
 
-def _get_nlp():
-    global _NLP
-    if _NLP is None:
+def _get_nlp(lang="eng"):
+    if lang not in _NLP_CACHE:
         import spacy
-        _NLP = spacy.load("en_core_web_sm")
-    return _NLP
+        _NLP_CACHE[lang] = spacy.load(_SPACY_MODELS[lang])
+    return _NLP_CACHE[lang]
 
 
 def load_dice_paraphrases(path, col=DICE_PARAPHRASE_COL):
@@ -528,28 +551,28 @@ def syntactic_head_mod(expression, nlp):
     return root.text, (" ".join(t.text for t in mods) if mods else None)
 
 
-# ModernBERT contextual embeddings for the idiomatic-row head choice. Loaded
-# lazily and once (heavy), mirroring the spaCy loader above.
-_BERT_NAME = "answerdotai/ModernBERT-base"
-_BERT_TOK = None
-_BERT_MODEL = None
+# Contextual embeddings for the idiomatic-row head choice. English DICE uses
+# ModernBERT; multilingual SemEval uses multilingual BERT. Loaded lazily and
+# cached by model name (heavy), mirroring the spaCy loader above.
+_DICE_BERT = "answerdotai/ModernBERT-base"
+_MULTI_BERT = "bert-base-multilingual-cased"
+_BERT_CACHE = {}
 
 
-def _get_bert():
-    global _BERT_TOK, _BERT_MODEL
-    if _BERT_MODEL is None:
+def _get_bert(name):
+    if name not in _BERT_CACHE:
         import torch
         from transformers import AutoTokenizer, AutoModel
         device = "cuda" if torch.cuda.is_available() else "cpu"
-        _BERT_TOK = AutoTokenizer.from_pretrained(_BERT_NAME)
-        _BERT_MODEL = AutoModel.from_pretrained(_BERT_NAME).eval().to(device)
-    return _BERT_TOK, _BERT_MODEL
+        tok = AutoTokenizer.from_pretrained(name)
+        model = AutoModel.from_pretrained(name).eval().to(device)
+        _BERT_CACHE[name] = (tok, model)
+    return _BERT_CACHE[name]
 
 
-def _final_layer(text):
+def _final_layer(text, tok, model):
     """Final-layer hidden states (n_subtok, d) and per-subtoken char offsets."""
     import torch
-    tok, model = _get_bert()
     enc = tok(text, return_tensors="pt", return_offsets_mapping=True)
     offsets = enc.pop("offset_mapping")[0].tolist()
     enc = {k: v.to(model.device) for k, v in enc.items()}  # match the model's device (GPU if available)
@@ -573,29 +596,30 @@ def _cosine(a, b):
     return torch.nn.functional.cosine_similarity(a, b, dim=0).item()
 
 
-def similarity_head_mod(expression, paraphrase, sentence, nlp):
-    """label == 'i': embed each expression word in its sentence context with
-    ModernBERT and pick as head the word whose final-layer vector is most
-    cosine-similar to the mean-pooled paraphrase vector; the modifier is the
-    remaining content word(s). Following Mi et al. (arXiv:2606.03817)."""
+def similarity_head_mod(expression, paraphrase, sentence, nlp, tok, model):
+    """label == 'i': embed each expression word in its sentence context with a
+    contextual model (ModernBERT for DICE / multilingual BERT for SemEval) and
+    pick as head the word whose final-layer vector is most cosine-similar to the
+    mean-pooled paraphrase vector; the modifier is the remaining content word(s).
+    Following Mi et al. (arXiv:2606.03817)."""
     if not isinstance(paraphrase, str) or not paraphrase.strip():
         return None, None
 
     # paraphrase vector: mean-pool its final-layer subtokens (the idiom's meaning)
-    p_hidden, p_offsets = _final_layer(paraphrase.strip())
+    p_hidden, p_offsets = _final_layer(paraphrase.strip(), tok, model)
     para_vec = _pool_span(p_hidden, p_offsets, 0, len(paraphrase.strip()))
     if para_vec is None:
         return None, None
 
-    # embed the expression inside its DICE sentence so its tokens are
-    # contextualised; fall back to the bare expression if it isn't found there
+    # embed the expression inside its sentence so its tokens are contextualised;
+    # fall back to the bare expression if it isn't found there
     expr = str(expression)
     ctx = sentence if isinstance(sentence, str) else expr
     offset = ctx.lower().find(expr.lower())
     if offset == -1:
         ctx, offset = expr, 0
 
-    hidden, sub_offsets = _final_layer(ctx)
+    hidden, sub_offsets = _final_layer(ctx, tok, model)
 
     # spaCy supplies the expression's word tokens + char spans (relative to expr),
     # shifted by `offset` to index into the sentence we actually embedded
@@ -643,14 +667,15 @@ def run_dice(datasets, name, save_data=False):
     # head / modifier:
     #   literal ("l")    -> syntactic head + modifier from the dependency parse
     #   idiomatic ("i")  -> ModernBERT contextual cosine vs the paraphrase
-    nlp = _get_nlp()
+    nlp = _get_nlp("eng")
+    tok, model = _get_bert(_DICE_BERT)
 
     def _head_mod(row):
         if row["label"] == "l":
             return pd.Series(syntactic_head_mod(row["expression"], nlp))
         if row["label"] == "i":
             return pd.Series(
-                similarity_head_mod(row["expression"], row["raw_paraphrase"], row["sentence"], nlp)
+                similarity_head_mod(row["expression"], row["raw_paraphrase"], row["sentence"], nlp, tok, model)
             )
         return pd.Series([None, None])
 

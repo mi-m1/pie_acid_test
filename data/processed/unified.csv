@@ -1010,555 +1010,555 @@ nctti,pt,viva voz,voz,viva,,1.6957,,,voz alta,
 nctti,pt,vôo doméstico,vôo,doméstico,,3.4074,,,vôo nacional,
 nctti,pt,vôo internacional,vôo,internacional,,4.9643,,,viagem internacional,
 nctti,pt,voto secreto,voto,secreto,,4.8214,,,voto oculto,
-semeval_b,eng,high life,,,i,,,,expensive lifestyle,train
-semeval_b,eng,birth rate,,,i,,,,birth statistic,train
-semeval_b,eng,home run,,,i,,,,baseball run,train
-semeval_b,eng,home run,,,l,,,,house run,train
-semeval_b,eng,public service,,,i,,,,public help,train
-semeval_b,eng,public service,,,l,,,,service helping people,train
-semeval_b,eng,swan song,,,i,,,,final performance,train
-semeval_b,eng,swan song,,,l,,,,bird song,train
-semeval_b,eng,banana republic,,,i,,,,politically unstable country,train
-semeval_b,eng,banana republic,,,l,,,,fruit republic,train
-semeval_b,eng,wedding anniversary,,,i,,,,marriage celebration,train
-semeval_b,eng,bad apple,,,i,,,,troublemaker,train
-semeval_b,eng,bad apple,,,l,,,,awful apple,train
-semeval_b,eng,panda car,,,i,,,,police car,train
-semeval_b,eng,panda car,,,l,,,,bear car,train
-semeval_b,eng,eager beaver,,,i,,,,hard worker,train
-semeval_b,eng,eager beaver,,,l,,,,restless beaver,train
-semeval_b,eng,rice paper,,,i,,,,wrapper,train
-semeval_b,eng,rice paper,,,l,,,,paddy notepad,train
-semeval_b,eng,chain reaction,,,i,,,,series of events,train
-semeval_b,eng,chain reaction,,,l,,,,series of reactions,train
-semeval_b,eng,health check,,,i,,,,health evaluation,train
-semeval_b,eng,cotton candy,,,i,,,,fluffy candy,train
-semeval_b,eng,cotton candy,,,l,,,,fabric candy,train
-semeval_b,eng,food market,,,i,,,,food commodity market,train
-semeval_b,eng,food market,,,l,,,,grocery store,train
-semeval_b,eng,insurance company,,,i,,,,insurance provider,train
-semeval_b,eng,pillow slip,,,i,,,,pillow case,train
-semeval_b,eng,dust storm,,,i,,,,sand storm,train
-semeval_b,eng,flower child,,,i,,,,hippie,train
-semeval_b,eng,flower child,,,l,,,,bloom child,train
-semeval_b,eng,economic aid,,,i,,,,financial assistance,train
-semeval_b,eng,fish story,,,i,,,,angle story,train
-semeval_b,eng,fish story,,,l,,,,exaggerated story,train
-semeval_b,eng,dry land,,,i,,,,terra firma,train
-semeval_b,eng,dry land,,,l,,,,dry ground,train
-semeval_b,eng,private eye,,,i,,,,detective,train
-semeval_b,eng,private eye,,,l,,,,personal eye,train
-semeval_b,eng,bow tie,,,i,,,,tie,train
-semeval_b,eng,closed book,,,i,,,,shut book,train
-semeval_b,eng,closed book,,,l,,,,mystery,train
-semeval_b,eng,mental disorder,,,i,,,,psychological disorder,train
-semeval_b,eng,bad hat,,,i,,,,trouble maker,train
-semeval_b,eng,bad hat,,,l,,,,terrible hat,train
-semeval_b,eng,life vest,,,i,,,,lifeline,train
-semeval_b,eng,life vest,,,l,,,,existence vest,train
-semeval_b,eng,mailing list,,,i,,,,address list and other publishers market is segmented into directory and address,train
-semeval_b,eng,elbow room,,,i,,,,freedom,train
-semeval_b,eng,elbow room,,,l,,,,joint room,train
-semeval_b,eng,call centre,,,i,,,,answering service,train
-semeval_b,eng,dream ticket,,,i,,,,ideal opportunity,train
-semeval_b,eng,dream ticket,,,l,,,,fantasy ticket,train
-semeval_b,eng,sacred cow,,,i,,,,above criticism,train
-semeval_b,eng,sacred cow,,,l,,,,divine cow,train
-semeval_b,eng,skin tone,,,i,,,,skin color,train
-semeval_b,eng,sugar daddy,,,i,,,,benefactor,train
-semeval_b,eng,sugar daddy,,,l,,,,carbohydrate daddy,train
-semeval_b,eng,wedding day,,,i,,,,marriage date,train
-semeval_b,eng,peace conference,,,i,,,,peace meeting,train
-semeval_b,eng,think tank,,,i,,,,research group,train
-semeval_b,eng,think tank,,,l,,,,armored tank,train
-semeval_b,eng,silver lining,,,i,,,,unexpected advantage,train
-semeval_b,eng,silver lining,,,l,,,,grey lining,train
-semeval_b,eng,sitting duck,,,i,,,,easy target,train
-semeval_b,eng,sitting duck,,,l,,,,seated duck,train
-semeval_b,eng,goose egg,,,i,,,,bump,train
-semeval_b,eng,goose egg,,,l,,,,duck egg,train
-semeval_b,eng,loan shark,,,i,,,,money lender,train
-semeval_b,eng,loan shark,,,l,,,,debt fish,train
-semeval_b,eng,busy bee,,,i,,,,busy person,train
-semeval_b,eng,busy bee,,,l,,,,unavailable bee,train
-semeval_b,eng,ancient history,,,i,,,,in the past,train
-semeval_b,eng,ancient history,,,l,,,,history,train
-semeval_b,eng,critical review,,,i,,,,analysis,train
-semeval_b,eng,top dog,,,i,,,,leader,train
-semeval_b,eng,top dog,,,l,,,,best dog,train
-semeval_b,eng,entrance hall,,,i,,,,front hall,train
-semeval_b,eng,con artist,,,i,,,,swindler,train
-semeval_b,eng,cellular phone,,,i,,,,phone,train
-semeval_b,eng,cooking stove,,,i,,,,range,train
-semeval_b,eng,computer program,,,i,,,,software,train
-semeval_b,eng,big fish,,,i,,,,important person,train
-semeval_b,eng,big fish,,,l,,,,large fish,train
-semeval_b,eng,phone book,,,i,,,,telephone directory,train
-semeval_b,eng,narrow escape,,,i,,,,close call,train
-semeval_b,eng,night owl,,,i,,,,nocturnal person,train
-semeval_b,eng,night owl,,,l,,,,night hooter,train
-semeval_b,eng,blood bath,,,i,,,,massacre,train
-semeval_b,eng,blood bath,,,l,,,,sanguine fluid bath,train
-semeval_b,eng,fresh water,,,i,,,,clean water,train
-semeval_b,eng,fine line,,,i,,,,subtle difference,train
-semeval_b,eng,fine line,,,l,,,,thin line,train
-semeval_b,eng,fall guy,,,i,,,,scapegoat,train
-semeval_b,eng,fall guy,,,l,,,,drop guy,train
-semeval_b,eng,marketing consultant,,,i,,,,sales advisor,train
-semeval_b,eng,crocodile tear,,,i,,,,fake tears,train
-semeval_b,eng,crocodile tear,,,l,,,,reptile tear,train
-semeval_b,eng,heavy cross,,,i,,,,burden,train
-semeval_b,eng,heavy cross,,,l,,,,weighty cross,train
-semeval_b,eng,application form,,,i,,,,form,train
-semeval_b,eng,brain drain,,,i,,,,loss of intellectuals,train
-semeval_b,eng,brain drain,,,l,,,,cerebellum drain,train
-semeval_b,eng,small fry,,,i,,,,little kid,train
-semeval_b,eng,small fry,,,l,,,,little fry,train
-semeval_b,eng,law firm,,,i,,,,lawyer,train
-semeval_b,eng,ground floor,,,i,,,,early stages,train
-semeval_b,eng,ground floor,,,l,,,,ground level,train
-semeval_b,eng,snake oil,,,i,,,,fake solution,train
-semeval_b,eng,snake oil,,,l,,,,serpent oil,train
-semeval_b,eng,lotus position,,,i,,,,yoga position,train
-semeval_b,eng,lotus position,,,l,,,,lily position,train
-semeval_b,eng,smoke screen,,,i,,,,distraction,train
-semeval_b,eng,smoke screen,,,l,,,,screen,train
-semeval_b,eng,injury time,,,i,,,,extra time,train
-semeval_b,eng,injury time,,,l,,,,trauma time,train
-semeval_b,eng,white noise,,,i,,,,distracting commotion,train
-semeval_b,eng,white noise,,,l,,,,snowy noise,train
-semeval_b,eng,hard shoulder,,,i,,,,football tackle,train
-semeval_b,eng,hard shoulder,,,l,,,,solid shoulder,train
-semeval_b,eng,melting pot,,,i,,,,mixture,train
-semeval_b,eng,melting pot,,,l,,,,unfrozen pot,train
-semeval_b,eng,grass root,,,i,,,,ordinary people,train
-semeval_b,eng,grass root,,,l,,,,herb root,train
-semeval_b,eng,black box,,,i,,,,opaque,train
-semeval_b,eng,black box,,,l,,,,dark box,train
-semeval_b,eng,bull market,,,i,,,,rising market,train
-semeval_b,eng,bull market,,,l,,,,bull retail,train
-semeval_b,eng,crime rate,,,i,,,,crime levels,train
-semeval_b,eng,number crunching,,,i,,,,calculations,train
-semeval_b,eng,number crunching,,,l,,,,crunching,train
-semeval_b,eng,radioactive material,,,i,,,,hazardous substance,train
-semeval_b,eng,football season,,,i,,,,sport season,train
-semeval_b,eng,case study,,,i,,,,study,train
-semeval_b,eng,big picture,,,i,,,,whole situation,train
-semeval_b,eng,big picture,,,l,,,,large picture,train
-semeval_b,eng,music festival,,,i,,,,shows,train
-semeval_b,eng,eye candy,,,i,,,,pleasing image,train
-semeval_b,eng,eye candy,,,l,,,,ocular candy,train
-semeval_b,eng,ivory tower,,,i,,,,privileged seclusion,train
-semeval_b,eng,ivory tower,,,l,,,,tusk tower,train
-semeval_b,eng,damp squib,,,i,,,,disapointment,train
-semeval_b,eng,damp squib,,,l,,,,humid squib,train
-semeval_b,eng,grandfather clock,,,i,,,,clock,train
-semeval_b,eng,grandfather clock,,,l,,,,granddad clock,train
-semeval_b,eng,baby blues,,,i,,,,depression,train
-semeval_b,eng,baby blues,,,l,,,,blue eyes,train
-semeval_b,eng,hard drive,,,i,,,,computer storage,train
-semeval_b,eng,hard drive,,,l,,,,solid drive,train
-semeval_b,eng,music journalist,,,i,,,,music reporter,train
-semeval_b,eng,cash cow,,,i,,,,steady income,train
-semeval_b,eng,cash cow,,,l,,,,money cow,train
-semeval_b,eng,contact lens,,,i,,,,"eye lenses (50.2%), ever napping in eye lenses (87.1%), ever topping off disinfecting solution (adding new solution to existing solution in the eye lens case instead of emptying and cleaning the case before adding new solution, 55.1%), extending the recommended replacement frequency of lenses (49.9%) or cases (82.3%), and ever showering (84.9%) or swimming (61.0%) in eye",train
-semeval_b,eng,contact lens,,,l,,,,"nection lenses (50.2%), ever napping in connection lenses (87.1%), ever topping off disinfecting solution (adding new solution to existing solution in the connection lens case instead of emptying and cleaning the case before adding new solution, 55.1%), extending the recommended replacement frequency of lenses (49.9%) or cases (82.3%), and ever showering (84.9%) or swimming (61.0%) in connection",train
-semeval_b,eng,graduate student,,,i,,,,student,train
-semeval_b,eng,honey trap,,,i,,,,lure,train
-semeval_b,eng,honey trap,,,l,,,,sweetener trap,train
-semeval_b,eng,nest egg,,,i,,,,roost egg,train
-semeval_b,eng,nest egg,,,l,,,,monetary fund,train
-semeval_b,eng,interest rate,,,i,,,,profit rate cut as there are alternative accounts on the market paying a higher credit profi,train
-semeval_b,eng,silver spoon,,,i,,,,metal spoon,train
-semeval_b,eng,silver spoon,,,l,,,,privileged background,train
-semeval_b,eng,glass ceiling,,,i,,,,barrier,train
-semeval_b,eng,glass ceiling,,,l,,,,mirror ceiling,train
-semeval_b,eng,pipe dream,,,i,,,,unrealistic,train
-semeval_b,eng,pipe dream,,,l,,,,tube dream,train
-semeval_b,eng,beauty sleep,,,i,,,,sufficient restful sleep,train
-semeval_b,eng,beauty sleep,,,l,,,,charm nap,train
-semeval_b,eng,polo shirt,,,i,,,,shirt,train
-semeval_b,eng,double cross,,,i,,,,betrayal,train
-semeval_b,eng,double cross,,,l,,,,two cross-mark,train
-semeval_b,eng,snail mail,,,i,,,,postal service,train
-semeval_b,eng,snail mail,,,l,,,,gastropod mail,train
-semeval_b,eng,graveyard shift,,,i,,,,night shift,train
-semeval_b,eng,graveyard shift,,,l,,,,cemetery shift,train
-semeval_b,eng,incubation period,,,i,,,,time to incubate,train
-semeval_b,eng,incubation period,,,l,,,,development time,train
-semeval_b,eng,agony aunt,,,i,,,,newspaper columnist,train
-semeval_b,eng,agony aunt,,,l,,,,suffering aunt,train
-semeval_b,eng,swimming pool,,,i,,,,pool,train
-semeval_b,eng,fairy tale,,,i,,,,children's story,train
-semeval_b,eng,fairy tale,,,l,,,,sprite story,train
-semeval_b,eng,human being,,,i,,,,person,train
-semeval_b,eng,blue blood,,,i,,,,azure lifeblood,train
-semeval_b,eng,blue blood,,,l,,,,noble,train
-semeval_b,eng,tear gas,,,i,,,,chemical weapon,train
-semeval_b,eng,tear gas,,,l,,,,teardrop gas,train
-semeval_b,eng,shelf life,,,i,,,,expiration date,train
-semeval_b,eng,flea market,,,i,,,,secondhand market,train
-semeval_b,eng,flea market,,,l,,,,fea retail,train
-semeval_b,eng,shrinking violet,,,i,,,,shy person,train
-semeval_b,eng,shrinking violet,,,l,,,,contracting violet,train
-semeval_b,eng,rat race,,,i,,,,exhausting routine,train
-semeval_b,eng,rat race,,,l,,,,mouse race,train
-semeval_b,eng,gold mine,,,i,,,,source of fortune,train
-semeval_b,eng,gold mine,,,l,,,,mine,train
-semeval_b,eng,hot potato,,,i,,,,controversial issue,train
-semeval_b,eng,hot potato,,,l,,,,blazing potato,train
-semeval_b,eng,love song,,,i,,,,romantic music,train
-semeval_b,eng,brass ring,,,i,,,,prize,train
-semeval_b,eng,brass ring,,,l,,,,metal ring,train
-semeval_b,eng,bank account,,,i,,,,bank fund,train
-semeval_b,eng,acid test,,,i,,,,conclusive test,train
-semeval_b,eng,acid test,,,l,,,,acidic test,train
-semeval_b,eng,lip service,,,i,,,,insincere agreement,train
-semeval_b,eng,lip service,,,l,,,,mouth service,train
-semeval_b,eng,cable car,,,i,,,,trolley,train
-semeval_b,eng,black operation,,,i,,,,covert operation,train
-semeval_b,eng,black operation,,,l,,,,inky operation,train
-semeval_b,eng,climate change,,,i,,,,change in climate,train
-semeval_b,eng,backroom boy,,,i,,,,anonymous worker,train
-semeval_b,eng,backroom boy,,,l,,,,private room boy,train
-semeval_b,eng,noise complaint,,,i,,,,protest,train
-semeval_b,eng,stag night,,,i,,,,bachelor party,train
-semeval_b,eng,stag night,,,l,,,,deer night,train
-semeval_b,eng,calendar month,,,i,,,,period,train
-semeval_b,eng,traffic control,,,i,,,,transportation management,train
-semeval_b,eng,monkey business,,,i,,,,mischievous behaviour,train
-semeval_b,eng,monkey business,,,l,,,,ape business,train
-semeval_b,eng,big cheese,,,i,,,,sizeable cheese,train
-semeval_b,eng,big cheese,,,l,,,,important entity,train
-semeval_b,eng,guilt trip,,,i,,,,feeling guilt,train
-semeval_b,eng,guilt trip,,,l,,,,regret jouney,train
-semeval_b,eng,fair play,,,i,,,,integrity,train
-semeval_b,eng,fair play,,,l,,,,equal game,train
-semeval_b,eng,research project,,,i,,,,project,train
-semeval_b,eng,day shift,,,i,,,,daytime work,train
-semeval_b,eng,web site,,,i,,,,internet site,train
-semeval_b,eng,rainy season,,,i,,,,wet season,train
-semeval_b,eng,medical procedure,,,i,,,,operation,train
-semeval_b,eng,double whammy,,,i,,,,dual threat,train
-semeval_b,eng,arcade game,,,i,,,,video game,train
-semeval_b,eng,rocket science,,,i,,,,projectile knowledge,train
-semeval_b,eng,rocket science,,,l,,,,difficult problem,train
-semeval_b,eng,computer expert,,,i,,,,computer specialist,train
-semeval_b,eng,basket case,,,i,,,,crazy person,train
-semeval_b,eng,basket case,,,l,,,,basket,train
-semeval_b,eng,credit card,,,i,,,,monetary card,train
-semeval_b,eng,brick wall,,,i,,,,difficult obstacle,train
-semeval_b,eng,brick wall,,,l,,,,wall,train
-semeval_b,eng,ghost town,,,i,,,,abandoned town,train
-semeval_b,eng,ghost town,,,l,,,,spectre town,train
-semeval_b,eng,social insurance,,,i,,,,government assistance,train
-semeval_b,eng,civil marriage,,,i,,,,legal marriage,train
-semeval_b,eng,box office,,,i,,,,"movie industry in 2020 reached 20.4 billion yuan, of which domestic films grossed 17.1 billion yuan, accounting for 83.7 percent of the total movie industry, and the top 10 films of the year in the movie industry",train
-semeval_b,eng,box office,,,l,,,,"crate office in 2020 reached 20.4 billion yuan, of which domestic films grossed 17.1 billion yuan, accounting for 83.7 percent of the total crate office, and the top 10 films of the year in the crate",train
-semeval_b,eng,end user,,,i,,,,user,train
-semeval_b,eng,cocoa butter,,,i,,,,moisturizer,train
-semeval_b,eng,silver screen,,,i,,,,cinema,train
-semeval_b,eng,silver screen,,,l,,,,screen,train
-semeval_b,eng,crash course,,,i,,,,intensive course,train
-semeval_b,eng,crash course,,,l,,,,blast course,train
-semeval_b,eng,blind alley,,,i,,,,lane without outlet,train
-semeval_b,eng,blind alley,,,l,,,,unsighted alley,train
-semeval_b,eng,speed trap,,,i,,,,speed check,train
-semeval_b,eng,speed trap,,,l,,,,velocity trap,train
-semeval_b,eng,job fair,,,i,,,,career expo,train
-semeval_b,eng,game plan,,,i,,,,plan,train
-semeval_b,eng,cloud nine,,,i,,,,ecstatic,train
-semeval_b,eng,cloud nine,,,l,,,,overcast nine,train
-semeval_b,eng,cocktail dress,,,i,,,,formal dress,train
-semeval_b,eng,cocktail dress,,,l,,,,appetizer dress,train
-semeval_b,eng,pain killer,,,i,,,,analgesics,train
-semeval_b,eng,pain killer,,,l,,,,hurt killer,train
-semeval_b,eng,balance sheet,,,i,,,,financial statement,train
-semeval_b,eng,balance sheet,,,l,,,,stability sheet,train
-semeval_b,eng,jet lag,,,i,,,,travel fatigue,train
-semeval_b,eng,jet lag,,,l,,,,plane interim,train
-semeval_b,eng,spelling bee,,,i,,,,spelling contest,train
-semeval_b,eng,big wig,,,i,,,,important person,train
-semeval_b,eng,big wig,,,l,,,,large wig,train
-semeval_b,eng,head teacher,,,i,,,,headmaster,train
-semeval_b,eng,head teacher,,,l,,,,mind teacher,train
-semeval_b,eng,rush hour,,,i,,,,busy time,train
-semeval_b,eng,silver bullet,,,i,,,,guaranteed solution,train
-semeval_b,eng,silver bullet,,,l,,,,bullet,train
-semeval_b,eng,smoking gun,,,i,,,,conclusive evidence,train
-semeval_b,eng,smoking gun,,,l,,,,smoky gun,train
-semeval_b,eng,bankruptcy proceeding,,,i,,,,court case,train
-semeval_b,eng,spinning jenny,,,i,,,,thread maker,train
-semeval_b,eng,spinning jenny,,,l,,,,rotating donkey,train
-semeval_b,eng,information age,,,i,,,,digital era,train
-semeval_b,eng,health insurance,,,i,,,,insurance,train
-semeval_b,eng,biological clock,,,i,,,,life cycle,train
-semeval_b,eng,biological clock,,,l,,,,organic clock,train
-semeval_b,eng,memory lane,,,i,,,,past,train
-semeval_b,eng,memory lane,,,l,,,,retention lane,train
-semeval_b,eng,car park,,,i,,,,parking lot,train
-semeval_b,eng,car park,,,l,,,,car garden,train
-semeval_b,eng,field work,,,i,,,,practical acadamic work,train
-semeval_b,eng,field work,,,l,,,,pasture work,train
-semeval_b,eng,smoking jacket,,,i,,,,formal jacket,train
-semeval_b,eng,smoking jacket,,,l,,,,jacket for smoking,train
-semeval_b,eng,copy cat,,,i,,,,imitator,train
-semeval_b,eng,copy cat,,,l,,,,replicate cat,train
-semeval_b,eng,white spirit,,,i,,,,cleaning liquid,train
-semeval_b,eng,white spirit,,,l,,,,white alcohol,train
-semeval_b,eng,insider trading,,,i,,,,illegal trading,train
-semeval_b,eng,insider trading,,,l,,,,representative trading,train
-semeval_b,eng,role model,,,i,,,,inspiration,train
-semeval_b,eng,role model,,,l,,,,function example,train
-semeval_b,eng,dark horse,,,i,,,,unexpected winner,train
-semeval_b,eng,dark horse,,,l,,,,black horse,train
-semeval_b,eng,winter solstice,,,i,,,,shortest day,train
-semeval_b,eng,dutch courage,,,i,,,,alcoholic courage,train
-semeval_b,eng,dutch courage,,,l,,,,hollannder courage,train
-semeval_b,eng,couch potato,,,i,,,,lazy person,train
-semeval_b,eng,couch potato,,,l,,,,sofa potato,train
-semeval_b,eng,radioactive waste,,,i,,,,toxic trash,train
-semeval_b,eng,china clay,,,i,,,,fine clay,train
-semeval_b,eng,china clay,,,l,,,,asia clay,train
-semeval_b,eng,radio station,,,i,,,,radio broadcaster,train
-semeval_b,eng,rock bottom,,,i,,,,worst situation,train
-semeval_b,eng,rock bottom,,,l,,,,gravel bottom,train
-semeval_b,eng,zebra crossing,,,i,,,,pedestrian crossing,train
-semeval_b,eng,zebra crossing,,,l,,,,zebra junction,train
-semeval_b,eng,kangaroo court,,,i,,,,unauthorized court,train
-semeval_b,eng,kangaroo court,,,l,,,,marsupial court,train
-semeval_b,eng,head hunter,,,i,,,,recruiter,train
-semeval_b,eng,head hunter,,,l,,,,brain hunter,train
-semeval_b,eng,peace talk,,,i,,,,peace negotiation,train
-semeval_b,eng,peace talk,,,l,,,,tranquility talk,train
-semeval_b,eng,rat run,,,i,,,,rodent run,train
-semeval_b,eng,rat run,,,l,,,,small road,train
-semeval_b,eng,low profile,,,i,,,,avoiding attention,train
-semeval_b,eng,low profile,,,l,,,,flat profile,train
-semeval_b,eng,poison pill,,,i,,,,takeover prevention strategy,train
-semeval_b,eng,poison pill,,,l,,,,poison tablet,train
-semeval_b,eng,video game,,,i,,,,game,train
-semeval_b,eng,fashion plate,,,i,,,,fashion icon,train
-semeval_b,eng,fashion plate,,,l,,,,vogue plate,train
-semeval_b,eng,blame game,,,i,,,,exchanged accusations,train
-semeval_b,eng,blame game,,,l,,,,criticism game,train
-semeval_b,eng,speed limit,,,i,,,,maximum speed,train
-semeval_b,eng,hen party,,,i,,,,bachelorette party,train
-semeval_b,eng,hen party,,,l,,,,chicken party,train
-semeval_b,eng,world conference,,,i,,,,global meeting,train
-semeval_b,eng,front runner,,,i,,,,favourite,train
-semeval_b,eng,front runner,,,l,,,,forepart runner,train
-semeval_b,eng,health care,,,i,,,,"preventive medicine (for example, expanding broadband access and including older adults and diverse populations31 when designing and testing new portals and apps) and within preventive medicin",train
-semeval_b,eng,leap year,,,i,,,,bissextile year,train
-semeval_b,eng,leap year,,,l,,,,jump year,train
-semeval_b,eng,cutting edge,,,i,,,,slicing edge,train
-semeval_b,eng,cutting edge,,,l,,,,most advanced,train
-semeval_b,eng,parking lot,,,i,,,,car park,train
-semeval_b,eng,gravy train,,,i,,,,easy income,train
-semeval_b,eng,gravy train,,,l,,,,sauce train,train
-semeval_b,eng,search engine,,,i,,,,searching program,train
-semeval_b,eng,best man,,,i,,,,optimal man,train
-semeval_b,eng,best man,,,l,,,,groomsman,train
-semeval_b,eng,cheat sheet,,,i,,,,quick reference,train
-semeval_b,eng,cheat sheet,,,l,,,,cheat page,train
-semeval_b,eng,pecking order,,,i,,,,hiearchical order,train
-semeval_b,eng,pecking order,,,l,,,,biting order,train
-semeval_b,pt,segundo plano,,,i,,,,executar de fundo,train
-semeval_b,pt,segundo plano,,,l,,,,nível secundário,train
-semeval_b,pt,desfile militar,,,i,,,,parada militar,train
-semeval_b,pt,sangue quente,,,i,,,,raiva impulsiva,train
-semeval_b,pt,sangue quente,,,l,,,,plasma cálido,train
-semeval_b,pt,alto-falante,,,i,,,,caixa de som,train
-semeval_b,pt,alta temporada,,,i,,,,época de férias,train
-semeval_b,pt,alta temporada,,,l,,,,elevada época,train
-semeval_b,pt,disco voador,,,i,,,,ovni,train
-semeval_b,pt,disco voador,,,l,,,,círculo voante,train
-semeval_b,pt,caixeiro viajante,,,i,,,,vendedor ambulante,train
-semeval_b,pt,caixeiro viajante,,,l,,,,empregado viageiro,train
-semeval_b,pt,vista grossa,,,i,,,,fingir que não viu,train
-semeval_b,pt,vista grossa,,,l,,,,visão espessa,train
-semeval_b,pt,fila indiana,,,i,,,,fila,train
-semeval_b,pt,fila indiana,,,l,,,,linha índia,train
-semeval_b,pt,buraco negro,,,i,,,,desaparecimento,train
-semeval_b,pt,buraco negro,,,l,,,,furo preto,train
-semeval_b,pt,alarme falso,,,i,,,,engano,train
-semeval_b,pt,governo federal,,,i,,,,governo,train
-semeval_b,pt,regime político,,,i,,,,sistema político,train
-semeval_b,pt,bode expiatório,,,i,,,,culpado injustamente,train
-semeval_b,pt,bode expiatório,,,l,,,,bode castigado,train
-semeval_b,pt,fio condutor,,,i,,,,tema principal,train
-semeval_b,pt,fio condutor,,,l,,,,cordão transmissor,train
-semeval_b,pt,braço direito,,,i,,,,ajudante principal,train
-semeval_b,pt,braço direito,,,l,,,,membro destro,train
-semeval_b,pt,pastor alemão,,,i,,,,cachorro,train
-semeval_b,pt,pastor alemão,,,l,,,,pegureiro germânico,train
-semeval_b,pt,papel higiênico,,,i,,,,papel,train
-semeval_b,pt,sala cirúrgica,,,i,,,,sala de cirurgia,train
-semeval_b,pt,ano-novo,,,i,,,,reveillon,train
-semeval_b,pt,cheiro-verde,,,i,,,,tempero,train
-semeval_b,pt,cheiro-verde,,,l,,,,odor esverdeado,train
-semeval_b,pt,roleta russa,,,i,,,,jogo de azar,train
-semeval_b,pt,roleta russa,,,l,,,,roda moscovita,train
-semeval_b,pt,centro comercial,,,i,,,,shopping,train
-semeval_b,pt,centro comercial,,,l,,,,congregação mercantil,train
-semeval_b,pt,sexto sentido,,,i,,,,intuição,train
-semeval_b,pt,sexto sentido,,,l,,,,sexta percepção,train
-semeval_b,pt,primeira necessidade,,,i,,,,indispensável,train
-semeval_b,pt,primeira necessidade,,,l,,,,exigência inicial,train
-semeval_b,pt,processo seletivo,,,i,,,,seleção,train
-semeval_b,pt,núcleo atômico,,,i,,,,cerne nuclear,train
-semeval_b,pt,núcleo atômico,,,l,,,,núcleo,train
-semeval_b,pt,comida caseira,,,i,,,,comida feita em casa,train
-semeval_b,pt,rede social,,,i,,,,rede de contatos,train
-semeval_b,pt,rede social,,,l,,,,malha comunitária,train
-semeval_b,pt,ovelha negra,,,i,,,,diferente,train
-semeval_b,pt,ovelha negra,,,l,,,,borrega preta,train
-semeval_b,pt,sinal verde,,,i,,,,aprovação,train
-semeval_b,pt,sinal verde,,,l,,,,símbolo esverdeado,train
-semeval_b,pt,livro aberto,,,i,,,,volume acessível,train
-semeval_b,pt,livro aberto,,,l,,,,este é transparente,train
-semeval_b,pt,ponto forte,,,i,,,,qualidade marcante,train
-semeval_b,pt,ponto forte,,,l,,,,lugar duro,train
-semeval_b,pt,leite integral,,,i,,,,isto é o leite,train
-semeval_b,pt,leite integral,,,l,,,,laticínio íntegro,train
-semeval_b,pt,planta baixa,,,i,,,,projeto de arquitetura,train
-semeval_b,pt,planta baixa,,,l,,,,planta pequena,train
-semeval_b,pt,amigo oculto,,,i,,,,brincadeira de presentear,train
-semeval_b,pt,amigo oculto,,,l,,,,companheiro escondido,train
-semeval_b,pt,agente secreto,,,i,,,,espião,train
-semeval_b,pt,sangue frio,,,i,,,,sem escrúpulos,train
-semeval_b,pt,sangue frio,,,l,,,,plasma gelado,train
-semeval_b,pt,acampamento militar,,,i,,,,acampamento do exército,train
-semeval_b,pt,companhia aérea,,,i,,,,empresa aérea,train
-semeval_b,pt,deputado federal,,,i,,,,política,train
-semeval_b,pt,amigo secreto,,,i,,,,brincadeira de presentear,train
-semeval_b,pt,amigo secreto,,,l,,,,companheiro oculto,train
-semeval_b,pt,farinha integral,,,i,,,,farinha,train
-semeval_b,pt,batata-doce,,,i,,,,batata,train
-semeval_b,pt,secretária eletrônica,,,i,,,,gravador de mensagens de ligações,train
-semeval_b,pt,secretária eletrônica,,,l,,,,ajudante digital,train
-semeval_b,pt,direitos humanos,,,i,,,,estes são direitos,train
-semeval_b,pt,direitos humanos,,,l,,,,estes são benefícios humanais,train
-semeval_b,pt,primeira infância,,,i,,,,primeiros seis anos de vida,train
-semeval_b,pt,primeira infância,,,l,,,,meninice inicial,train
-semeval_b,pt,poção mágica,,,i,,,,elixir com feitiçaria,train
-semeval_b,pt,poção mágica,,,l,,,,solução milagrosa,train
-semeval_b,pt,efeito especial,,,i,,,,efeitos de imagem e som,train
-semeval_b,pt,efeito especial,,,l,,,,execução incomum,train
-semeval_b,pt,livre-docente,,,i,,,,professor,train
-semeval_b,pt,livre-docente,,,l,,,,professor liberto,train
-semeval_b,pt,classe executiva,,,i,,,,primeira classe,train
-semeval_b,pt,classe executiva,,,l,,,,categoria administradora,train
-semeval_b,pt,carro-forte,,,i,,,,carro blindado,train
-semeval_b,pt,carro-forte,,,l,,,,viatura dura,train
-semeval_b,pt,febre amarela,,,i,,,,doença,train
-semeval_b,pt,febre amarela,,,l,,,,pirexia amarelada,train
-semeval_b,pt,algodão-doce,,,i,,,,tipo de doce,train
-semeval_b,pt,algodão-doce,,,l,,,,algodoeiro açucarado,train
-semeval_b,pt,sentença judicial,,,i,,,,decisão judicial,train
-semeval_b,pt,coração partido,,,i,,,,decepção amorosa,train
-semeval_b,pt,coração partido,,,l,,,,alma quebrada,train
-semeval_b,pt,trabalho escravo,,,i,,,,trabalho forçado,train
-semeval_b,pt,trabalho escravo,,,l,,,,tarefa prisioneira,train
-semeval_b,pt,máquina virtual,,,i,,,,computador virtual,train
-semeval_b,pt,cordas vocais,,,i,,,,estas são pregas vocais,train
-semeval_b,pt,cordas vocais,,,l,,,,estes são cabos orais,train
-semeval_b,pt,carne branca,,,i,,,,bife alvo,train
-semeval_b,pt,carne branca,,,l,,,,carne de peixe,train
-semeval_b,pt,elefante branco,,,i,,,,obras públicas sem utilidade,train
-semeval_b,pt,elefante branco,,,l,,,,paquiderme alvo,train
-semeval_b,pt,pé-frio,,,i,,,,azarado,train
-semeval_b,pt,pé-frio,,,l,,,,pata fresca,train
-semeval_b,pt,salão paroquial,,,i,,,,salão da igreja,train
-semeval_b,pt,terceira idade,,,i,,,,velhice,train
-semeval_b,pt,terceira idade,,,l,,,,terça vida,train
-semeval_b,pt,circuito integrado,,,i,,,,circuito,train
-semeval_b,pt,circuito integrado,,,l,,,,contorno incluído,train
-semeval_b,pt,caixa-preta,,,i,,,,gravador aeronáutico,train
-semeval_b,pt,caixa-preta,,,l,,,,arca negra,train
-semeval_b,pt,pau-mandado,,,i,,,,submisso,train
-semeval_b,pt,pau-mandado,,,l,,,,madeiro ordenado,train
-semeval_b,pt,longa-metragem,,,i,,,,filme,train
-semeval_b,pt,longa-metragem,,,l,,,,medição comprida,train
-semeval_b,pt,ar condicionado,,,i,,,,climatizador,train
-semeval_b,pt,bebida alcoólica,,,i,,,,bebida com álcool,train
-semeval_b,pt,segundas intenções,,,i,,,,objetivos ocultos,train
-semeval_b,pt,segundas intenções,,,l,,,,estes são propósitos secundários,train
-semeval_b,pt,escada rolante,,,i,,,,escada automática,train
-semeval_b,pt,exame laboratorial,,,i,,,,exame de laboratório,train
-semeval_b,pt,primeiro plano,,,i,,,,primeiro momento,train
-semeval_b,pt,primeiro plano,,,l,,,,nível inicial,train
-semeval_b,pt,mau-olhado,,,i,,,,inveja,train
-semeval_b,pt,mau-olhado,,,l,,,,observado ruim,train
-semeval_b,pt,lugar-comum,,,i,,,,clichê,train
-semeval_b,pt,lugar-comum,,,l,,,,local público,train
-semeval_b,pt,caixa-forte,,,i,,,,cofre,train
-semeval_b,pt,caixa-forte,,,l,,,,arca resistente,train
-semeval_b,pt,tapete vermelho,,,i,,,,prestígio,train
-semeval_b,pt,tapete vermelho,,,l,,,,alcatifa encarnada,train
-semeval_b,pt,café colonial,,,i,,,,café da manhã,train
-semeval_b,pt,café colonial,,,l,,,,cafeeiro colonialista,train
-semeval_b,pt,má-fé,,,i,,,,tratamento desonesto,train
-semeval_b,pt,má-fé,,,l,,,,crença ruim,train
-semeval_b,pt,gripe aviária,,,i,,,,gripe,train
-semeval_b,pt,gripe aviária,,,l,,,,constipação aviculária,train
-semeval_b,pt,pão-duro,,,i,,,,mão de vaca,train
-semeval_b,pt,pão-duro,,,l,,,,broa rígida,train
-semeval_b,pt,disco rígido,,,i,,,,hd,train
-semeval_b,pt,disco rígido,,,l,,,,círculo rijo,train
-semeval_b,pt,relógio analógico,,,i,,,,relógio tradicional,train
-semeval_b,pt,relógio analógico,,,l,,,,temporizador análogo,train
-semeval_b,pt,círculo virtuoso,,,i,,,,ciclo virtuoso,train
-semeval_b,pt,círculo virtuoso,,,l,,,,circunferência honrada,train
-semeval_b,pt,massa cinzenta,,,i,,,,cérebro,train
-semeval_b,pt,massa cinzenta,,,l,,,,matéria alvacenta,train
-semeval_b,pt,curto-circuito,,,i,,,,problema elétrico,train
-semeval_b,pt,curto-circuito,,,l,,,,contorno limitado,train
-semeval_b,pt,carta aberta,,,i,,,,carta pública,train
-semeval_b,pt,carta aberta,,,l,,,,correspondência acessível,train
-semeval_b,pt,mercado negro,,,i,,,,mercado ilegal,train
-semeval_b,pt,mercado negro,,,l,,,,negócio preto,train
-semeval_b,pt,ônibus executivo,,,i,,,,ônibus de alta classe,train
-semeval_b,pt,sistema político,,,i,,,,regime político,train
-semeval_b,pt,carne vermelha,,,i,,,,carne bovina,train
-semeval_b,pt,carne vermelha,,,l,,,,bife encarnado,train
-semeval_b,pt,quinta categoria,,,i,,,,má qualidade,train
-semeval_b,pt,quinta categoria,,,l,,,,quinta classe,train
-semeval_b,pt,pronto-socorro,,,i,,,,ala de assistência imediata,train
-semeval_b,pt,pronto-socorro,,,l,,,,assistência rápida,train
-semeval_b,pt,estrela cadente,,,i,,,,meteoro,train
-semeval_b,pt,estrela cadente,,,l,,,,astro descente,train
-semeval_b,pt,vinho branco,,,i,,,,vinho,train
-semeval_b,pt,vinho branco,,,l,,,,champanhe alvo,train
-semeval_b,pt,terceira pessoa,,,i,,,,indivíduo na terceira posição,train
-semeval_b,pt,terceira pessoa,,,l,,,,terço indivíduo,train
-semeval_b,pt,tartaruga-marinha,,,i,,,,tartaruga do mar,train
-semeval_b,pt,trabalho braçal,,,i,,,,trabalho manual,train
-semeval_b,pt,trabalho braçal,,,l,,,,tarefa braquial,train
-semeval_b,pt,paraíso fiscal,,,i,,,,refúgio fiscal não é um refúgi,train
-semeval_b,pt,paraíso fiscal,,,l,,,,éden tributário não é um éden tributário,train
-semeval_b,pt,círculo vicioso,,,i,,,,ciclo vicioso,train
-semeval_b,pt,círculo vicioso,,,l,,,,circunferência viciada,train
-semeval_b,pt,centro espírita,,,i,,,,centro religioso,train
-semeval_b,pt,alta-costura,,,i,,,,roupa exclusivas,train
-semeval_b,pt,alta-costura,,,l,,,,elevada sutura,train
-semeval_b,pt,montanha-russa,,,i,,,,brinquedo,train
-semeval_b,pt,montanha-russa,,,l,,,,monte moscovita,train
-semeval_b,pt,príncipe encantado,,,i,,,,homem dos sonhos,train
-semeval_b,pt,príncipe encantado,,,l,,,,príncipe enfeitiçado,train
-semeval_b,pt,relógio biológico,,,i,,,,relógio interno,train
-semeval_b,pt,relógio biológico,,,l,,,,temporizador orgânico,train
-semeval_b,pt,amor-próprio,,,i,,,,auto estima,train
-semeval_b,pt,gato-pingado,,,i,,,,pessoa,train
-semeval_b,pt,gato-pingado,,,l,,,,felino chuviscado,train
-semeval_b,eng,travel guide,,,i,,,,guidebook,dev
-semeval_b,eng,sex bomb,,,i,,,,sexy person,dev
-semeval_b,eng,sex bomb,,,l,,,,function explosive,dev
+semeval_b,eng,high life,life,high,i,,,,expensive lifestyle,train
+semeval_b,eng,birth rate,rate,birth,i,,,,birth statistic,train
+semeval_b,eng,home run,run,home,i,,,,baseball run,train
+semeval_b,eng,home run,run,home,l,,,,house run,train
+semeval_b,eng,public service,service,public,i,,,,public help,train
+semeval_b,eng,public service,service,public,l,,,,service helping people,train
+semeval_b,eng,swan song,song,swan,i,,,,final performance,train
+semeval_b,eng,swan song,song,swan,l,,,,bird song,train
+semeval_b,eng,banana republic,banana,republic,i,,,,politically unstable country,train
+semeval_b,eng,banana republic,republic,banana,l,,,,fruit republic,train
+semeval_b,eng,wedding anniversary,wedding,anniversary,i,,,,marriage celebration,train
+semeval_b,eng,bad apple,bad,apple,i,,,,troublemaker,train
+semeval_b,eng,bad apple,apple,bad,l,,,,awful apple,train
+semeval_b,eng,panda car,car,panda,i,,,,police car,train
+semeval_b,eng,panda car,car,panda,l,,,,bear car,train
+semeval_b,eng,eager beaver,eager,beaver,i,,,,hard worker,train
+semeval_b,eng,eager beaver,beaver,eager,l,,,,restless beaver,train
+semeval_b,eng,rice paper,paper,rice,i,,,,wrapper,train
+semeval_b,eng,rice paper,paper,rice,l,,,,paddy notepad,train
+semeval_b,eng,chain reaction,chain,reaction,i,,,,series of events,train
+semeval_b,eng,chain reaction,reaction,chain,l,,,,series of reactions,train
+semeval_b,eng,health check,health,check,i,,,,health evaluation,train
+semeval_b,eng,cotton candy,candy,cotton,i,,,,fluffy candy,train
+semeval_b,eng,cotton candy,candy,cotton,l,,,,fabric candy,train
+semeval_b,eng,food market,market,food,i,,,,food commodity market,train
+semeval_b,eng,food market,market,food,l,,,,grocery store,train
+semeval_b,eng,insurance company,insurance,company,i,,,,insurance provider,train
+semeval_b,eng,pillow slip,pillow,slip,i,,,,pillow case,train
+semeval_b,eng,dust storm,storm,dust,i,,,,sand storm,train
+semeval_b,eng,flower child,child,flower,i,,,,hippie,train
+semeval_b,eng,flower child,child,flower,l,,,,bloom child,train
+semeval_b,eng,economic aid,aid,economic,i,,,,financial assistance,train
+semeval_b,eng,fish story,story,fish,i,,,,angle story,train
+semeval_b,eng,fish story,story,fish,l,,,,exaggerated story,train
+semeval_b,eng,dry land,land,dry,i,,,,terra firma,train
+semeval_b,eng,dry land,land,dry,l,,,,dry ground,train
+semeval_b,eng,private eye,private,eye,i,,,,detective,train
+semeval_b,eng,private eye,eye,private,l,,,,personal eye,train
+semeval_b,eng,bow tie,tie,bow,i,,,,tie,train
+semeval_b,eng,closed book,book,closed,i,,,,shut book,train
+semeval_b,eng,closed book,book,closed,l,,,,mystery,train
+semeval_b,eng,mental disorder,disorder,mental,i,,,,psychological disorder,train
+semeval_b,eng,bad hat,bad,hat,i,,,,trouble maker,train
+semeval_b,eng,bad hat,hat,bad,l,,,,terrible hat,train
+semeval_b,eng,life vest,life,vest,i,,,,lifeline,train
+semeval_b,eng,life vest,vest,life,l,,,,existence vest,train
+semeval_b,eng,mailing list,mailing,list,i,,,,address list and other publishers market is segmented into directory and address,train
+semeval_b,eng,elbow room,elbow,room,i,,,,freedom,train
+semeval_b,eng,elbow room,room,elbow,l,,,,joint room,train
+semeval_b,eng,call centre,call,centre,i,,,,answering service,train
+semeval_b,eng,dream ticket,dream,ticket,i,,,,ideal opportunity,train
+semeval_b,eng,dream ticket,ticket,dream,l,,,,fantasy ticket,train
+semeval_b,eng,sacred cow,sacred,cow,i,,,,above criticism,train
+semeval_b,eng,sacred cow,cow,sacred,l,,,,divine cow,train
+semeval_b,eng,skin tone,skin,tone,i,,,,skin color,train
+semeval_b,eng,sugar daddy,daddy,sugar,i,,,,benefactor,train
+semeval_b,eng,sugar daddy,daddy,sugar,l,,,,carbohydrate daddy,train
+semeval_b,eng,wedding day,day,wedding,i,,,,marriage date,train
+semeval_b,eng,peace conference,conference,peace,i,,,,peace meeting,train
+semeval_b,eng,think tank,think,tank,i,,,,research group,train
+semeval_b,eng,think tank,tank,think,l,,,,armored tank,train
+semeval_b,eng,silver lining,silver,lining,i,,,,unexpected advantage,train
+semeval_b,eng,silver lining,lining,silver,l,,,,grey lining,train
+semeval_b,eng,sitting duck,sitting,duck,i,,,,easy target,train
+semeval_b,eng,sitting duck,sitting,,l,,,,seated duck,train
+semeval_b,eng,goose egg,goose,egg,i,,,,bump,train
+semeval_b,eng,goose egg,egg,goose,l,,,,duck egg,train
+semeval_b,eng,loan shark,loan,shark,i,,,,money lender,train
+semeval_b,eng,loan shark,shark,loan,l,,,,debt fish,train
+semeval_b,eng,busy bee,busy,bee,i,,,,busy person,train
+semeval_b,eng,busy bee,bee,busy,l,,,,unavailable bee,train
+semeval_b,eng,ancient history,ancient,history,i,,,,in the past,train
+semeval_b,eng,ancient history,history,ancient,l,,,,history,train
+semeval_b,eng,critical review,critical,review,i,,,,analysis,train
+semeval_b,eng,top dog,top,dog,i,,,,leader,train
+semeval_b,eng,top dog,dog,top,l,,,,best dog,train
+semeval_b,eng,entrance hall,hall,entrance,i,,,,front hall,train
+semeval_b,eng,con artist,con,artist,i,,,,swindler,train
+semeval_b,eng,cellular phone,phone,cellular,i,,,,phone,train
+semeval_b,eng,cooking stove,cooking,stove,i,,,,range,train
+semeval_b,eng,computer program,program,computer,i,,,,software,train
+semeval_b,eng,big fish,big,fish,i,,,,important person,train
+semeval_b,eng,big fish,fish,big,l,,,,large fish,train
+semeval_b,eng,phone book,phone,book,i,,,,telephone directory,train
+semeval_b,eng,narrow escape,narrow,escape,i,,,,close call,train
+semeval_b,eng,night owl,owl,night,i,,,,nocturnal person,train
+semeval_b,eng,night owl,owl,night,l,,,,night hooter,train
+semeval_b,eng,blood bath,bath,blood,i,,,,massacre,train
+semeval_b,eng,blood bath,bath,blood,l,,,,sanguine fluid bath,train
+semeval_b,eng,fresh water,water,fresh,i,,,,clean water,train
+semeval_b,eng,fine line,line,fine,i,,,,subtle difference,train
+semeval_b,eng,fine line,line,fine,l,,,,thin line,train
+semeval_b,eng,fall guy,fall,guy,i,,,,scapegoat,train
+semeval_b,eng,fall guy,guy,fall,l,,,,drop guy,train
+semeval_b,eng,marketing consultant,consultant,marketing,i,,,,sales advisor,train
+semeval_b,eng,crocodile tear,tear,crocodile,i,,,,fake tears,train
+semeval_b,eng,crocodile tear,tear,crocodile,l,,,,reptile tear,train
+semeval_b,eng,heavy cross,cross,heavy,i,,,,burden,train
+semeval_b,eng,heavy cross,cross,heavy,l,,,,weighty cross,train
+semeval_b,eng,application form,form,application,i,,,,form,train
+semeval_b,eng,brain drain,drain,brain,i,,,,loss of intellectuals,train
+semeval_b,eng,brain drain,drain,brain,l,,,,cerebellum drain,train
+semeval_b,eng,small fry,fry,small,i,,,,little kid,train
+semeval_b,eng,small fry,fry,small,l,,,,little fry,train
+semeval_b,eng,law firm,law,firm,i,,,,lawyer,train
+semeval_b,eng,ground floor,floor,ground,i,,,,early stages,train
+semeval_b,eng,ground floor,floor,ground,l,,,,ground level,train
+semeval_b,eng,snake oil,snake,oil,i,,,,fake solution,train
+semeval_b,eng,snake oil,oil,snake,l,,,,serpent oil,train
+semeval_b,eng,lotus position,position,lotus,i,,,,yoga position,train
+semeval_b,eng,lotus position,position,lotus,l,,,,lily position,train
+semeval_b,eng,smoke screen,smoke,screen,i,,,,distraction,train
+semeval_b,eng,smoke screen,screen,smoke,l,,,,screen,train
+semeval_b,eng,injury time,time,injury,i,,,,extra time,train
+semeval_b,eng,injury time,time,injury,l,,,,trauma time,train
+semeval_b,eng,white noise,noise,white,i,,,,distracting commotion,train
+semeval_b,eng,white noise,noise,white,l,,,,snowy noise,train
+semeval_b,eng,hard shoulder,hard,shoulder,i,,,,football tackle,train
+semeval_b,eng,hard shoulder,shoulder,hard,l,,,,solid shoulder,train
+semeval_b,eng,melting pot,melting,pot,i,,,,mixture,train
+semeval_b,eng,melting pot,pot,melting,l,,,,unfrozen pot,train
+semeval_b,eng,grass root,root,grass,i,,,,ordinary people,train
+semeval_b,eng,grass root,root,grass,l,,,,herb root,train
+semeval_b,eng,black box,black,box,i,,,,opaque,train
+semeval_b,eng,black box,box,black,l,,,,dark box,train
+semeval_b,eng,bull market,market,bull,i,,,,rising market,train
+semeval_b,eng,bull market,market,bull,l,,,,bull retail,train
+semeval_b,eng,crime rate,crime,rate,i,,,,crime levels,train
+semeval_b,eng,number crunching,crunching,number,i,,,,calculations,train
+semeval_b,eng,number crunching,crunching,,l,,,,crunching,train
+semeval_b,eng,radioactive material,radioactive,material,i,,,,hazardous substance,train
+semeval_b,eng,football season,football,season,i,,,,sport season,train
+semeval_b,eng,case study,study,case,i,,,,study,train
+semeval_b,eng,big picture,picture,big,i,,,,whole situation,train
+semeval_b,eng,big picture,picture,big,l,,,,large picture,train
+semeval_b,eng,music festival,festival,music,i,,,,shows,train
+semeval_b,eng,eye candy,candy,eye,i,,,,pleasing image,train
+semeval_b,eng,eye candy,candy,eye,l,,,,ocular candy,train
+semeval_b,eng,ivory tower,ivory,tower,i,,,,privileged seclusion,train
+semeval_b,eng,ivory tower,tower,ivory,l,,,,tusk tower,train
+semeval_b,eng,damp squib,squib,damp,i,,,,disapointment,train
+semeval_b,eng,damp squib,damp,,l,,,,humid squib,train
+semeval_b,eng,grandfather clock,clock,grandfather,i,,,,clock,train
+semeval_b,eng,grandfather clock,clock,grandfather,l,,,,granddad clock,train
+semeval_b,eng,baby blues,baby,blues,i,,,,depression,train
+semeval_b,eng,baby blues,blues,baby,l,,,,blue eyes,train
+semeval_b,eng,hard drive,hard,drive,i,,,,computer storage,train
+semeval_b,eng,hard drive,drive,hard,l,,,,solid drive,train
+semeval_b,eng,music journalist,journalist,music,i,,,,music reporter,train
+semeval_b,eng,cash cow,cash,cow,i,,,,steady income,train
+semeval_b,eng,cash cow,cow,cash,l,,,,money cow,train
+semeval_b,eng,contact lens,contact,lens,i,,,,"eye lenses (50.2%), ever napping in eye lenses (87.1%), ever topping off disinfecting solution (adding new solution to existing solution in the eye lens case instead of emptying and cleaning the case before adding new solution, 55.1%), extending the recommended replacement frequency of lenses (49.9%) or cases (82.3%), and ever showering (84.9%) or swimming (61.0%) in eye",train
+semeval_b,eng,contact lens,lens,contact,l,,,,"nection lenses (50.2%), ever napping in connection lenses (87.1%), ever topping off disinfecting solution (adding new solution to existing solution in the connection lens case instead of emptying and cleaning the case before adding new solution, 55.1%), extending the recommended replacement frequency of lenses (49.9%) or cases (82.3%), and ever showering (84.9%) or swimming (61.0%) in connection",train
+semeval_b,eng,graduate student,graduate,student,i,,,,student,train
+semeval_b,eng,honey trap,honey,trap,i,,,,lure,train
+semeval_b,eng,honey trap,trap,honey,l,,,,sweetener trap,train
+semeval_b,eng,nest egg,egg,nest,i,,,,roost egg,train
+semeval_b,eng,nest egg,egg,nest,l,,,,monetary fund,train
+semeval_b,eng,interest rate,rate,interest,i,,,,profit rate cut as there are alternative accounts on the market paying a higher credit profi,train
+semeval_b,eng,silver spoon,spoon,silver,i,,,,metal spoon,train
+semeval_b,eng,silver spoon,spoon,silver,l,,,,privileged background,train
+semeval_b,eng,glass ceiling,ceiling,glass,i,,,,barrier,train
+semeval_b,eng,glass ceiling,ceiling,glass,l,,,,mirror ceiling,train
+semeval_b,eng,pipe dream,dream,pipe,i,,,,unrealistic,train
+semeval_b,eng,pipe dream,dream,pipe,l,,,,tube dream,train
+semeval_b,eng,beauty sleep,sleep,beauty,i,,,,sufficient restful sleep,train
+semeval_b,eng,beauty sleep,sleep,beauty,l,,,,charm nap,train
+semeval_b,eng,polo shirt,shirt,polo,i,,,,shirt,train
+semeval_b,eng,double cross,double,cross,i,,,,betrayal,train
+semeval_b,eng,double cross,cross,double,l,,,,two cross-mark,train
+semeval_b,eng,snail mail,mail,snail,i,,,,postal service,train
+semeval_b,eng,snail mail,mail,snail,l,,,,gastropod mail,train
+semeval_b,eng,graveyard shift,shift,graveyard,i,,,,night shift,train
+semeval_b,eng,graveyard shift,shift,graveyard,l,,,,cemetery shift,train
+semeval_b,eng,incubation period,incubation,period,i,,,,time to incubate,train
+semeval_b,eng,incubation period,period,incubation,l,,,,development time,train
+semeval_b,eng,agony aunt,aunt,agony,i,,,,newspaper columnist,train
+semeval_b,eng,agony aunt,aunt,agony,l,,,,suffering aunt,train
+semeval_b,eng,swimming pool,swimming,pool,i,,,,pool,train
+semeval_b,eng,fairy tale,fairy,tale,i,,,,children's story,train
+semeval_b,eng,fairy tale,tale,fairy,l,,,,sprite story,train
+semeval_b,eng,human being,being,human,i,,,,person,train
+semeval_b,eng,blue blood,blood,blue,i,,,,azure lifeblood,train
+semeval_b,eng,blue blood,blood,blue,l,,,,noble,train
+semeval_b,eng,tear gas,tear,gas,i,,,,chemical weapon,train
+semeval_b,eng,tear gas,gas,tear,l,,,,teardrop gas,train
+semeval_b,eng,shelf life,shelf,life,i,,,,expiration date,train
+semeval_b,eng,flea market,market,flea,i,,,,secondhand market,train
+semeval_b,eng,flea market,market,flea,l,,,,fea retail,train
+semeval_b,eng,shrinking violet,shrinking,violet,i,,,,shy person,train
+semeval_b,eng,shrinking violet,violet,shrinking,l,,,,contracting violet,train
+semeval_b,eng,rat race,rat,race,i,,,,exhausting routine,train
+semeval_b,eng,rat race,race,rat,l,,,,mouse race,train
+semeval_b,eng,gold mine,mine,gold,i,,,,source of fortune,train
+semeval_b,eng,gold mine,mine,gold,l,,,,mine,train
+semeval_b,eng,hot potato,hot,potato,i,,,,controversial issue,train
+semeval_b,eng,hot potato,potato,hot,l,,,,blazing potato,train
+semeval_b,eng,love song,song,love,i,,,,romantic music,train
+semeval_b,eng,brass ring,brass,ring,i,,,,prize,train
+semeval_b,eng,brass ring,ring,brass,l,,,,metal ring,train
+semeval_b,eng,bank account,bank,account,i,,,,bank fund,train
+semeval_b,eng,acid test,test,acid,i,,,,conclusive test,train
+semeval_b,eng,acid test,test,acid,l,,,,acidic test,train
+semeval_b,eng,lip service,lip,service,i,,,,insincere agreement,train
+semeval_b,eng,lip service,service,lip,l,,,,mouth service,train
+semeval_b,eng,cable car,car,cable,i,,,,trolley,train
+semeval_b,eng,black operation,operation,black,i,,,,covert operation,train
+semeval_b,eng,black operation,operation,black,l,,,,inky operation,train
+semeval_b,eng,climate change,change,climate,i,,,,change in climate,train
+semeval_b,eng,backroom boy,backroom,boy,i,,,,anonymous worker,train
+semeval_b,eng,backroom boy,boy,backroom,l,,,,private room boy,train
+semeval_b,eng,noise complaint,complaint,noise,i,,,,protest,train
+semeval_b,eng,stag night,night,stag,i,,,,bachelor party,train
+semeval_b,eng,stag night,night,stag,l,,,,deer night,train
+semeval_b,eng,calendar month,month,calendar,i,,,,period,train
+semeval_b,eng,traffic control,control,traffic,i,,,,transportation management,train
+semeval_b,eng,monkey business,monkey,business,i,,,,mischievous behaviour,train
+semeval_b,eng,monkey business,business,monkey,l,,,,ape business,train
+semeval_b,eng,big cheese,cheese,big,i,,,,sizeable cheese,train
+semeval_b,eng,big cheese,cheese,big,l,,,,important entity,train
+semeval_b,eng,guilt trip,guilt,trip,i,,,,feeling guilt,train
+semeval_b,eng,guilt trip,trip,guilt,l,,,,regret jouney,train
+semeval_b,eng,fair play,fair,play,i,,,,integrity,train
+semeval_b,eng,fair play,play,fair,l,,,,equal game,train
+semeval_b,eng,research project,project,research,i,,,,project,train
+semeval_b,eng,day shift,day,shift,i,,,,daytime work,train
+semeval_b,eng,web site,web,site,i,,,,internet site,train
+semeval_b,eng,rainy season,season,rainy,i,,,,wet season,train
+semeval_b,eng,medical procedure,procedure,medical,i,,,,operation,train
+semeval_b,eng,double whammy,double,whammy,i,,,,dual threat,train
+semeval_b,eng,arcade game,game,arcade,i,,,,video game,train
+semeval_b,eng,rocket science,rocket,science,i,,,,projectile knowledge,train
+semeval_b,eng,rocket science,science,rocket,l,,,,difficult problem,train
+semeval_b,eng,computer expert,computer,expert,i,,,,computer specialist,train
+semeval_b,eng,basket case,case,basket,i,,,,crazy person,train
+semeval_b,eng,basket case,case,basket,l,,,,basket,train
+semeval_b,eng,credit card,credit,card,i,,,,monetary card,train
+semeval_b,eng,brick wall,wall,brick,i,,,,difficult obstacle,train
+semeval_b,eng,brick wall,wall,brick,l,,,,wall,train
+semeval_b,eng,ghost town,ghost,town,i,,,,abandoned town,train
+semeval_b,eng,ghost town,town,ghost,l,,,,spectre town,train
+semeval_b,eng,social insurance,social,insurance,i,,,,government assistance,train
+semeval_b,eng,civil marriage,marriage,civil,i,,,,legal marriage,train
+semeval_b,eng,box office,office,box,i,,,,"movie industry in 2020 reached 20.4 billion yuan, of which domestic films grossed 17.1 billion yuan, accounting for 83.7 percent of the total movie industry, and the top 10 films of the year in the movie industry",train
+semeval_b,eng,box office,office,box,l,,,,"crate office in 2020 reached 20.4 billion yuan, of which domestic films grossed 17.1 billion yuan, accounting for 83.7 percent of the total crate office, and the top 10 films of the year in the crate",train
+semeval_b,eng,end user,user,end,i,,,,user,train
+semeval_b,eng,cocoa butter,butter,cocoa,i,,,,moisturizer,train
+semeval_b,eng,silver screen,screen,silver,i,,,,cinema,train
+semeval_b,eng,silver screen,screen,silver,l,,,,screen,train
+semeval_b,eng,crash course,course,crash,i,,,,intensive course,train
+semeval_b,eng,crash course,course,crash,l,,,,blast course,train
+semeval_b,eng,blind alley,alley,blind,i,,,,lane without outlet,train
+semeval_b,eng,blind alley,alley,blind,l,,,,unsighted alley,train
+semeval_b,eng,speed trap,speed,trap,i,,,,speed check,train
+semeval_b,eng,speed trap,trap,speed,l,,,,velocity trap,train
+semeval_b,eng,job fair,job,fair,i,,,,career expo,train
+semeval_b,eng,game plan,plan,game,i,,,,plan,train
+semeval_b,eng,cloud nine,nine,cloud,i,,,,ecstatic,train
+semeval_b,eng,cloud nine,cloud,,l,,,,overcast nine,train
+semeval_b,eng,cocktail dress,dress,cocktail,i,,,,formal dress,train
+semeval_b,eng,cocktail dress,dress,cocktail,l,,,,appetizer dress,train
+semeval_b,eng,pain killer,pain,killer,i,,,,analgesics,train
+semeval_b,eng,pain killer,killer,pain,l,,,,hurt killer,train
+semeval_b,eng,balance sheet,balance,sheet,i,,,,financial statement,train
+semeval_b,eng,balance sheet,sheet,balance,l,,,,stability sheet,train
+semeval_b,eng,jet lag,lag,jet,i,,,,travel fatigue,train
+semeval_b,eng,jet lag,lag,jet,l,,,,plane interim,train
+semeval_b,eng,spelling bee,spelling,bee,i,,,,spelling contest,train
+semeval_b,eng,big wig,big,wig,i,,,,important person,train
+semeval_b,eng,big wig,wig,big,l,,,,large wig,train
+semeval_b,eng,head teacher,head,teacher,i,,,,headmaster,train
+semeval_b,eng,head teacher,teacher,head,l,,,,mind teacher,train
+semeval_b,eng,rush hour,rush,hour,i,,,,busy time,train
+semeval_b,eng,silver bullet,bullet,silver,i,,,,guaranteed solution,train
+semeval_b,eng,silver bullet,bullet,silver,l,,,,bullet,train
+semeval_b,eng,smoking gun,smoking,gun,i,,,,conclusive evidence,train
+semeval_b,eng,smoking gun,gun,smoking,l,,,,smoky gun,train
+semeval_b,eng,bankruptcy proceeding,proceeding,bankruptcy,i,,,,court case,train
+semeval_b,eng,spinning jenny,spinning,jenny,i,,,,thread maker,train
+semeval_b,eng,spinning jenny,jenny,spinning,l,,,,rotating donkey,train
+semeval_b,eng,information age,age,information,i,,,,digital era,train
+semeval_b,eng,health insurance,insurance,health,i,,,,insurance,train
+semeval_b,eng,biological clock,biological,clock,i,,,,life cycle,train
+semeval_b,eng,biological clock,clock,biological,l,,,,organic clock,train
+semeval_b,eng,memory lane,memory,lane,i,,,,past,train
+semeval_b,eng,memory lane,lane,memory,l,,,,retention lane,train
+semeval_b,eng,car park,car,park,i,,,,parking lot,train
+semeval_b,eng,car park,park,car,l,,,,car garden,train
+semeval_b,eng,field work,work,field,i,,,,practical acadamic work,train
+semeval_b,eng,field work,work,field,l,,,,pasture work,train
+semeval_b,eng,smoking jacket,jacket,smoking,i,,,,formal jacket,train
+semeval_b,eng,smoking jacket,jacket,smoking,l,,,,jacket for smoking,train
+semeval_b,eng,copy cat,cat,copy,i,,,,imitator,train
+semeval_b,eng,copy cat,copy,,l,,,,replicate cat,train
+semeval_b,eng,white spirit,spirit,white,i,,,,cleaning liquid,train
+semeval_b,eng,white spirit,spirit,white,l,,,,white alcohol,train
+semeval_b,eng,insider trading,trading,insider,i,,,,illegal trading,train
+semeval_b,eng,insider trading,trading,insider,l,,,,representative trading,train
+semeval_b,eng,role model,model,role,i,,,,inspiration,train
+semeval_b,eng,role model,model,role,l,,,,function example,train
+semeval_b,eng,dark horse,dark,horse,i,,,,unexpected winner,train
+semeval_b,eng,dark horse,horse,dark,l,,,,black horse,train
+semeval_b,eng,winter solstice,winter,solstice,i,,,,shortest day,train
+semeval_b,eng,dutch courage,courage,dutch,i,,,,alcoholic courage,train
+semeval_b,eng,dutch courage,courage,dutch,l,,,,hollannder courage,train
+semeval_b,eng,couch potato,couch,potato,i,,,,lazy person,train
+semeval_b,eng,couch potato,potato,couch,l,,,,sofa potato,train
+semeval_b,eng,radioactive waste,radioactive,waste,i,,,,toxic trash,train
+semeval_b,eng,china clay,clay,china,i,,,,fine clay,train
+semeval_b,eng,china clay,clay,china,l,,,,asia clay,train
+semeval_b,eng,radio station,radio,station,i,,,,radio broadcaster,train
+semeval_b,eng,rock bottom,rock,bottom,i,,,,worst situation,train
+semeval_b,eng,rock bottom,bottom,rock,l,,,,gravel bottom,train
+semeval_b,eng,zebra crossing,crossing,zebra,i,,,,pedestrian crossing,train
+semeval_b,eng,zebra crossing,crossing,zebra,l,,,,zebra junction,train
+semeval_b,eng,kangaroo court,court,kangaroo,i,,,,unauthorized court,train
+semeval_b,eng,kangaroo court,court,kangaroo,l,,,,marsupial court,train
+semeval_b,eng,head hunter,hunter,head,i,,,,recruiter,train
+semeval_b,eng,head hunter,hunter,head,l,,,,brain hunter,train
+semeval_b,eng,peace talk,peace,talk,i,,,,peace negotiation,train
+semeval_b,eng,peace talk,talk,peace,l,,,,tranquility talk,train
+semeval_b,eng,rat run,run,rat,i,,,,rodent run,train
+semeval_b,eng,rat run,run,,l,,,,small road,train
+semeval_b,eng,low profile,profile,low,i,,,,avoiding attention,train
+semeval_b,eng,low profile,profile,low,l,,,,flat profile,train
+semeval_b,eng,poison pill,poison,pill,i,,,,takeover prevention strategy,train
+semeval_b,eng,poison pill,pill,poison,l,,,,poison tablet,train
+semeval_b,eng,video game,game,video,i,,,,game,train
+semeval_b,eng,fashion plate,fashion,plate,i,,,,fashion icon,train
+semeval_b,eng,fashion plate,plate,fashion,l,,,,vogue plate,train
+semeval_b,eng,blame game,game,blame,i,,,,exchanged accusations,train
+semeval_b,eng,blame game,game,blame,l,,,,criticism game,train
+semeval_b,eng,speed limit,speed,limit,i,,,,maximum speed,train
+semeval_b,eng,hen party,party,hen,i,,,,bachelorette party,train
+semeval_b,eng,hen party,party,hen,l,,,,chicken party,train
+semeval_b,eng,world conference,conference,world,i,,,,global meeting,train
+semeval_b,eng,front runner,runner,front,i,,,,favourite,train
+semeval_b,eng,front runner,runner,front,l,,,,forepart runner,train
+semeval_b,eng,health care,care,health,i,,,,"preventive medicine (for example, expanding broadband access and including older adults and diverse populations31 when designing and testing new portals and apps) and within preventive medicin",train
+semeval_b,eng,leap year,year,leap,i,,,,bissextile year,train
+semeval_b,eng,leap year,year,leap,l,,,,jump year,train
+semeval_b,eng,cutting edge,edge,cutting,i,,,,slicing edge,train
+semeval_b,eng,cutting edge,cutting,,l,,,,most advanced,train
+semeval_b,eng,parking lot,parking,lot,i,,,,car park,train
+semeval_b,eng,gravy train,gravy,train,i,,,,easy income,train
+semeval_b,eng,gravy train,train,gravy,l,,,,sauce train,train
+semeval_b,eng,search engine,search,engine,i,,,,searching program,train
+semeval_b,eng,best man,man,best,i,,,,optimal man,train
+semeval_b,eng,best man,man,best,l,,,,groomsman,train
+semeval_b,eng,cheat sheet,cheat,sheet,i,,,,quick reference,train
+semeval_b,eng,cheat sheet,sheet,cheat,l,,,,cheat page,train
+semeval_b,eng,pecking order,order,pecking,i,,,,hiearchical order,train
+semeval_b,eng,pecking order,order,pecking,l,,,,biting order,train
+semeval_b,pt,segundo plano,segundo,plano,i,,,,executar de fundo,train
+semeval_b,pt,segundo plano,plano,segundo,l,,,,nível secundário,train
+semeval_b,pt,desfile militar,militar,desfile,i,,,,parada militar,train
+semeval_b,pt,sangue quente,sangue,quente,i,,,,raiva impulsiva,train
+semeval_b,pt,sangue quente,sangue,quente,l,,,,plasma cálido,train
+semeval_b,pt,alto-falante,alto-falante,,i,,,,caixa de som,train
+semeval_b,pt,alta temporada,temporada,alta,i,,,,época de férias,train
+semeval_b,pt,alta temporada,temporada,alta,l,,,,elevada época,train
+semeval_b,pt,disco voador,disco,voador,i,,,,ovni,train
+semeval_b,pt,disco voador,disco,voador,l,,,,círculo voante,train
+semeval_b,pt,caixeiro viajante,viajante,caixeiro,i,,,,vendedor ambulante,train
+semeval_b,pt,caixeiro viajante,caixeiro,viajante,l,,,,empregado viageiro,train
+semeval_b,pt,vista grossa,vista,grossa,i,,,,fingir que não viu,train
+semeval_b,pt,vista grossa,vista,grossa,l,,,,visão espessa,train
+semeval_b,pt,fila indiana,fila,indiana,i,,,,fila,train
+semeval_b,pt,fila indiana,fila,indiana,l,,,,linha índia,train
+semeval_b,pt,buraco negro,buraco,negro,i,,,,desaparecimento,train
+semeval_b,pt,buraco negro,buraco,negro,l,,,,furo preto,train
+semeval_b,pt,alarme falso,alarme,falso,i,,,,engano,train
+semeval_b,pt,governo federal,governo,federal,i,,,,governo,train
+semeval_b,pt,regime político,regime,político,i,,,,sistema político,train
+semeval_b,pt,bode expiatório,expiatório,bode,i,,,,culpado injustamente,train
+semeval_b,pt,bode expiatório,bode,expiatório,l,,,,bode castigado,train
+semeval_b,pt,fio condutor,condutor,fio,i,,,,tema principal,train
+semeval_b,pt,fio condutor,fio,condutor,l,,,,cordão transmissor,train
+semeval_b,pt,braço direito,braço,direito,i,,,,ajudante principal,train
+semeval_b,pt,braço direito,braço,direito,l,,,,membro destro,train
+semeval_b,pt,pastor alemão,alemão,pastor,i,,,,cachorro,train
+semeval_b,pt,pastor alemão,pastor,alemão,l,,,,pegureiro germânico,train
+semeval_b,pt,papel higiênico,papel,higiênico,i,,,,papel,train
+semeval_b,pt,sala cirúrgica,cirúrgica,sala,i,,,,sala de cirurgia,train
+semeval_b,pt,ano-novo,ano-novo,,i,,,,reveillon,train
+semeval_b,pt,cheiro-verde,cheiro-verde,,i,,,,tempero,train
+semeval_b,pt,cheiro-verde,cheiro-verde,,l,,,,odor esverdeado,train
+semeval_b,pt,roleta russa,roleta,russa,i,,,,jogo de azar,train
+semeval_b,pt,roleta russa,roleta,russa,l,,,,roda moscovita,train
+semeval_b,pt,centro comercial,comercial,centro,i,,,,shopping,train
+semeval_b,pt,centro comercial,centro,comercial,l,,,,congregação mercantil,train
+semeval_b,pt,sexto sentido,sentido,sexto,i,,,,intuição,train
+semeval_b,pt,sexto sentido,sentido,sexto,l,,,,sexta percepção,train
+semeval_b,pt,primeira necessidade,primeira,necessidade,i,,,,indispensável,train
+semeval_b,pt,primeira necessidade,necessidade,primeira,l,,,,exigência inicial,train
+semeval_b,pt,processo seletivo,processo,seletivo,i,,,,seleção,train
+semeval_b,pt,núcleo atômico,núcleo,atômico,i,,,,cerne nuclear,train
+semeval_b,pt,núcleo atômico,núcleo,atômico,l,,,,núcleo,train
+semeval_b,pt,comida caseira,comida,caseira,i,,,,comida feita em casa,train
+semeval_b,pt,rede social,rede,social,i,,,,rede de contatos,train
+semeval_b,pt,rede social,rede,social,l,,,,malha comunitária,train
+semeval_b,pt,ovelha negra,negra,ovelha,i,,,,diferente,train
+semeval_b,pt,ovelha negra,ovelha,negra,l,,,,borrega preta,train
+semeval_b,pt,sinal verde,sinal,verde,i,,,,aprovação,train
+semeval_b,pt,sinal verde,sinal,verde,l,,,,símbolo esverdeado,train
+semeval_b,pt,livro aberto,livro,aberto,i,,,,volume acessível,train
+semeval_b,pt,livro aberto,livro,,l,,,,este é transparente,train
+semeval_b,pt,ponto forte,ponto,forte,i,,,,qualidade marcante,train
+semeval_b,pt,ponto forte,ponto,forte,l,,,,lugar duro,train
+semeval_b,pt,leite integral,leite,integral,i,,,,isto é o leite,train
+semeval_b,pt,leite integral,leite,integral,l,,,,laticínio íntegro,train
+semeval_b,pt,planta baixa,planta,baixa,i,,,,projeto de arquitetura,train
+semeval_b,pt,planta baixa,baixa,planta,l,,,,planta pequena,train
+semeval_b,pt,amigo oculto,oculto,amigo,i,,,,brincadeira de presentear,train
+semeval_b,pt,amigo oculto,amigo,oculto,l,,,,companheiro escondido,train
+semeval_b,pt,agente secreto,agente,secreto,i,,,,espião,train
+semeval_b,pt,sangue frio,frio,sangue,i,,,,sem escrúpulos,train
+semeval_b,pt,sangue frio,sangue,,l,,,,plasma gelado,train
+semeval_b,pt,acampamento militar,acampamento,militar,i,,,,acampamento do exército,train
+semeval_b,pt,companhia aérea,companhia,aérea,i,,,,empresa aérea,train
+semeval_b,pt,deputado federal,deputado,federal,i,,,,política,train
+semeval_b,pt,amigo secreto,amigo,secreto,i,,,,brincadeira de presentear,train
+semeval_b,pt,amigo secreto,amigo,secreto,l,,,,companheiro oculto,train
+semeval_b,pt,farinha integral,farinha,integral,i,,,,farinha,train
+semeval_b,pt,batata-doce,batata-doce,,i,,,,batata,train
+semeval_b,pt,secretária eletrônica,secretária,eletrônica,i,,,,gravador de mensagens de ligações,train
+semeval_b,pt,secretária eletrônica,secretária,eletrônica,l,,,,ajudante digital,train
+semeval_b,pt,direitos humanos,direitos,humanos,i,,,,estes são direitos,train
+semeval_b,pt,direitos humanos,direitos,humanos,l,,,,estes são benefícios humanais,train
+semeval_b,pt,primeira infância,infância,primeira,i,,,,primeiros seis anos de vida,train
+semeval_b,pt,primeira infância,infância,primeira,l,,,,meninice inicial,train
+semeval_b,pt,poção mágica,poção,mágica,i,,,,elixir com feitiçaria,train
+semeval_b,pt,poção mágica,poção,mágica,l,,,,solução milagrosa,train
+semeval_b,pt,efeito especial,efeito,especial,i,,,,efeitos de imagem e som,train
+semeval_b,pt,efeito especial,efeito,especial,l,,,,execução incomum,train
+semeval_b,pt,livre-docente,livre-docente,,i,,,,professor,train
+semeval_b,pt,livre-docente,livre-docente,,l,,,,professor liberto,train
+semeval_b,pt,classe executiva,classe,executiva,i,,,,primeira classe,train
+semeval_b,pt,classe executiva,classe,executiva,l,,,,categoria administradora,train
+semeval_b,pt,carro-forte,carro-forte,,i,,,,carro blindado,train
+semeval_b,pt,carro-forte,carro-forte,,l,,,,viatura dura,train
+semeval_b,pt,febre amarela,febre,amarela,i,,,,doença,train
+semeval_b,pt,febre amarela,febre,amarela,l,,,,pirexia amarelada,train
+semeval_b,pt,algodão-doce,algodão-doce,,i,,,,tipo de doce,train
+semeval_b,pt,algodão-doce,algodão-doce,,l,,,,algodoeiro açucarado,train
+semeval_b,pt,sentença judicial,sentença,judicial,i,,,,decisão judicial,train
+semeval_b,pt,coração partido,coração,partido,i,,,,decepção amorosa,train
+semeval_b,pt,coração partido,coração,,l,,,,alma quebrada,train
+semeval_b,pt,trabalho escravo,trabalho,escravo,i,,,,trabalho forçado,train
+semeval_b,pt,trabalho escravo,trabalho,escravo,l,,,,tarefa prisioneira,train
+semeval_b,pt,máquina virtual,máquina,virtual,i,,,,computador virtual,train
+semeval_b,pt,cordas vocais,vocais,cordas,i,,,,estas são pregas vocais,train
+semeval_b,pt,cordas vocais,cordas,vocais,l,,,,estes são cabos orais,train
+semeval_b,pt,carne branca,branca,carne,i,,,,bife alvo,train
+semeval_b,pt,carne branca,carne,branca,l,,,,carne de peixe,train
+semeval_b,pt,elefante branco,elefante,branco,i,,,,obras públicas sem utilidade,train
+semeval_b,pt,elefante branco,elefante,branco,l,,,,paquiderme alvo,train
+semeval_b,pt,pé-frio,pé-frio,,i,,,,azarado,train
+semeval_b,pt,pé-frio,pé-frio,,l,,,,pata fresca,train
+semeval_b,pt,salão paroquial,salão,paroquial,i,,,,salão da igreja,train
+semeval_b,pt,terceira idade,idade,terceira,i,,,,velhice,train
+semeval_b,pt,terceira idade,idade,terceira,l,,,,terça vida,train
+semeval_b,pt,circuito integrado,circuito,integrado,i,,,,circuito,train
+semeval_b,pt,circuito integrado,circuito,,l,,,,contorno incluído,train
+semeval_b,pt,caixa-preta,caixa-preta,,i,,,,gravador aeronáutico,train
+semeval_b,pt,caixa-preta,caixa-preta,,l,,,,arca negra,train
+semeval_b,pt,pau-mandado,pau-mandado,,i,,,,submisso,train
+semeval_b,pt,pau-mandado,pau-mandado,,l,,,,madeiro ordenado,train
+semeval_b,pt,longa-metragem,longa-metragem,,i,,,,filme,train
+semeval_b,pt,longa-metragem,longa-metragem,,l,,,,medição comprida,train
+semeval_b,pt,ar condicionado,condicionado,ar,i,,,,climatizador,train
+semeval_b,pt,bebida alcoólica,bebida,alcoólica,i,,,,bebida com álcool,train
+semeval_b,pt,segundas intenções,intenções,segundas,i,,,,objetivos ocultos,train
+semeval_b,pt,segundas intenções,intenções,,l,,,,estes são propósitos secundários,train
+semeval_b,pt,escada rolante,escada,rolante,i,,,,escada automática,train
+semeval_b,pt,exame laboratorial,exame,laboratorial,i,,,,exame de laboratório,train
+semeval_b,pt,primeiro plano,primeiro,plano,i,,,,primeiro momento,train
+semeval_b,pt,primeiro plano,plano,primeiro,l,,,,nível inicial,train
+semeval_b,pt,mau-olhado,mau-olhado,,i,,,,inveja,train
+semeval_b,pt,mau-olhado,mau-olhado,,l,,,,observado ruim,train
+semeval_b,pt,lugar-comum,lugar-comum,,i,,,,clichê,train
+semeval_b,pt,lugar-comum,lugar-comum,,l,,,,local público,train
+semeval_b,pt,caixa-forte,caixa-forte,,i,,,,cofre,train
+semeval_b,pt,caixa-forte,caixa-forte,,l,,,,arca resistente,train
+semeval_b,pt,tapete vermelho,tapete,vermelho,i,,,,prestígio,train
+semeval_b,pt,tapete vermelho,tapete,,l,,,,alcatifa encarnada,train
+semeval_b,pt,café colonial,café,colonial,i,,,,café da manhã,train
+semeval_b,pt,café colonial,café,colonial,l,,,,cafeeiro colonialista,train
+semeval_b,pt,má-fé,má-fé,,i,,,,tratamento desonesto,train
+semeval_b,pt,má-fé,má-fé,,l,,,,crença ruim,train
+semeval_b,pt,gripe aviária,gripe,aviária,i,,,,gripe,train
+semeval_b,pt,gripe aviária,gripe,aviária,l,,,,constipação aviculária,train
+semeval_b,pt,pão-duro,pão-duro,,i,,,,mão de vaca,train
+semeval_b,pt,pão-duro,pão-duro,,l,,,,broa rígida,train
+semeval_b,pt,disco rígido,rígido,disco,i,,,,hd,train
+semeval_b,pt,disco rígido,disco,,l,,,,círculo rijo,train
+semeval_b,pt,relógio analógico,relógio,analógico,i,,,,relógio tradicional,train
+semeval_b,pt,relógio analógico,relógio,analógico,l,,,,temporizador análogo,train
+semeval_b,pt,círculo virtuoso,virtuoso,círculo,i,,,,ciclo virtuoso,train
+semeval_b,pt,círculo virtuoso,círculo,virtuoso,l,,,,circunferência honrada,train
+semeval_b,pt,massa cinzenta,cinzenta,massa,i,,,,cérebro,train
+semeval_b,pt,massa cinzenta,massa,cinzenta,l,,,,matéria alvacenta,train
+semeval_b,pt,curto-circuito,curto-circuito,,i,,,,problema elétrico,train
+semeval_b,pt,curto-circuito,curto-circuito,,l,,,,contorno limitado,train
+semeval_b,pt,carta aberta,carta,aberta,i,,,,carta pública,train
+semeval_b,pt,carta aberta,carta,,l,,,,correspondência acessível,train
+semeval_b,pt,mercado negro,mercado,negro,i,,,,mercado ilegal,train
+semeval_b,pt,mercado negro,mercado,negro,l,,,,negócio preto,train
+semeval_b,pt,ônibus executivo,ônibus,executivo,i,,,,ônibus de alta classe,train
+semeval_b,pt,sistema político,político,sistema,i,,,,regime político,train
+semeval_b,pt,carne vermelha,carne,vermelha,i,,,,carne bovina,train
+semeval_b,pt,carne vermelha,carne,vermelha,l,,,,bife encarnado,train
+semeval_b,pt,quinta categoria,categoria,quinta,i,,,,má qualidade,train
+semeval_b,pt,quinta categoria,categoria,quinta,l,,,,quinta classe,train
+semeval_b,pt,pronto-socorro,pronto-socorro,,i,,,,ala de assistência imediata,train
+semeval_b,pt,pronto-socorro,pronto-socorro,,l,,,,assistência rápida,train
+semeval_b,pt,estrela cadente,cadente,estrela,i,,,,meteoro,train
+semeval_b,pt,estrela cadente,estrela,cadente,l,,,,astro descente,train
+semeval_b,pt,vinho branco,vinho,branco,i,,,,vinho,train
+semeval_b,pt,vinho branco,vinho,branco,l,,,,champanhe alvo,train
+semeval_b,pt,terceira pessoa,terceira,pessoa,i,,,,indivíduo na terceira posição,train
+semeval_b,pt,terceira pessoa,pessoa,terceira,l,,,,terço indivíduo,train
+semeval_b,pt,tartaruga-marinha,tartaruga-marinha,,i,,,,tartaruga do mar,train
+semeval_b,pt,trabalho braçal,trabalho,braçal,i,,,,trabalho manual,train
+semeval_b,pt,trabalho braçal,trabalho,,l,,,,tarefa braquial,train
+semeval_b,pt,paraíso fiscal,paraíso,fiscal,i,,,,refúgio fiscal não é um refúgi,train
+semeval_b,pt,paraíso fiscal,paraíso,fiscal,l,,,,éden tributário não é um éden tributário,train
+semeval_b,pt,círculo vicioso,vicioso,círculo,i,,,,ciclo vicioso,train
+semeval_b,pt,círculo vicioso,círculo,vicioso,l,,,,circunferência viciada,train
+semeval_b,pt,centro espírita,centro,espírita,i,,,,centro religioso,train
+semeval_b,pt,alta-costura,alta-costura,,i,,,,roupa exclusivas,train
+semeval_b,pt,alta-costura,alta-costura,,l,,,,elevada sutura,train
+semeval_b,pt,montanha-russa,montanha-russa,,i,,,,brinquedo,train
+semeval_b,pt,montanha-russa,montanha-russa,,l,,,,monte moscovita,train
+semeval_b,pt,príncipe encantado,encantado,príncipe,i,,,,homem dos sonhos,train
+semeval_b,pt,príncipe encantado,príncipe,,l,,,,príncipe enfeitiçado,train
+semeval_b,pt,relógio biológico,relógio,biológico,i,,,,relógio interno,train
+semeval_b,pt,relógio biológico,relógio,biológico,l,,,,temporizador orgânico,train
+semeval_b,pt,amor-próprio,amor-próprio,,i,,,,auto estima,train
+semeval_b,pt,gato-pingado,gato-pingado,,i,,,,pessoa,train
+semeval_b,pt,gato-pingado,gato-pingado,,l,,,,felino chuviscado,train
+semeval_b,eng,travel guide,guide,travel,i,,,,guidebook,dev
+semeval_b,eng,sex bomb,sex,bomb,i,,,,sexy person,dev
+semeval_b,eng,sex bomb,bomb,sex,l,,,,function explosive,dev
 semeval_b,eng,,,,i,,,,,dev
-semeval_b,pt,primeira-dama,,,i,,,,esposa de quem governa,dev
-semeval_b,pt,primeira-dama,,,l,,,,mulher inicial,dev
-semeval_b,pt,colégio militar,,,i,,,,escola militar,dev
-semeval_b,pt,colégio militar,,,l,,,,escola bélica,dev
+semeval_b,pt,primeira-dama,primeira-dama,,i,,,,esposa de quem governa,dev
+semeval_b,pt,primeira-dama,primeira-dama,,l,,,,mulher inicial,dev
+semeval_b,pt,colégio militar,militar,colégio,i,,,,escola militar,dev
+semeval_b,pt,colégio militar,colégio,militar,l,,,,escola bélica,dev
 dice,eng,all hell broke loose,broke,hell loose,i,,,,pandemonium,
 dice,eng,off the hook,hook,,i,,,,free,
 dice,eng,against the grain,grain,,i,,,,contrary,
