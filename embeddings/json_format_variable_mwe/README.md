@@ -50,6 +50,19 @@ Fields:
 - `label_head_modifier`: head/modifier compositionality target, one of `LOW`, `MID`, `HIGH`, or `UNKNOWN`. It is `UNKNOWN` for SemEval-B and DICE.
 - `label_idiomaticity`: idiomatic/literal target, either `IDIOMATIC` or `LITERAL` for all rows in this export.
 
+## Vector Source
+
+The paraphrase vector `vp` comes from the row's `paraphrase_canonical` vector in
+the model-specific `row_embeddings.npz` file.
+
+The variable word vectors `v1..vN` are generated from the expression words
+`w1..wN` using the same model configuration as the main embedding set. This is
+needed because SemEval-B and DICE expressions are not restricted to exactly two
+components. For example, a five-word expression receives `w1..w5` and `v1..v5`.
+
+JSON vectors are rounded to 7 decimal places for file size and portability. The
+main row-level `float32` arrays remain available in each model directory.
+
 ## Label Derivation
 
 `label_head_modifier` is derived from compositionality scores. The pipeline

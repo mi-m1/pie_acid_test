@@ -27,6 +27,54 @@ before expression-level paraphrases from `paraphrases.csv`.
 | `xlm-roberta-base/` | `xlm-roberta-base` | 3,719 | 20,356 | 768 | `mean` | no |
 | `BAAI-bge-m3/` | `BAAI/bge-m3` | 3,719 | 20,356 | 1024 | `cls` | yes |
 
+## How Embeddings Were Generated
+
+For each model, the pipeline first builds a table of texts to embed from the
+3,719 rows in `unified.csv` after merging in the paraphrase information from
+`paraphrases.csv`.
+
+The embedded text fields are:
+
+- `expression`
+- `head`
+- `modifier`
+- `canonical_paraphrase`
+- additional paraphrase candidates used for the optional `paraphrase_mean`
+  array
+
+`canonical_paraphrase` is the row-level `raw_paraphrase` when it is available.
+This matters for SemEval-B and DICE, where Maggie's revised preprocessing gives
+sense-dependent paraphrases for idiomatic and literal rows. When no usable
+row-level paraphrase is available, the pipeline falls back to expression-level
+paraphrases from `paraphrases.csv`.
+
+Texts are cleaned by trimming whitespace and removing empty/missing values.
+They are then deduplicated by lower-cased text, language, and text type, giving
+20,356 unique text records. The unique text table is stored as
+`unique_text_metadata.csv`; the corresponding vectors are stored in
+`unique_text_embeddings.npz`.
+
+Each unique text is encoded with the Hugging Face tokenizer/model for the target
+model, with padding/truncation and `max_length = 64`. The pooling differs by
+model:
+
+- `xlm-roberta-base`: mean pooling over non-special tokens from the last hidden
+  layer, no L2 normalization.
+- `BAAI/bge-m3`: first-token/CLS pooling, followed by L2 normalization.
+
+Vectors are saved as `float32`. After the unique text vectors are generated,
+the pipeline maps them back onto the original rows to build `row_embeddings.npz`.
+That row-level file contains arrays for:
+
+- `expression`
+- `head`
+- `modifier`
+- `paraphrase_canonical`
+- `paraphrase_mean`
+
+The matching `mask_*` arrays indicate whether each row has a usable vector for
+that field. Missing fields are stored as zero vectors with mask value `0`.
+
 ## JSON Format
 
 `json_format/` contains head/modifier JSON exports using the schema from
