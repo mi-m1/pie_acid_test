@@ -283,7 +283,6 @@ def plot_prob_panels(group, datasets, label0, label1, title, outfile, ymax=None)
 
     axes[0].set_ylabel("Count")
     axes[0].legend(fontsize=8)
-    fig.suptitle(title, y=1.02)
     fig.tight_layout()
     plt.savefig(outfile, bbox_inches="tight", dpi=300)
     plt.close(fig)
@@ -382,7 +381,6 @@ def plot_model_grid(models, group, label0, label1, title, xlabel, outfile):
                 ax.set_ylabel(f"{model_name.upper()}\nCount")
 
     axes[0][0].legend(fontsize=8)
-    fig.suptitle(title, y=1.02)
     fig.tight_layout()
     plt.savefig(outfile, bbox_inches="tight", dpi=300)
     plt.close(fig)
