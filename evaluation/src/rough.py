@@ -331,6 +331,87 @@ render_version(best_datasets, suffix="")
 render_version(merged_datasets, suffix="_pooled")
 
 
+# ## Combined idiom-task figure: RoBERTa (top row) vs BAAI (bottom row)
+# #
+# # One figure for the idiom task (dice + semeval_b) with each model on its own
+# # row, so the two embedding backbones can be compared side by side on the same
+# # axes. Pools all 4 compositions per (model, dataset), matching
+# # probs_idiom_pooled.png. Independent of the MODEL passed on the command line.
+
+def load_model_pooled_datasets(model_name):
+    """Pooled (all 4 compositions) predictions per dataset for one model's folder."""
+    pred_dir = BASE_DIR / model_name
+    files = build_datasets(pred_dir, datasets_list)
+    return {ds: load_and_merge_dataset(ds, files[ds]) for ds in datasets_list}
+
+
+def plot_model_grid(models, group, label0, label1, title, xlabel, outfile):
+    """Grid of p1 histograms: one row per model, one column per dataset.
+
+    models maps model name -> {dataset name: predictions DataFrame}. Rows keep
+    the insertion order of `models` (so roberta on top, baai below), columns
+    follow `group`. Every panel shares one y-axis derived from the tallest bar
+    across all models and datasets, so heights are directly comparable.
+    """
+    n_rows, n_cols = len(models), len(group)
+    fig, axes = plt.subplots(n_rows, n_cols, figsize=(4 * n_cols, 4 * n_rows),
+                             sharex=True, sharey=True, squeeze=False)
+
+    ymax = max(max_bin_count(group, ds) for ds in models.values())
+    ymax = int(ymax * 1.1) + 1
+
+    for r, (model_name, datasets) in enumerate(models.items()):
+        for c, name in enumerate(group):
+            ax = axes[r][c]
+            df = datasets[name]
+            p1 = get_p1(df)
+            gold = df["gold"].to_numpy()
+
+            ax.hist(p1[gold == 0], bins=bins, alpha=0.6,
+                    label=f"{label0.title()} Instances", color="tab:blue")
+            ax.hist(p1[gold == 1], bins=bins, alpha=0.6,
+                    label=f"{label1.title()} Instances", color="tab:orange")
+            ax.axvline(0.5, color="k", ls="--", lw=1)
+            ax.set_ylim(0, ymax)
+            ax.set_title(panel_label(df, name))
+
+            if r == n_rows - 1:
+                ax.set_xlabel(xlabel)
+            if c == 0:
+                # row label = model name, doubling as the y-axis title
+                ax.set_ylabel(f"{model_name.upper()}\nCount")
+
+    axes[0][0].legend(fontsize=8)
+    fig.suptitle(title, y=1.02)
+    fig.tight_layout()
+    plt.savefig(outfile, bbox_inches="tight", dpi=300)
+    plt.close(fig)
+
+
+models = {
+    "roberta": load_model_pooled_datasets("roberta"),
+    "baai": load_model_pooled_datasets("baai"),
+}
+plot_model_grid(
+    models, idiom_group,
+    label0="literal", label1="idiomatic",
+    title="Separation Between Literal and Idiomatic Samples Based on P(idiomatic)",
+    xlabel="Predicted P(idiomatic)",
+    outfile="evaluation/plots/probs_idiom_combined.png",
+)
+
+# compositionality (head/modifier) task: nc + ncimp + nctti, low vs high
+# compositionality. gold=0 -> LOW/opaque, gold=1 -> HIGH/transparent (w1/w2 are
+# the head/modifier inputs, not the labels).
+plot_model_grid(
+    models, headmod_group,
+    label0="low compositionality", label1="high compositionality",
+    title="Separation Between Low- and High-Compositionality Samples Based on P(high compositionality)",
+    xlabel="Predicted P(HIGH compositionality)",
+    outfile="evaluation/plots/probs_headmod_combined.png",
+)
+
+
 # ## Calibration: reliability diagram + Expected Calibration Error (ECE)
 # #
 # # Bin predictions by confidence p1 = P(class 1). In each bin compare the mean
