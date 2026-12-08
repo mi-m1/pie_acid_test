@@ -1,4 +1,4 @@
-# valeria_book_chapter
+# Codebase for `Potentially Idiomatic Expressions as an Acid Test for Model Representations`
 
 Data pipeline and experiments for book chapter on idiomaticity / compositionality of
 multiword expressions (noun compounds and idioms).
